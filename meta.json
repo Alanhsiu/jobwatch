@@ -4,31 +4,31 @@
  "repo": "Alanhsiu/jobwatch",
  "branch": "main",
  "pages_url": "https://alanhsiu.github.io/jobwatch/",
- "last_run": 1795971571,
- "last_change": 1795885119,
- "last_result": "ok-no-change",
+ "last_run": 1796039640,
+ "last_change": 1796039640,
+ "last_result": "ok",
  "feed": {
-  "records": 18326,
-  "active": 3166,
-  "fetched_at": 1795971571,
+  "records": 18196,
+  "active": 3119,
+  "fetched_at": 1796039640,
   "attempts": 1
  },
  "counts": {
-  "active": 304,
-  "closed": 408,
+  "active": 302,
+  "closed": 411,
   "untracked": 42,
-  "groups": 261,
+  "groups": 259,
   "companies": 49,
-  "new_this_run": 0,
+  "new_this_run": 1,
   "silent_known_this_run": 0,
-  "closed_this_run": 0,
+  "closed_this_run": 3,
   "untracked_this_run": 0
  },
  "rejects": {
   "category": 131,
   "phd": 157,
   "title": 14,
-  "region": 36,
+  "region": 35,
   "sponsorship": 0,
   "age": 27
  },
@@ -402,7 +402,7 @@
    "denied": 0
   },
   "google": {
-   "active": 2,
+   "active": 1,
    "all_time": 6,
    "names": [
     "Google"
@@ -576,7 +576,7 @@
    "denied": 0
   },
   "nvidia": {
-   "active": 5,
+   "active": 4,
    "all_time": 33,
    "names": [
     "NVIDIA"
@@ -633,7 +633,7 @@
   },
   "perplexity": {
    "active": 1,
-   "all_time": 3,
+   "all_time": 4,
    "names": [
     "Perplexity AI"
    ],
@@ -997,8 +997,8 @@
   }
  },
  "telegram": {
-  "mode": "none",
-  "delivered": 0,
+  "mode": "sent",
+  "delivered": 1,
   "failed_chunks": 0,
   "creds": true
  },
