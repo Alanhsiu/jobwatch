@@ -1,5 +1,52 @@
 [
  {
+  "id": "simplify:f40b30d4-bec6-411a-88e9-7307cfbd07f8",
+  "first_seen": 1796092727,
+  "company": "Apple",
+  "title": "Systems Software Engineer",
+  "location": "San Diego, CA",
+  "url": "https://jobs.apple.com/en-us/details/200695350",
+  "category": "SWE",
+  "posted": "2026-11-30",
+  "date_posted": 1796082140,
+  "active": true,
+  "locations": [
+   "San Diego, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "apple|systems software engineer",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:13c18aad-cb5f-4813-afbc-9c31ac3ab811",
+  "first_seen": 1796092727,
+  "company": "Amazon",
+  "title": "Software Developer Engineer",
+  "location": "San Jose, CA, San José Province, San José, Costa Rica",
+  "url": "https://amazon.jobs/en/jobs/10616800/software-dev-engineer",
+  "category": "SWE",
+  "posted": "2026-11-30",
+  "date_posted": 1796079897,
+  "active": true,
+  "locations": [
+   "San Jose, CA",
+   "San José Province, San José, Costa Rica"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "amazon|software developer engineer",
+  "in_feed": true,
+  "reason": null
+ },
+ {
   "id": "simplify:5a82b32e-ad48-4cee-9768-d32b98646db0",
   "first_seen": 1796039640,
   "company": "Perplexity AI",
@@ -496,6 +543,31 @@
   "in_feed": true,
   "reason": null,
   "last_seen": 1794444664
+ },
+ {
+  "id": "simplify:f8dff735-83eb-4c12-bafc-e9568cf30001",
+  "first_seen": 1794283899,
+  "company": "Microsoft",
+  "title": "Software Engineer",
+  "location": "Redmond, WA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557053863",
+  "category": "SWE",
+  "posted": "2026-11-09",
+  "date_posted": 1794267495,
+  "active": true,
+  "locations": [
+   "Redmond, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|software engineer",
+  "in_feed": true,
+  "reason": null,
+  "last_seen": 1795617499
  },
  {
   "id": "simplify:3dbb6972-d6ac-421f-a585-0e73f702f92a",
@@ -1203,103 +1275,6 @@
   "reason": null
  },
  {
-  "id": "simplify:02ac8a2d-f366-4013-9348-467a4d1a5e6a",
-  "first_seen": 1793365922,
-  "company": "xAI",
-  "title": "AI Tutor – Estonian",
-  "location": "Remote in USA, Remote in UK, Remote in Australia",
-  "url": "https://job-boards.greenhouse.io/xai/jobs/5270902007",
-  "category": "ML",
-  "posted": "2026-10-26",
-  "date_posted": 1793007968,
-  "active": true,
-  "locations": [
-   "Remote in USA",
-   "Remote in UK",
-   "Remote in Australia",
-   "Remote in Canada"
-  ],
-  "region": "US",
-  "degrees": [],
-  "sponsorship": "Other",
-  "group": "xai|ai tutor estonian",
-  "in_feed": true,
-  "reason": null,
-  "last_seen": 1793734701
- },
- {
-  "id": "simplify:220072b1-824c-49db-a6f5-d64e018448a5",
-  "first_seen": 1794314795,
-  "company": "xAI",
-  "title": "AI Tutor – Amharic",
-  "location": "Remote in USA, Remote in UK, Remote in Australia",
-  "url": "https://job-boards.greenhouse.io/xai/jobs/5270906007",
-  "category": "ML",
-  "posted": "2026-10-26",
-  "date_posted": 1793007955,
-  "active": true,
-  "locations": [
-   "Remote in USA",
-   "Remote in UK",
-   "Remote in Australia",
-   "Remote in Canada"
-  ],
-  "region": "US",
-  "degrees": [],
-  "sponsorship": "Other",
-  "group": "xai|ai tutor amharic",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:1ee1b8aa-9bb4-4f19-8010-c7375d92098f",
-  "first_seen": 1794444664,
-  "company": "xAI",
-  "title": "AI Tutor – Irish",
-  "location": "Remote in USA, Remote in UK, Remote in Australia",
-  "url": "https://job-boards.greenhouse.io/xai/jobs/5292792007",
-  "category": "ML",
-  "posted": "2026-10-26",
-  "date_posted": 1793007955,
-  "active": true,
-  "locations": [
-   "Remote in USA",
-   "Remote in UK",
-   "Remote in Australia",
-   "Remote in Canada"
-  ],
-  "region": "US",
-  "degrees": [],
-  "sponsorship": "Other",
-  "group": "xai|ai tutor irish",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:059704a5-f335-42e5-b0ff-fe4aa9031cf5",
-  "first_seen": 1794477423,
-  "company": "xAI",
-  "title": "AI Tutor – Maltese",
-  "location": "Remote in USA, Remote in UK, Remote in Australia",
-  "url": "https://job-boards.greenhouse.io/xai/jobs/5292793007",
-  "category": "ML",
-  "posted": "2026-10-26",
-  "date_posted": 1793007955,
-  "active": true,
-  "locations": [
-   "Remote in USA",
-   "Remote in UK",
-   "Remote in Australia",
-   "Remote in Canada"
-  ],
-  "region": "US",
-  "degrees": [],
-  "sponsorship": "Other",
-  "group": "xai|ai tutor maltese",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:312b7b27-dc1b-4ccc-a582-f20be014c2e9",
   "first_seen": 1792741310,
   "company": "Amazon",
@@ -1866,57 +1841,6 @@
   "reason": null
  },
  {
-  "id": "simplify:ec6cf12a-dd02-4416-9eb0-6b01646dca5d",
-  "first_seen": 1790899054,
-  "company": "Pinterest",
-  "title": "Master's University Graduate Data Scientist",
-  "location": "Palo Alto, CA, Seattle, WA, SF",
-  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140389",
-  "category": "ML",
-  "posted": "2026-10-01",
-  "date_posted": 1790893159,
-  "active": true,
-  "locations": [
-   "Palo Alto, CA",
-   "Seattle, WA",
-   "SF",
-   "NYC"
-  ],
-  "region": "US",
-  "degrees": [
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "pinterest|master s university graduate data scientist",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:c1aff4b4-bedf-4c66-b282-a592990ba632",
-  "first_seen": 1790899054,
-  "company": "Pinterest",
-  "title": "University Grad Software Engineer",
-  "location": "SF, Remote in USA",
-  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7838591",
-  "category": "SWE",
-  "posted": "2026-10-01",
-  "date_posted": 1790893159,
-  "active": true,
-  "locations": [
-   "SF",
-   "Remote in USA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "pinterest|university grad software engineer",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:e738e999-5fd1-4d8e-a451-bd26b18a0fa0",
   "first_seen": 1790899054,
   "company": "Amazon",
@@ -2264,29 +2188,6 @@
   "in_feed": true,
   "reason": null,
   "last_seen": 1789691306
- },
- {
-  "id": "simplify:3b44169c-ba6c-47f8-8693-6dee8ef6bb65",
-  "first_seen": 1789621243,
-  "company": "DRW",
-  "title": "Floor Trader",
-  "location": "Chicago, IL",
-  "url": "https://job-boards.greenhouse.io/drweng/jobs/8207750",
-  "category": "Quant",
-  "posted": "2026-09-16",
-  "date_posted": 1789598824,
-  "active": true,
-  "locations": [
-   "Chicago, IL"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "drw|floor trader",
-  "in_feed": true,
-  "reason": null
  },
  {
   "id": "simplify:c26d8252-d97c-43cd-a297-d22043b04581",
@@ -4351,30 +4252,6 @@
   "reason": null
  },
  {
-  "id": "simplify:6ecd2227-64fc-4d77-99bb-158081023302",
-  "company": "Apple",
-  "title": "Frontend Engineer",
-  "location": "Austin, TX",
-  "url": "https://jobs.apple.com/en-us/details/200676168",
-  "category": "SWE",
-  "posted": "2026-08-10",
-  "date_posted": 1786400464,
-  "active": true,
-  "first_seen": 1786405220.6323364,
-  "last_seen": 1789521191.4314806,
-  "locations": [
-   "Austin, TX"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "apple|frontend engineer",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:b45813fe-2ef0-4d2a-8254-1b090c8f722f",
   "company": "ByteDance",
   "title": "Visual Generation & Multimodal Evaluation Machine Learning Engineer Graduate - Applied Machine Learning Ark",
@@ -5011,30 +4888,6 @@
   ],
   "sponsorship": "Other",
   "group": "bytedance|graduate ai model optimization engineer data speech product r d engineering",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:83ab4fcc-d246-4d39-999f-5bb6fbee8953",
-  "company": "TikTok",
-  "title": "AI Engineer Graduate - Client Architecture - 2027 Start",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7664978367107713333",
-  "category": "ML",
-  "posted": "2026-08-04",
-  "date_posted": 1785835214,
-  "active": true,
-  "first_seen": 1785862126.3427815,
-  "last_seen": 1789521191.4314806,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|ai engineer graduate client architecture 2027 start",
   "in_feed": true,
   "reason": null
  },
@@ -7809,32 +7662,6 @@
   "last_seen": 1794638653
  },
  {
-  "id": "simplify:f8dff735-83eb-4c12-bafc-e9568cf30001",
-  "first_seen": 1794283899,
-  "company": "Microsoft",
-  "title": "Software Engineer",
-  "location": "Redmond, WA",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393557053863",
-  "category": "SWE",
-  "posted": "2026-11-09",
-  "date_posted": 1794267495,
-  "active": false,
-  "locations": [
-   "Redmond, WA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "microsoft|software engineer",
-  "in_feed": false,
-  "reason": "closed",
-  "last_seen": 1795617499,
-  "closed_at": 1795617499
- },
- {
   "id": "simplify:4d117eb5-e4cd-4625-bc89-63338bb2dd70",
   "first_seen": 1794283899,
   "company": "Microsoft",
@@ -8753,6 +8580,110 @@
   "reason": "closed",
   "closed_at": 1793734701,
   "last_seen": 1793734701
+ },
+ {
+  "id": "simplify:02ac8a2d-f366-4013-9348-467a4d1a5e6a",
+  "first_seen": 1793365922,
+  "company": "xAI",
+  "title": "AI Tutor – Estonian",
+  "location": "Remote in USA, Remote in UK, Remote in Australia",
+  "url": "https://job-boards.greenhouse.io/xai/jobs/5270902007",
+  "category": "ML",
+  "posted": "2026-10-26",
+  "date_posted": 1793007968,
+  "active": false,
+  "locations": [
+   "Remote in USA",
+   "Remote in UK",
+   "Remote in Australia",
+   "Remote in Canada"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "xai|ai tutor estonian",
+  "in_feed": false,
+  "reason": "closed",
+  "last_seen": 1796092727,
+  "closed_at": 1796092727
+ },
+ {
+  "id": "simplify:220072b1-824c-49db-a6f5-d64e018448a5",
+  "first_seen": 1794314795,
+  "company": "xAI",
+  "title": "AI Tutor – Amharic",
+  "location": "Remote in USA, Remote in UK, Remote in Australia",
+  "url": "https://job-boards.greenhouse.io/xai/jobs/5270906007",
+  "category": "ML",
+  "posted": "2026-10-26",
+  "date_posted": 1793007955,
+  "active": false,
+  "locations": [
+   "Remote in USA",
+   "Remote in UK",
+   "Remote in Australia",
+   "Remote in Canada"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "xai|ai tutor amharic",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796092727,
+  "last_seen": 1796092727
+ },
+ {
+  "id": "simplify:1ee1b8aa-9bb4-4f19-8010-c7375d92098f",
+  "first_seen": 1794444664,
+  "company": "xAI",
+  "title": "AI Tutor – Irish",
+  "location": "Remote in USA, Remote in UK, Remote in Australia",
+  "url": "https://job-boards.greenhouse.io/xai/jobs/5292792007",
+  "category": "ML",
+  "posted": "2026-10-26",
+  "date_posted": 1793007955,
+  "active": false,
+  "locations": [
+   "Remote in USA",
+   "Remote in UK",
+   "Remote in Australia",
+   "Remote in Canada"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "xai|ai tutor irish",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796092727,
+  "last_seen": 1796092727
+ },
+ {
+  "id": "simplify:059704a5-f335-42e5-b0ff-fe4aa9031cf5",
+  "first_seen": 1794477423,
+  "company": "xAI",
+  "title": "AI Tutor – Maltese",
+  "location": "Remote in USA, Remote in UK, Remote in Australia",
+  "url": "https://job-boards.greenhouse.io/xai/jobs/5292793007",
+  "category": "ML",
+  "posted": "2026-10-26",
+  "date_posted": 1793007955,
+  "active": false,
+  "locations": [
+   "Remote in USA",
+   "Remote in UK",
+   "Remote in Australia",
+   "Remote in Canada"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "xai|ai tutor maltese",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796092727,
+  "last_seen": 1796092727
  },
  {
   "id": "simplify:78e650dd-5e32-4200-83e1-7ef0d9d92b0a",
@@ -10255,6 +10186,61 @@
   "last_seen": 1791363131
  },
  {
+  "id": "simplify:ec6cf12a-dd02-4416-9eb0-6b01646dca5d",
+  "first_seen": 1790899054,
+  "company": "Pinterest",
+  "title": "Master's University Graduate Data Scientist",
+  "location": "Palo Alto, CA, Seattle, WA, SF",
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140389",
+  "category": "ML",
+  "posted": "2026-10-01",
+  "date_posted": 1790893159,
+  "active": false,
+  "locations": [
+   "Palo Alto, CA",
+   "Seattle, WA",
+   "SF",
+   "NYC"
+  ],
+  "region": "US",
+  "degrees": [
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "pinterest|master s university graduate data scientist",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796092727,
+  "last_seen": 1796092727
+ },
+ {
+  "id": "simplify:c1aff4b4-bedf-4c66-b282-a592990ba632",
+  "first_seen": 1790899054,
+  "company": "Pinterest",
+  "title": "University Grad Software Engineer",
+  "location": "SF, Remote in USA",
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7838591",
+  "category": "SWE",
+  "posted": "2026-10-01",
+  "date_posted": 1790893159,
+  "active": false,
+  "locations": [
+   "SF",
+   "Remote in USA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "pinterest|university grad software engineer",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796092727,
+  "last_seen": 1796092727
+ },
+ {
   "id": "simplify:fe14fd5d-c834-4c22-bc27-c3807e210b18",
   "first_seen": 1791127536,
   "company": "Microsoft",
@@ -10773,6 +10759,31 @@
   "reason": "closed",
   "closed_at": 1790053753,
   "last_seen": 1790053753
+ },
+ {
+  "id": "simplify:3b44169c-ba6c-47f8-8693-6dee8ef6bb65",
+  "first_seen": 1789621243,
+  "company": "DRW",
+  "title": "Floor Trader",
+  "location": "Chicago, IL",
+  "url": "https://job-boards.greenhouse.io/drweng/jobs/8207750",
+  "category": "Quant",
+  "posted": "2026-09-16",
+  "date_posted": 1789598824,
+  "active": false,
+  "locations": [
+   "Chicago, IL"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "drw|floor trader",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796092727,
+  "last_seen": 1796092727
  },
  {
   "id": "simplify:ca630382-1fea-4112-9b6a-01ce87b4f3ce",
@@ -12577,6 +12588,31 @@
   "group": "bytedance|data lake infrastructure data analytics research engineer graduate applied machine learning ark"
  },
  {
+  "id": "simplify:6ecd2227-64fc-4d77-99bb-158081023302",
+  "company": "Apple",
+  "title": "Frontend Engineer",
+  "location": "Austin, TX",
+  "url": "https://jobs.apple.com/en-us/details/200676168",
+  "category": "SWE",
+  "posted": "2026-08-10",
+  "date_posted": 1786400464,
+  "active": false,
+  "first_seen": 1786405220.6323364,
+  "last_seen": 1796092727,
+  "locations": [
+   "Austin, TX"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "apple|frontend engineer",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796092727
+ },
+ {
   "id": "simplify:97d2fcce-ce62-4964-b105-dbef913bdce6",
   "company": "Microsoft",
   "title": "Software Engineer 1/2 - Identity and Network Access",
@@ -13347,6 +13383,31 @@
   "reason": "untracked",
   "why": "phd",
   "group": "tiktok|machine learning scientist graduate trust and safety"
+ },
+ {
+  "id": "simplify:83ab4fcc-d246-4d39-999f-5bb6fbee8953",
+  "company": "TikTok",
+  "title": "AI Engineer Graduate - Client Architecture - 2027 Start",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7664978367107713333",
+  "category": "ML",
+  "posted": "2026-08-04",
+  "date_posted": 1785835214,
+  "active": false,
+  "first_seen": 1785862126.3427815,
+  "last_seen": 1796092727,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|ai engineer graduate client architecture 2027 start",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796092727
  },
  {
   "id": "simplify:ccb9cf6d-ffb8-459a-8bbd-a388a599923c",

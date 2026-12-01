@@ -4,24 +4,24 @@
  "repo": "Alanhsiu/jobwatch",
  "branch": "main",
  "pages_url": "https://alanhsiu.github.io/jobwatch/",
- "last_run": 1796039640,
- "last_change": 1796039640,
+ "last_run": 1796092727,
+ "last_change": 1796092727,
  "last_result": "ok",
  "feed": {
-  "records": 18196,
-  "active": 3119,
-  "fetched_at": 1796039640,
+  "records": 18249,
+  "active": 3121,
+  "fetched_at": 1796092727,
   "attempts": 1
  },
  "counts": {
-  "active": 302,
-  "closed": 411,
+  "active": 296,
+  "closed": 419,
   "untracked": 42,
-  "groups": 259,
-  "companies": 49,
-  "new_this_run": 1,
+  "groups": 251,
+  "companies": 48,
+  "new_this_run": 2,
   "silent_known_this_run": 0,
-  "closed_this_run": 3,
+  "closed_this_run": 9,
   "untracked_this_run": 0
  },
  "rejects": {
@@ -56,8 +56,8 @@
    "denied": 0
   },
   "amazon": {
-   "active": 26,
-   "all_time": 47,
+   "active": 27,
+   "all_time": 48,
    "names": [
     "Amazon"
    ],
@@ -87,7 +87,7 @@
   },
   "apple": {
    "active": 13,
-   "all_time": 42,
+   "all_time": 43,
    "names": [
     "Apple"
    ],
@@ -304,7 +304,7 @@
    "denied": 0
   },
   "drw": {
-   "active": 2,
+   "active": 1,
    "all_time": 3,
    "names": [
     "DRW"
@@ -538,7 +538,7 @@
    "denied": 0
   },
   "microsoft": {
-   "active": 4,
+   "active": 5,
    "all_time": 48,
    "names": [
     "Microsoft"
@@ -646,11 +646,9 @@
    "denied": 0
   },
   "pinterest": {
-   "active": 2,
+   "active": 0,
    "all_time": 2,
-   "names": [
-    "Pinterest"
-   ],
+   "names": [],
    "denied": 0
   },
   "plaid": {
@@ -848,7 +846,7 @@
    "denied": 0
   },
   "tiktok": {
-   "active": 105,
+   "active": 104,
    "all_time": 163,
    "names": [
     "TikTok"
@@ -974,7 +972,7 @@
    "denied": 0
   },
   "xai": {
-   "active": 5,
+   "active": 1,
    "all_time": 12,
    "names": [
     "xAI"
@@ -998,7 +996,7 @@
  },
  "telegram": {
   "mode": "sent",
-  "delivered": 1,
+  "delivered": 2,
   "failed_chunks": 0,
   "creds": true
  },
