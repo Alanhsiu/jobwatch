@@ -4,38 +4,38 @@
  "repo": "Alanhsiu/jobwatch",
  "branch": "main",
  "pages_url": "https://alanhsiu.github.io/jobwatch/",
- "last_run": 1796247822,
- "last_change": 1796247822,
+ "last_run": 1796333811,
+ "last_change": 1796333811,
  "last_result": "ok",
  "feed": {
-  "records": 18330,
-  "active": 3074,
-  "fetched_at": 1796247822,
+  "records": 18329,
+  "active": 3109,
+  "fetched_at": 1796333811,
   "attempts": 1
  },
  "counts": {
-  "active": 294,
-  "closed": 429,
+  "active": 299,
+  "closed": 431,
   "untracked": 38,
-  "groups": 250,
-  "companies": 47,
-  "new_this_run": 3,
+  "groups": 252,
+  "companies": 46,
+  "new_this_run": 7,
   "silent_known_this_run": 0,
-  "closed_this_run": 2,
+  "closed_this_run": 4,
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 132,
-  "phd": 140,
+  "category": 133,
+  "phd": 141,
   "title": 13,
-  "region": 36,
+  "region": 37,
   "sponsorship": 0,
   "age": 27
  },
  "keywords": {
   "adobe": {
-   "active": 2,
-   "all_time": 12,
+   "active": 5,
+   "all_time": 15,
    "names": [
     "Adobe"
    ],
@@ -56,7 +56,7 @@
    "denied": 0
   },
   "amazon": {
-   "active": 27,
+   "active": 26,
    "all_time": 49,
    "names": [
     "Amazon"
@@ -86,7 +86,7 @@
    "denied": 0
   },
   "apple": {
-   "active": 13,
+   "active": 12,
    "all_time": 43,
    "names": [
     "Apple"
@@ -538,8 +538,8 @@
    "denied": 0
   },
   "microsoft": {
-   "active": 7,
-   "all_time": 49,
+   "active": 9,
+   "all_time": 51,
    "names": [
     "Microsoft"
    ],
@@ -576,7 +576,7 @@
    "denied": 0
   },
   "nvidia": {
-   "active": 5,
+   "active": 6,
    "all_time": 34,
    "names": [
     "NVIDIA"
@@ -762,11 +762,9 @@
    "denied": 0
   },
   "servicenow": {
-   "active": 1,
+   "active": 0,
    "all_time": 13,
-   "names": [
-    "ServiceNow"
-   ],
+   "names": [],
    "denied": 0
   },
   "shield ai": {
@@ -832,8 +830,8 @@
    "denied": 0
   },
   "tesla": {
-   "active": 4,
-   "all_time": 30,
+   "active": 5,
+   "all_time": 31,
    "names": [
     "Tesla"
    ],
@@ -846,8 +844,8 @@
    "denied": 0
   },
   "tiktok": {
-   "active": 104,
-   "all_time": 163,
+   "active": 105,
+   "all_time": 164,
    "names": [
     "TikTok"
    ],
@@ -994,7 +992,7 @@
  },
  "telegram": {
   "mode": "sent",
-  "delivered": 3,
+  "delivered": 7,
   "failed_chunks": 0,
   "creds": true
  },

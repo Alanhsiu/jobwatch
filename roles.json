@@ -1,5 +1,98 @@
 [
  {
+  "id": "simplify:dbb07a3f-5d8e-4780-a9d1-5ba224ebc7de",
+  "first_seen": 1796333811,
+  "company": "Microsoft",
+  "title": "Software Engineer - Red Team",
+  "location": "Redmond, WA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557045558",
+  "category": "SWE",
+  "posted": "2026-12-03",
+  "date_posted": 1796265600,
+  "active": true,
+  "locations": [
+   "Redmond, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|software engineer red team",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:86b0406b-d6a9-463d-91b1-26f51cfb8bf9",
+  "first_seen": 1796333811,
+  "company": "TikTok",
+  "title": "AI Data Strategy Program Manager Graduate - AI Data Service and Operations",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7714311398222809397",
+  "category": "ML",
+  "posted": "2026-12-02",
+  "date_posted": 1796254216,
+  "active": true,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|ai data strategy program manager graduate ai data service and operations",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:58ca15c2-55df-46d6-9d32-298f76e93c2f",
+  "first_seen": 1796333811,
+  "company": "Microsoft",
+  "title": "Software Engineer",
+  "location": "Redmond, WA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557113257",
+  "category": "SWE",
+  "posted": "2026-12-02",
+  "date_posted": 1796253465,
+  "active": true,
+  "locations": [
+   "Redmond, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|software engineer",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:8ad9e3e1-8643-45f2-9720-8299198971f7",
+  "first_seen": 1796333811,
+  "company": "Tesla",
+  "title": "Firmware Software Development Engineer - SI Hardware",
+  "location": "Austin, TX",
+  "url": "https://www.tesla.com/careers/search/job/291734",
+  "category": "HW",
+  "posted": "2026-12-02",
+  "date_posted": 1796252772,
+  "active": true,
+  "locations": [
+   "Austin, TX"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tesla|firmware software development engineer si hardware",
+  "in_feed": true,
+  "reason": null
+ },
+ {
   "id": "simplify:8e0d5348-1daa-4067-bb02-d5f4da33e06a",
   "first_seen": 1796247822,
   "company": "Microsoft",
@@ -47,18 +140,18 @@
   "reason": null
  },
  {
-  "id": "simplify:cff3ff4e-4715-480b-b754-520ffd3968d5",
-  "first_seen": 1796247822,
-  "company": "Amazon",
-  "title": "Member of Technical Staff - Frontier AI & Robotics",
-  "location": "United States",
-  "url": "https://amazon.jobs/en/jobs/10618478/member-of-technical-staff-frontier-ai-robotics-far",
+  "id": "simplify:e561160e-d698-4c56-bbf9-49aeafeb37f4",
+  "first_seen": 1796333811,
+  "company": "Adobe",
+  "title": "Machine Learning Engineer New Grad",
+  "location": "San Jose, CA",
+  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575",
   "category": "ML",
   "posted": "2026-12-02",
-  "date_posted": 1796169856,
+  "date_posted": 1796169600,
   "active": true,
   "locations": [
-   "United States"
+   "San Jose, CA"
   ],
   "region": "US",
   "degrees": [
@@ -66,30 +159,55 @@
    "PhD"
   ],
   "sponsorship": "Other",
-  "group": "amazon|member of technical staff frontier ai robotics",
+  "group": "adobe|machine learning engineer new grad",
   "in_feed": true,
   "reason": null
  },
  {
-  "id": "simplify:f40b30d4-bec6-411a-88e9-7307cfbd07f8",
-  "first_seen": 1796092727,
-  "company": "Apple",
-  "title": "Systems Software Engineer",
-  "location": "San Diego, CA",
-  "url": "https://jobs.apple.com/en-us/details/200695350",
-  "category": "SWE",
-  "posted": "2026-11-30",
-  "date_posted": 1796082140,
+  "id": "simplify:736a0bb6-60ff-4551-9529-6e73dde85254",
+  "first_seen": 1796333811,
+  "company": "Adobe",
+  "title": "Research Scientist/Engineer New Grad",
+  "location": "San Jose, CA",
+  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589",
+  "category": "ML",
+  "posted": "2026-12-02",
+  "date_posted": 1796169600,
   "active": true,
   "locations": [
-   "San Diego, CA"
+   "San Jose, CA"
   ],
   "region": "US",
   "degrees": [
-   "Bachelor's"
+   "Master's",
+   "PhD"
   ],
   "sponsorship": "Other",
-  "group": "apple|systems software engineer",
+  "group": "adobe|research scientist engineer new grad",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:7884d5dd-245b-4a58-a366-ddcef6c1aba6",
+  "first_seen": 1796333811,
+  "company": "Adobe",
+  "title": "Research Scientist/Engineer New Grad",
+  "location": "SF",
+  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600",
+  "category": "ML",
+  "posted": "2026-12-02",
+  "date_posted": 1796169600,
+  "active": true,
+  "locations": [
+   "SF"
+  ],
+  "region": "US",
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "adobe|research scientist engineer new grad",
   "in_feed": true,
   "reason": null
  },
@@ -931,27 +1049,6 @@
   ],
   "sponsorship": "Other",
   "group": "amazon|software development engineer early career embedded systems",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:ad7ee672-286b-4929-9c20-6a5cdab58d98",
-  "first_seen": 1793752918,
-  "company": "ServiceNow",
-  "title": "Software Engineer - Agent Eval Platform",
-  "location": "Mountain View, CA",
-  "url": "https://jobs.smartrecruiters.com/ServiceNow/744000159509479",
-  "category": "SWE",
-  "posted": "2026-11-03",
-  "date_posted": 1793744959,
-  "active": true,
-  "locations": [
-   "Mountain View, CA"
-  ],
-  "region": "US",
-  "degrees": [],
-  "sponsorship": "Other",
-  "group": "servicenow|software engineer agent eval platform",
   "in_feed": true,
   "reason": null
  },
@@ -2355,31 +2452,6 @@
   "group": "atlassian|software engineer",
   "in_feed": true,
   "reason": null
- },
- {
-  "id": "simplify:b4e7a187-9537-4e72-8b27-c8d54faf0118",
-  "first_seen": 1791127536,
-  "company": "Microsoft",
-  "title": "Software Engineering - Commercial Engineering & AI - Ceai",
-  "location": "Redmond, WA",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393556914839",
-  "category": "SWE",
-  "posted": "2026-09-14",
-  "date_posted": 1789425238,
-  "active": true,
-  "locations": [
-   "Redmond, WA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "microsoft|software engineering commercial engineering ai ceai",
-  "in_feed": true,
-  "reason": null,
-  "last_seen": 1794922692
  },
  {
   "id": "simplify:02ca659d-9ee1-4e08-a05b-2ddce897fa74",
@@ -6363,6 +6435,31 @@
   "reason": null
  },
  {
+  "id": "simplify:3aa50c82-9381-4d06-bbd0-5f063ed38312",
+  "company": "Microsoft",
+  "title": "Software Engineer",
+  "location": "Redmond, WA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
+  "category": "SWE",
+  "posted": "2026-07-15",
+  "date_posted": 1784106196,
+  "active": true,
+  "first_seen": 1784564485.8354206,
+  "last_seen": 1784678336.2126446,
+  "in_feed": true,
+  "reason": null,
+  "group": "microsoft|software engineer",
+  "locations": [
+   "Redmond, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other"
+ },
+ {
   "id": "simplify:3ace8680-5997-4467-ad7e-82ecc656e241",
   "company": "Five Rings Capital",
   "title": "Campus Full Time - Software Developer",
@@ -6565,6 +6662,33 @@
   ],
   "sponsorship": "Other",
   "group": "akuna capital university|junior quantitative developer strategist",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:58e0500b-3577-4e69-9d43-b710f8155f10",
+  "company": "NVIDIA",
+  "title": "Backend Compiler Engineer New Grad",
+  "location": "Canada, Santa Clara, CA",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242",
+  "category": "SWE",
+  "posted": "2026-07-13",
+  "date_posted": 1783900800,
+  "active": true,
+  "first_seen": 1784014543.6740808,
+  "last_seen": 1790204407,
+  "locations": [
+   "Canada",
+   "Santa Clara, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "nvidia|backend compiler engineer new grad",
   "in_feed": true,
   "reason": null
  },
@@ -7213,6 +7337,57 @@
   "group": "figma|data scientist core data",
   "in_feed": true,
   "reason": null
+ },
+ {
+  "id": "simplify:cff3ff4e-4715-480b-b754-520ffd3968d5",
+  "first_seen": 1796247822,
+  "company": "Amazon",
+  "title": "Member of Technical Staff - Frontier AI & Robotics",
+  "location": "United States",
+  "url": "https://amazon.jobs/en/jobs/10618478/member-of-technical-staff-frontier-ai-robotics-far",
+  "category": "ML",
+  "posted": "2026-12-02",
+  "date_posted": 1796169856,
+  "active": false,
+  "locations": [
+   "United States"
+  ],
+  "region": "US",
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "amazon|member of technical staff frontier ai robotics",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796333811,
+  "last_seen": 1796333811
+ },
+ {
+  "id": "simplify:f40b30d4-bec6-411a-88e9-7307cfbd07f8",
+  "first_seen": 1796092727,
+  "company": "Apple",
+  "title": "Systems Software Engineer",
+  "location": "San Diego, CA",
+  "url": "https://jobs.apple.com/en-us/details/200695350",
+  "category": "SWE",
+  "posted": "2026-11-30",
+  "date_posted": 1796082140,
+  "active": false,
+  "locations": [
+   "San Diego, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "apple|systems software engineer",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796333811,
+  "last_seen": 1796333811
  },
  {
   "id": "simplify:0b03f09e-f8ed-4344-8984-f9e750cc2440",
@@ -8131,6 +8306,29 @@
   "reason": "closed",
   "closed_at": 1794283899,
   "last_seen": 1794283899
+ },
+ {
+  "id": "simplify:ad7ee672-286b-4929-9c20-6a5cdab58d98",
+  "first_seen": 1793752918,
+  "company": "ServiceNow",
+  "title": "Software Engineer - Agent Eval Platform",
+  "location": "Mountain View, CA",
+  "url": "https://jobs.smartrecruiters.com/ServiceNow/744000159509479",
+  "category": "SWE",
+  "posted": "2026-11-03",
+  "date_posted": 1793744959,
+  "active": false,
+  "locations": [
+   "Mountain View, CA"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "servicenow|software engineer agent eval platform",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796333811,
+  "last_seen": 1796333811
  },
  {
   "id": "simplify:04b02353-a9e6-4727-b867-58601de9c53b",
@@ -10942,6 +11140,32 @@
   "reason": "closed",
   "closed_at": 1790149819,
   "last_seen": 1790149819
+ },
+ {
+  "id": "simplify:b4e7a187-9537-4e72-8b27-c8d54faf0118",
+  "first_seen": 1791127536,
+  "company": "Microsoft",
+  "title": "Software Engineering - Commercial Engineering & AI - Ceai",
+  "location": "Redmond, WA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393556914839",
+  "category": "SWE",
+  "posted": "2026-09-14",
+  "date_posted": 1789425238,
+  "active": false,
+  "locations": [
+   "Redmond, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|software engineering commercial engineering ai ceai",
+  "in_feed": false,
+  "reason": "closed",
+  "last_seen": 1796333811,
+  "closed_at": 1796333811
  },
  {
   "id": "simplify:a5015239-b0f5-4194-ba7b-fc8c2eac8c28",
@@ -15154,23 +15378,6 @@
   "group": "cerebras|software engineer tools infrastructure devops"
  },
  {
-  "id": "simplify:3aa50c82-9381-4d06-bbd0-5f063ed38312",
-  "company": "Microsoft",
-  "title": "Software Engineer",
-  "location": "Redmond, WA",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
-  "category": "SWE",
-  "posted": "2026-07-15",
-  "date_posted": 1784106196,
-  "active": false,
-  "first_seen": 1784564485.8354206,
-  "last_seen": 1784678336.2126446,
-  "in_feed": false,
-  "closed_at": 1784678336,
-  "reason": "closed",
-  "group": "microsoft|software engineer"
- },
- {
   "id": "simplify:1fa3e9a7-321d-47ac-ac1b-3223f34a6cbf",
   "company": "Tesla",
   "title": "Data Labeler",
@@ -15565,34 +15772,6 @@
   "in_feed": false,
   "reason": "closed",
   "closed_at": 1793150869
- },
- {
-  "id": "simplify:58e0500b-3577-4e69-9d43-b710f8155f10",
-  "company": "NVIDIA",
-  "title": "Backend Compiler Engineer New Grad",
-  "location": "Canada, Santa Clara, CA",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242",
-  "category": "SWE",
-  "posted": "2026-07-13",
-  "date_posted": 1783900800,
-  "active": false,
-  "first_seen": 1784014543.6740808,
-  "last_seen": 1790204407,
-  "locations": [
-   "Canada",
-   "Santa Clara, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's",
-   "PhD"
-  ],
-  "sponsorship": "Other",
-  "group": "nvidia|backend compiler engineer new grad",
-  "in_feed": false,
-  "reason": "closed",
-  "closed_at": 1790204407
  },
  {
   "id": "simplify:3280f6de-005d-4216-bc5c-c1052e58d650",
