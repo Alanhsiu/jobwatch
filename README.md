@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[alanhsiu.github.io/jobwatch](https://alanhsiu.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_194 open new-grad roles at 46 companies · list last changed 2026-12-04 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · ByteDance 32 · Amazon 25 · Apple 12 · Palantir 12 · NVIDIA 10 · Anduril 7 · Microsoft 7 · Shield AI 6 · …
+_309 open new-grad roles at 50 companies · list last changed 2026-12-05 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 105 · ByteDance 32 · Amazon 26 · Apple 12 · Palantir 12 · NVIDIA 10 · Microsoft 9 · Anduril 7 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -205,6 +205,99 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 ## Current roles
 <!-- JOBS:START -->
 <details>
+<summary>TikTok (105)</summary>
+
+- [AI Data Strategy Program Manager Graduate - AI Data Service and Operations](https://lifeattiktok.com/search/7714311398222809397) — San Jose, CA · posted 2026-12-02 · ML · BS
+- [Backend Software Engineer - Data Lifecycle Management](https://lifeattiktok.com/search/7710030288165996805) — San Jose, CA · posted 2026-11-25 · SWE · BS
+- [Software Engineer Graduate - Data Ecosystem - 2027 Start](https://lifeattiktok.com/search/7685769994391832837) — San Jose, CA · posted 2026-10-14 · SWE · BS/MS
+- [Research Scientist Graduate](https://lifeattiktok.com/search/7695929967028750645) — Seattle, WA · posted 2026-10-13 · ML · BS/MS
+- [Machine Learning Engineer Graduate - Conversational AI](https://lifeattiktok.com/search/7670685495206857013) · [2](https://lifeattiktok.com/search/7670686314588801333) — Seattle, WA; San Jose, CA · posted 2026-10-09 · ML · BS
+- [Machine Learning Engineer Graduate - E-Commerce User Growth](https://lifeattiktok.com/search/7694353236283935029) — Seattle, WA · posted 2026-10-08 · ML · BS/MS
+- [Machine Learning Engineer New Grad - E-Commerce User Growth](https://lifeattiktok.com/search/7694352871949682997) — San Jose, CA · posted 2026-10-08 · ML · BS/MS
+- [Machine Learning Engineer Graduate - E-Commerce Knowledge Graph](https://lifeattiktok.com/search/7694054165508557109) · [2](https://lifeattiktok.com/search/7679156878833682693) — Seattle, WA; San Jose, CA · posted 2026-10-08 · ML · BS/MS
+- [Machine Learning Engineer Graduate - E-Commerce Recommendation Video](https://lifeattiktok.com/search/7686999927260105013) · [2](https://lifeattiktok.com/search/7678145401619237173) — San Jose, CA; Seattle, WA · posted 2026-09-18 · ML · BS
+- [Data Engineer Graduate](https://lifeattiktok.com/search/7681779180341709109) — San Jose, CA · posted 2026-09-07 · ML · BS/MS
+- [Data Engineer Graduate - Data Platform E-commerce](https://lifeattiktok.com/search/7676253726624024837) — San Jose, CA · posted 2026-08-26 · ML · BS/MS
+- [Data Engineer Graduate - Data Platform Global Live](https://lifeattiktok.com/search/7678120538997098805) · [2](https://lifeattiktok.com/search/7675484418022181173) — San Jose, CA · posted 2026-08-26 · ML · BS/MS
+- [Graduate Software Engineer - TikTok Search Data Infra](https://lifeattiktok.com/search/7675829388634392837) — San Jose, CA · posted 2026-08-20 · SWE · BS/MS
+- [Machine Learning Engineer Graduate - E-Commerce Governance](https://lifeattiktok.com/search/7674023327725373701) · [2](https://lifeattiktok.com/search/7674025781001062709) — San Jose, CA; Seattle, WA · posted 2026-08-17 · ML · BS/MS
+- [Data Scientist Graduate - Multimedia](https://lifeattiktok.com/search/7673672141010815237) · [2](https://lifeattiktok.com/search/7670288355678177589) — San Jose, CA · posted 2026-08-15 · ML · BS/MS
+- [Software Engineer Graduate - Foundation Platform](https://lifeattiktok.com/search/7673674252889246005) · [2](https://lifeattiktok.com/search/7670276769459456309) — San Jose, CA · posted 2026-08-14 · SWE · BS/MS
+- [Software Engineer Graduate - Ads Infra](https://lifeattiktok.com/search/7673409179353139461) — San Jose, CA · posted 2026-08-14 · SWE · BS
+- [Software Engineer Graduate - Video-on-Demand Algorithm](https://lifeattiktok.com/search/7673674249270839557) · [2](https://lifeattiktok.com/search/7670282906426476853) — San Jose, CA · posted 2026-08-14 · SWE · BS/MS
+- [LLM Post-Training Engineer Graduate - Research & Product](https://lifeattiktok.com/search/7673672141012093189) — San Jose, CA · posted 2026-08-14 · ML · MS
+- [Software Engineer Graduate - Media Engine](https://lifeattiktok.com/search/7673667938889009461) — San Jose, CA · posted 2026-08-14 · SWE · MS
+- [Backend Software Engineer Graduate - Creation Platform](https://lifeattiktok.com/search/7673669198965278981) · [2](https://lifeattiktok.com/search/7670292836050422021) — San Jose, CA · posted 2026-08-14 · SWE · BS/MS
+- [Software Engineer Graduate - Recommendation Infrastructure](https://lifeattiktok.com/search/7673284715407886597) — San Jose, CA · posted 2026-08-13 · SWE · BS
+- [Backend Software Engineer New Grad - Creator Strategy](https://lifeattiktok.com/search/7672976491146004741) — San Jose, CA · posted 2026-08-13 · SWE · BS
+- [Software Engineer Graduate - Recommendation Architecture - Feeds Infrastructure](https://lifeattiktok.com/search/7672530785573980421) — Seattle, WA · posted 2026-08-13 · SWE · BS
+- [Graduate Software Engineer - Media Engine](https://lifeattiktok.com/search/7670367152357673221) — San Jose, CA · posted 2026-08-12 · SWE · BS
+- [Large Language Model Post-training Engineer Graduate - Research & Product](https://lifeattiktok.com/search/7670285949976201477) — San Jose, CA · posted 2026-08-12 · ML · BS
+- [Software Engineer Graduate - Recommendation](https://lifeattiktok.com/search/7672517471946000645) — San Jose, CA · posted 2026-08-12 · SWE · BS
+- [Machine Learning Engineer Graduate - E-Commerce Recommendation Mall](https://lifeattiktok.com/search/7672915427278457141) · [2](https://lifeattiktok.com/search/7672911151560296709) — San Jose, CA; Seattle, WA · posted 2026-08-12 · ML · BS
+- [Machine Learning Engineer Graduate - TikTok Vertical Recommendation](https://lifeattiktok.com/search/7672532275557583157) — San Jose, CA · posted 2026-08-12 · ML · BS
+- [Backend Engineer Graduate - TikTok Vertical Recommendation Architecture - 2027 Start](https://lifeattiktok.com/search/7672532801686571317) — San Jose, CA · posted 2026-08-12 · SWE · BS
+- [Big Data Engineer Graduate - TikTok Recommendation Architecture](https://lifeattiktok.com/search/7672518398222387461) — San Jose, CA · posted 2026-08-12 · ML · BS
+- [AI Infrastructure Engineer Graduate - Recommendation & LLM](https://lifeattiktok.com/search/7672654026594093317) — San Jose, CA · posted 2026-08-12 · ML · BS
+- [Machine Learning Engineer Graduate - E-Commerce Recommendation Foundation](https://lifeattiktok.com/search/7672880386574338309) · [2](https://lifeattiktok.com/search/7672882500030138629) — Seattle, WA; San Jose, CA · posted 2026-08-12 · ML · BS
+- [Recommendation Architecture AI/ML Infrastructure Engineer Graduate - Data-Arch-Tiktok Live](https://lifeattiktok.com/search/7670876337129425205) — San Jose, CA · posted 2026-08-07 · ML · BS/MS
+- [Backend Software Engineer Graduate - Data Lifecycle Management](https://lifeattiktok.com/search/7670391173613160757) — San Jose, CA · posted 2026-08-07 · SWE · BS/MS
+- [Backend Software Engineer Graduate - Privacy and Security - Product](https://lifeattiktok.com/search/7670387719826786565) — San Jose, CA · posted 2026-08-07 · SWE · BS/MS
+- [Machine Learning Engineer Graduate - E-Commerce Recommendation/Search Alliance](https://lifeattiktok.com/search/7669913085331409205) · [2](https://lifeattiktok.com/search/7669910326745434421) — San Jose, CA; Seattle, WA · posted 2026-08-06 · ML · BS
+- [Machine Learning Engineer Graduate - E-Commerce Recommendation Live](https://lifeattiktok.com/search/7670285495593273605) · [2](https://lifeattiktok.com/search/7670285949553707317) — San Jose, CA; Seattle, WA · posted 2026-08-06 · ML · BS
+- [Software Engineer Graduate - Data Arch - E-commerce](https://lifeattiktok.com/search/7668582542044072245) — Seattle, WA · posted 2026-08-06 · SWE · BS/MS
+- [Software Engineer Graduate - Multiple Teams](https://lifeattiktok.com/search/7668582086900680965) — Seattle, WA · posted 2026-08-06 · SWE · BS/MS
+- [Software Engineer Graduate - Global E-commerce-Search - 2027 Start](https://lifeattiktok.com/search/7670558992960358661) — Seattle, WA · posted 2026-08-06 · SWE · BS/MS
+- [Graduate Software Engineer - Global CRM](https://lifeattiktok.com/search/7668554579301124357) — San Jose, CA · posted 2026-08-06 · SWE · BS/MS
+- [Frontend Software Engineer Graduate - Global E-commerce](https://lifeattiktok.com/search/7668828193675036981) — Seattle, WA · posted 2026-08-04 · SWE · BS
+- [Data Engineer Graduate - Monetization Data](https://lifeattiktok.com/search/7668550561096665397) — San Jose, CA · posted 2026-08-04 · ML · BS/MS
+- [Backend Software Engineer Graduate - Global E-commerce](https://lifeattiktok.com/search/7668827379083823413) · [2](https://lifeattiktok.com/search/7668824169648097541) — Seattle, WA; San Jose, CA · posted 2026-08-04 · SWE · BS
+- [Data Scientist Graduate - TikTok Product](https://lifeattiktok.com/search/7669654422861383941) — San Jose, CA · posted 2026-08-04 · ML · BS/MS
+- [Graduate Software Engineer](https://lifeattiktok.com/search/7668566347702569269) — San Jose, CA · posted 2026-08-04 · SWE · BS/MS
+- [Machine Learning Engineer Graduate - Commerce Ads - 2027 Start](https://lifeattiktok.com/search/7669711968024430853) — San Jose, CA · posted 2026-08-04 · ML · BS
+- [Machine Learning Engineer Graduate - Ads Signal & Measurement](https://lifeattiktok.com/search/7669700358734170373) — San Jose, CA · posted 2026-08-04 · ML · BS/MS/PhD
+- [Backend Software Engineer Graduate - Digital Content Center](https://lifeattiktok.com/search/7668843238309824773) — San Jose, CA · posted 2026-08-04 · SWE · BS/MS
+- [Machine Learning Engineer New Grad - Performance Monetization](https://lifeattiktok.com/search/7669691374918011141) — San Jose, CA · posted 2026-08-04 · ML · BS
+- [Machine Learning Engineer Graduate - Data Search Recommendation Global E-Commerce](https://lifeattiktok.com/search/7668384123840514309) — Seattle, WA · posted 2026-08-04 · ML · BS/MS
+- [Frontend Software Engineer Graduate - Global CRM](https://lifeattiktok.com/search/7668561079544154373) — San Jose, CA · posted 2026-08-04 · SWE · BS/MS
+- [Graduate Software Engineer - Transaction Platform](https://lifeattiktok.com/search/7668557209047894325) — San Jose, CA · posted 2026-08-04 · SWE · BS/MS
+- [Frontend Software Engineer New Grad - Ads Interface](https://lifeattiktok.com/search/7668569995571726597) — San Jose, CA · posted 2026-08-04 · SWE · BS/MS
+- [Machine Learning Engineer Graduate - Brand Ads](https://lifeattiktok.com/search/7668663594419374341) — San Jose, CA · posted 2026-08-04 · ML · MS
+- [Graduate Software Engineer - Ads Interface](https://lifeattiktok.com/search/7668855346857019701) — San Jose, CA · posted 2026-08-04 · SWE · BS/MS
+- [Software Engineer New Grad - Ads Infrastructure](https://lifeattiktok.com/search/7668879883938203957) — San Jose, CA · posted 2026-08-04 · SWE · BS/MS
+- [Machine Learning Engineer New Grad - Search Ads](https://lifeattiktok.com/search/7669698543896054069) — San Jose, CA · posted 2026-08-04 · ML · BS/MS/PhD
+- [Machine Learning Engineer Graduate - App Ads and Gaming](https://lifeattiktok.com/search/7669709290431236357) — San Jose, CA · posted 2026-08-04 · ML · BS
+- [Graduate Machine Learning Engineer](https://lifeattiktok.com/search/7669702699627661573) — San Jose, CA · posted 2026-08-04 · ML · MS
+- [Machine Learning Engineer Graduate - Lead Ads](https://lifeattiktok.com/search/7669707604717209861) — San Jose, CA · posted 2026-08-04 · ML · BS/MS/PhD
+- [Machine Learning Engineer New Grad - Recommendation](https://lifeattiktok.com/search/7663389745178757429) — San Jose, CA · posted 2026-08-03 · ML · BS
+- [Research Scientist New Grad - Recommendation](https://lifeattiktok.com/search/7663388039600883973) — San Jose, CA · posted 2026-08-03 · ML · BS/PhD
+- [Machine Learning Engineer New Grad - Trust and Safety](https://lifeattiktok.com/search/7665991852209932597) — San Jose, CA · posted 2026-08-03 · ML · BS/MS
+- [Machine Learning Engineer Graduate - Trust and Safety](https://lifeattiktok.com/search/7665994926854555909) — Seattle, WA · posted 2026-08-03 · ML · BS/MS
+- [Research Engineer Graduate - Monetization Technology - Business Integrity](https://lifeattiktok.com/search/7667769079948347701) — San Jose, CA · posted 2026-08-03 · ML · BS/MS
+- [Research Scientist - Monetization Technology - Business Integrity](https://lifeattiktok.com/search/7667770207780194613) — San Jose, CA · posted 2026-08-03 · ML · BS/MS
+- [Backend Software Engineer Graduate - Risk & Response](https://lifeattiktok.com/search/7663032057264244997) — Seattle, WA · posted 2026-08-03 · SWE · BS
+- [Backend Software Engineer - Machine Moderation Platform](https://lifeattiktok.com/search/7663036950303050037) — Seattle, WA · posted 2026-08-03 · SWE · BS
+- [Backend Software Engineer Graduate - Business Governance](https://lifeattiktok.com/search/7663042453461600517) — San Jose, CA · posted 2026-08-03 · SWE · BS
+- [Backend Software Engineer New Grad - Feed Safety](https://lifeattiktok.com/search/7663028952600807733) — Seattle, WA · posted 2026-08-03 · SWE · BS/MS/PhD
+- [Backend Software Engineer New Grad - Emerging Products & AI Safety](https://lifeattiktok.com/search/7663036952090347829) — San Jose, CA · posted 2026-08-03 · SWE · BS/MS
+- [Backend Software Engineer New Grad - Trust & Safety](https://lifeattiktok.com/search/7664533229944178949) · [2](https://lifeattiktok.com/search/7665994926887291189) — Seattle, WA; San Jose, CA · posted 2026-08-03 · SWE · BS/MS/PhD
+- [Machine Learning Engineer Graduate](https://lifeattiktok.com/search/7665797203155896581) · [2](https://lifeattiktok.com/search/7667344113001384197) · [3](https://lifeattiktok.com/search/7667346543553710389) — San Jose, CA · posted 2026-08-03 · ML · BS/MS
+- [Machine Learning Engineer New Grad - Data Search Visual Search](https://lifeattiktok.com/search/7667349591747758341) — San Jose, CA · posted 2026-08-03 · ML · BS/MS
+- [Design Engineering Graduate](https://lifeattiktok.com/search/7667837906192877829) — San Jose, CA · posted 2026-08-03 · SWE · BS/MS
+- [Machine Learning Engineer New Grad](https://lifeattiktok.com/search/7668376903708281141) — Seattle, WA · posted 2026-08-03 · ML · BS/MS
+- [Machine Learning Engineer Graduate - Ads Delivery](https://lifeattiktok.com/search/7668660365135808821) — San Jose, CA · posted 2026-08-03 · ML · BS/MS
+- [Machine Learning Engineer Graduate - Monetization Technology - Ads Core Global](https://lifeattiktok.com/search/7668592348941273349) — San Jose, CA · posted 2026-08-03 · ML · BS/MS
+- [Software Engineer New Grad - Business Integrity](https://lifeattiktok.com/search/7668592494649690421) — San Jose, CA · posted 2026-08-03 · SWE · BS/MS
+- [Machine Learning Engineer Graduate - Ads Targeting](https://lifeattiktok.com/search/7668629846058223877) — San Jose, CA · posted 2026-08-03 · ML · BS/MS
+- [Machine Learning Infrastructure Engineer New Grad - Ads Infra](https://lifeattiktok.com/search/7668693662561634613) — San Jose, CA · posted 2026-08-03 · ML · BS/MS
+- [Software Engineer Graduate - Ads Delivery](https://lifeattiktok.com/search/7668662545059023157) — San Jose, CA · posted 2026-08-03 · SWE · BS/MS
+- [Software Engineer Graduate - MLOps](https://lifeattiktok.com/search/7668700671828707589) — San Jose, CA · posted 2026-08-03 · SWE · BS/MS
+- [Software Engineer/Mobile Engineer New Grad - Ads Core Demonstration](https://lifeattiktok.com/search/7668701834807101749) — San Jose, CA · posted 2026-08-03 · SWE · BS/MS
+- [Software Engineer New Grad - Ads Measurement Signal Technology](https://lifeattiktok.com/search/7668717356843977013) — San Jose, CA · posted 2026-08-03 · SWE · BS/MS
+- [Software Engineer New Grad - Ads Signal & Measurement](https://lifeattiktok.com/search/7668724383120804149) — San Jose, CA · posted 2026-08-03 · SWE · BS/MS
+
+</details>
+<details>
 <summary>ByteDance (32)</summary>
 
 - [Software Engineer Graduate - Infrastructure Distributed Storage](https://jobs.bytedance.com/en/position/7714132455716948277/detail) — San Jose, CA · posted 2026-12-02 · SWE · BS
@@ -239,8 +332,9 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details>
-<summary>Amazon (25)</summary>
+<summary>Amazon (26)</summary>
 
+- [Software Development Engineer - AWS Neuron Graph Compiler](https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler) — Cupertino, CA · posted 2026-12-04 · SWE
 - [Software Developer Engineer](https://amazon.jobs/en/jobs/10616800/software-dev-engineer) — San Jose, CA, San José Province, San José, Costa Rica · posted 2026-11-30 · SWE · BS
 - [Front-End Engineer](https://amazon.jobs/en/jobs/10610793/front-end-engineer-2027-us) — Seattle, WA · posted 2026-11-24 · SWE · BS
 - [Software Development Engineer - Robotics](https://amazon.jobs/en/jobs/10607764/software-development-engineer-robotics-2027) · [2](https://amazon.jobs/en/jobs/10567489/software-development-engineer-robotics-early-career-2027) — Austin, TX, North Reading, MA, Westborough, MA; Seattle, WA, Nashville, TN, Austin, TX · posted 2026-11-18 · SWE · BS
@@ -308,6 +402,14 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
+<summary>Microsoft (9)</summary>
+
+- [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557113844) · [2](https://apply.careers.microsoft.com/careers/job/1970393557113257) · [3](https://apply.careers.microsoft.com/careers/job/1970393556972217) · [4](https://apply.careers.microsoft.com/careers/job/1970393557075456) · [5](https://apply.careers.microsoft.com/careers/job/1970393557053863) · [6](https://apply.careers.microsoft.com/careers/job/1970393557053350) · [7](https://apply.careers.microsoft.com/careers/job/1970393557025694) — Annapolis Junction, MD; Redmond, WA; United States; Reston, VA; Redmond, WA, Reston, VA · posted 2026-12-04 · SWE · BS/MS
+- [Software Engineer-Securing AI](https://apply.careers.microsoft.com/careers/job/1970393557073425) — Redmond, WA · posted 2026-11-24 · SWE · BS/MS
+- [Software Engineer - Ctj - Poly](https://apply.careers.microsoft.com/careers/job/1970393556860973) — Annapolis Junction, MD, Reston, VA · posted 2026-06-18 · SWE · BS
+
+</details>
+<details open>
 <summary>Anduril (7)</summary>
 
 - [Early Career Firmware Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5246141007) — Costa Mesa, CA · posted 2026-09-22 · HW · BS/MS
@@ -315,13 +417,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 - [Mission Software Engineer - Undersea Reconnaissance & Strike](https://boards.greenhouse.io/andurilindustries/jobs/5226473007) · [2](https://boards.greenhouse.io/andurilindustries/jobs/5226471007) · [3](https://boards.greenhouse.io/andurilindustries/jobs/5221253007) — Washington, DC; Boston, MA; Quincy, MA · posted 2026-09-01 · SWE
 - [Software Engineer - Tracking](https://boards.greenhouse.io/andurilindustries/jobs/5215629007) — Fort Collins, CO, Broomfield, CO · posted 2026-08-19 · SWE · BS
 - [Software Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5162263007) — Boston, MA, Seattle, WA, Newport Beach, CA · posted 2026-06-11 · SWE · BS/MS
-
-</details>
-<details open>
-<summary>Microsoft (7)</summary>
-
-- [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557113257) · [2](https://apply.careers.microsoft.com/careers/job/1970393556972217) · [3](https://apply.careers.microsoft.com/careers/job/1970393557075456) · [4](https://apply.careers.microsoft.com/careers/job/1970393557053863) · [5](https://apply.careers.microsoft.com/careers/job/1970393557053350) · [6](https://apply.careers.microsoft.com/careers/job/1970393557025694) — Redmond, WA; United States; Reston, VA; Redmond, WA, Reston, VA · posted 2026-12-02 · SWE · BS/MS
-- [Software Engineer - Ctj - Poly](https://apply.careers.microsoft.com/careers/job/1970393556860973) — Annapolis Junction, MD, Reston, VA · posted 2026-06-18 · SWE · BS
 
 </details>
 <details open>
@@ -427,6 +522,21 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 - [Junior Trader](https://www.akunacapital.com/careers/job/7773141/?gh_jid=7773141) — Chicago, IL · posted 2026-07-13 · Quant · BS/MS/PhD
 - [Junior Quantitative Researcher](https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541) — Chicago, IL · posted 2026-07-13 · Quant · BS/MS/PhD
 - [Junior Quantitative Developer & Strategist](https://www.akunacapital.com/careers/job/8016687/?gh_jid=8016687) — Chicago, IL · posted 2026-07-13 · Quant · BS/MS/PhD
+
+</details>
+<details open>
+<summary>Citadel (3)</summary>
+
+- [Sector Data Scientist - Central Team](https://www.citadel.com/careers/details/sector-data-scientist-central-team/) — NYC · posted 2026-07-27 · ML · BS/MS
+- [Quantitative Research Analyst University Graduate](https://www.citadel.com/careers/details/quantitative-research-analyst-university-graduate-us/) — Greenwich, CT, Miami, FL, NYC · posted 2026-07-06 · Quant · BS/MS
+- [Software Engineer – University Graduate](https://www.citadel.com/careers/details/software-engineer-university-graduate-us/) — Greenwich, CT, Houston, TX, Miami, FL · posted 2026-07-06 · SWE
+
+</details>
+<details open>
+<summary>Citadel Securities (3)</summary>
+
+- [Graduate Software Engineer](https://www.citadelsecurities.com/careers/details/software-engineer-university-graduate-us/) — Miami, FL, NYC · posted 2026-07-06 · SWE · BS/MS/PhD
+- [Quantitative Trader – University Graduate](https://www.citadelsecurities.com/careers/details/quantitative-trader-university-graduate-us-miami/) · [2](https://www.citadelsecurities.com/careers/details/quantitative-trader-university-graduate-us-new-york/) — Miami, FL; NYC · posted 2026-07-06 · Quant · BS/MS/PhD
 
 </details>
 <details open>
@@ -579,6 +689,12 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 <summary>Roblox (1)</summary>
 
 - [Software Engineer - Early Career](https://careers.roblox.com/jobs/8072244?gh_jid=8072244) — San Mateo, CA · posted 2026-08-05 · SWE · BS
+
+</details>
+<details open>
+<summary>Snap (1)</summary>
+
+- [Embedded Software Engineer - Camera - Level 3](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694-1) — San Diego, CA · posted 2026-12-04 · HW · BS
 
 </details>
 <details open>
