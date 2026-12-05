@@ -881,31 +881,6 @@
   "last_seen": 1794444664
  },
  {
-  "id": "simplify:f8dff735-83eb-4c12-bafc-e9568cf30001",
-  "first_seen": 1794283899,
-  "company": "Microsoft",
-  "title": "Software Engineer",
-  "location": "Redmond, WA",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393557053863",
-  "category": "SWE",
-  "posted": "2026-11-09",
-  "date_posted": 1794267495,
-  "active": true,
-  "locations": [
-   "Redmond, WA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "microsoft|software engineer",
-  "in_feed": true,
-  "reason": null,
-  "last_seen": 1795617499
- },
- {
   "id": "simplify:3dbb6972-d6ac-421f-a585-0e73f702f92a",
   "first_seen": 1794283899,
   "company": "Wolverine Trading",
@@ -8126,6 +8101,32 @@
   "reason": "closed",
   "closed_at": 1794638653,
   "last_seen": 1794638653
+ },
+ {
+  "id": "simplify:f8dff735-83eb-4c12-bafc-e9568cf30001",
+  "first_seen": 1794283899,
+  "company": "Microsoft",
+  "title": "Software Engineer",
+  "location": "Redmond, WA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557053863",
+  "category": "SWE",
+  "posted": "2026-11-09",
+  "date_posted": 1794267495,
+  "active": false,
+  "locations": [
+   "Redmond, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|software engineer",
+  "in_feed": false,
+  "reason": "closed",
+  "last_seen": 1796477381,
+  "closed_at": 1796477381
  },
  {
   "id": "simplify:4d117eb5-e4cd-4625-bc89-63338bb2dd70",
