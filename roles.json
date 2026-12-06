@@ -520,31 +520,6 @@
   "reason": null
  },
  {
-  "id": "simplify:0b03f09e-f8ed-4344-8984-f9e750cc2440",
-  "first_seen": 1795495899,
-  "company": "Microsoft",
-  "title": "Software Engineer-Securing AI",
-  "location": "Redmond, WA",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393557073425",
-  "category": "SWE",
-  "posted": "2026-11-24",
-  "date_posted": 1795488684,
-  "active": true,
-  "locations": [
-   "Redmond, WA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "microsoft|software engineer securing ai",
-  "in_feed": true,
-  "reason": null,
-  "last_seen": 1795617499
- },
- {
   "id": "simplify:eeb8a3d8-a05a-4abf-b269-e5682537a216",
   "first_seen": 1795231009,
   "company": "Apple",
@@ -7652,6 +7627,32 @@
   "reason": "closed",
   "closed_at": 1796333811,
   "last_seen": 1796333811
+ },
+ {
+  "id": "simplify:0b03f09e-f8ed-4344-8984-f9e750cc2440",
+  "first_seen": 1795495899,
+  "company": "Microsoft",
+  "title": "Software Engineer-Securing AI",
+  "location": "Redmond, WA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557073425",
+  "category": "SWE",
+  "posted": "2026-11-24",
+  "date_posted": 1795488684,
+  "active": false,
+  "locations": [
+   "Redmond, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|software engineer securing ai",
+  "in_feed": false,
+  "reason": "closed",
+  "last_seen": 1796564598,
+  "closed_at": 1796564598
  },
  {
   "id": "simplify:542753ed-5d89-4aa7-855f-a20530ae5084",

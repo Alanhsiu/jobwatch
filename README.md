@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[alanhsiu.github.io/jobwatch](https://alanhsiu.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_308 open new-grad roles at 50 companies · list last changed 2026-12-05 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 105 · ByteDance 32 · Amazon 26 · Apple 12 · Palantir 12 · NVIDIA 10 · Microsoft 8 · Anduril 7 · …
+_307 open new-grad roles at 50 companies · list last changed 2026-12-06 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 105 · ByteDance 32 · Amazon 26 · Apple 12 · Palantir 12 · NVIDIA 10 · Anduril 7 · Microsoft 7 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -402,14 +402,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
-<summary>Microsoft (8)</summary>
-
-- [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557113844) · [2](https://apply.careers.microsoft.com/careers/job/1970393557113257) · [3](https://apply.careers.microsoft.com/careers/job/1970393556972217) · [4](https://apply.careers.microsoft.com/careers/job/1970393557075456) · [5](https://apply.careers.microsoft.com/careers/job/1970393557053350) · [6](https://apply.careers.microsoft.com/careers/job/1970393557025694) — Annapolis Junction, MD; Redmond, WA; United States; Reston, VA; Redmond, WA, Reston, VA · posted 2026-12-04 · SWE · BS/MS
-- [Software Engineer-Securing AI](https://apply.careers.microsoft.com/careers/job/1970393557073425) — Redmond, WA · posted 2026-11-24 · SWE · BS/MS
-- [Software Engineer - Ctj - Poly](https://apply.careers.microsoft.com/careers/job/1970393556860973) — Annapolis Junction, MD, Reston, VA · posted 2026-06-18 · SWE · BS
-
-</details>
-<details open>
 <summary>Anduril (7)</summary>
 
 - [Early Career Firmware Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5246141007) — Costa Mesa, CA · posted 2026-09-22 · HW · BS/MS
@@ -417,6 +409,13 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 - [Mission Software Engineer - Undersea Reconnaissance & Strike](https://boards.greenhouse.io/andurilindustries/jobs/5226473007) · [2](https://boards.greenhouse.io/andurilindustries/jobs/5226471007) · [3](https://boards.greenhouse.io/andurilindustries/jobs/5221253007) — Washington, DC; Boston, MA; Quincy, MA · posted 2026-09-01 · SWE
 - [Software Engineer - Tracking](https://boards.greenhouse.io/andurilindustries/jobs/5215629007) — Fort Collins, CO, Broomfield, CO · posted 2026-08-19 · SWE · BS
 - [Software Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5162263007) — Boston, MA, Seattle, WA, Newport Beach, CA · posted 2026-06-11 · SWE · BS/MS
+
+</details>
+<details open>
+<summary>Microsoft (7)</summary>
+
+- [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557113844) · [2](https://apply.careers.microsoft.com/careers/job/1970393557113257) · [3](https://apply.careers.microsoft.com/careers/job/1970393556972217) · [4](https://apply.careers.microsoft.com/careers/job/1970393557075456) · [5](https://apply.careers.microsoft.com/careers/job/1970393557053350) · [6](https://apply.careers.microsoft.com/careers/job/1970393557025694) — Annapolis Junction, MD; Redmond, WA; United States; Reston, VA; Redmond, WA, Reston, VA · posted 2026-12-04 · SWE · BS/MS
+- [Software Engineer - Ctj - Poly](https://apply.careers.microsoft.com/careers/job/1970393556860973) — Annapolis Junction, MD, Reston, VA · posted 2026-06-18 · SWE · BS
 
 </details>
 <details open>
