@@ -1,5 +1,29 @@
 [
  {
+  "id": "simplify:a205b1c1-7868-488e-a537-af133025b629",
+  "first_seen": 1796658339,
+  "company": "Microsoft",
+  "title": "Software Engineering - CoreAI",
+  "location": "United States",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
+  "category": "SWE",
+  "posted": "2026-12-07",
+  "date_posted": 1796638609,
+  "active": true,
+  "locations": [
+   "United States"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|software engineering coreai",
+  "in_feed": true,
+  "reason": null
+ },
+ {
   "id": "simplify:6ffa1b67-1310-4d22-ac83-ad835ddadd12",
   "first_seen": 1796442067,
   "company": "Microsoft",
@@ -956,6 +980,35 @@
   "last_seen": 1794762967
  },
  {
+  "id": "simplify:e7b2cc70-862f-4045-bc00-627e408d80b1",
+  "first_seen": 1794016884,
+  "company": "Amazon",
+  "title": "Systems Development Engineer - AWS Commerce Platform-ADC",
+  "location": "Denver, CO",
+  "url": "https://amazon.jobs/en/jobs/10598815/systems-development-engineer-aws-commerce-platform-adc",
+  "category": "SWE",
+  "posted": "2026-11-06",
+  "date_posted": 1794008658,
+  "active": true,
+  "locations": [
+   "Denver, CO"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's",
+   "MBA",
+   "PharmD",
+   "PhD",
+   "Associate's"
+  ],
+  "sponsorship": "Other",
+  "group": "amazon|systems development engineer aws commerce platform adc",
+  "in_feed": true,
+  "reason": null,
+  "last_seen": 1795370053
+ },
+ {
   "id": "simplify:5b152919-6dd2-49e1-9338-9bec77d7fdd3",
   "first_seen": 1794016884,
   "company": "Microsoft",
@@ -1096,6 +1149,29 @@
   ],
   "sponsorship": "Other",
   "group": "amazon|software developer engineer 1 security platform",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:0c74a352-4296-467a-9bcb-81c9ed7c8465",
+  "first_seen": 1796658339,
+  "company": "Shield AI",
+  "title": "Engineer 1 New Grad - Software Integration",
+  "location": "Washington, DC",
+  "url": "https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252/application?embed=true",
+  "category": "HW",
+  "posted": "2026-11-04",
+  "date_posted": 1793750400,
+  "active": true,
+  "locations": [
+   "Washington, DC"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "shield ai|engineer 1 new grad software integration",
   "in_feed": true,
   "reason": null
  },
@@ -8389,36 +8465,6 @@
   "reason": "closed",
   "closed_at": 1794344043,
   "last_seen": 1794344043
- },
- {
-  "id": "simplify:e7b2cc70-862f-4045-bc00-627e408d80b1",
-  "first_seen": 1794016884,
-  "company": "Amazon",
-  "title": "Systems Development Engineer - AWS Commerce Platform-ADC",
-  "location": "Denver, CO",
-  "url": "https://amazon.jobs/en/jobs/10598815/systems-development-engineer-aws-commerce-platform-adc",
-  "category": "SWE",
-  "posted": "2026-11-06",
-  "date_posted": 1794008658,
-  "active": false,
-  "locations": [
-   "Denver, CO"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's",
-   "MBA",
-   "PharmD",
-   "PhD",
-   "Associate's"
-  ],
-  "sponsorship": "Other",
-  "group": "amazon|systems development engineer aws commerce platform adc",
-  "in_feed": false,
-  "reason": "closed",
-  "closed_at": 1795370053,
-  "last_seen": 1795370053
  },
  {
   "id": "simplify:8d9f37dc-7e91-4b54-8583-f266af7d0c8a",
