@@ -1,5 +1,28 @@
 [
  {
+  "id": "simplify:09b85c76-5ea9-4efa-a54a-fe5548e6c474",
+  "first_seen": 1796706692,
+  "company": "Apple",
+  "title": "Home Energy Software Engineer",
+  "location": "Cupertino, CA",
+  "url": "https://jobs.apple.com/en-us/details/200693245",
+  "category": "SWE",
+  "posted": "2026-12-07",
+  "date_posted": 1796687871,
+  "active": true,
+  "locations": [
+   "Cupertino, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "apple|home energy software engineer",
+  "in_feed": true,
+  "reason": null
+ },
+ {
   "id": "simplify:a205b1c1-7868-488e-a537-af133025b629",
   "first_seen": 1796658339,
   "company": "Microsoft",
@@ -20,6 +43,54 @@
   ],
   "sponsorship": "Other",
   "group": "microsoft|software engineering coreai",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:4a88a9f7-ee23-4b1d-a2d1-6a617ad1d074",
+  "first_seen": 1796706692,
+  "company": "Adobe",
+  "title": "Research Scientist New Grad",
+  "location": "San Jose, CA",
+  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587",
+  "category": "ML",
+  "posted": "2026-12-07",
+  "date_posted": 1796601600,
+  "active": true,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "adobe|research scientist new grad",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:ac19db3e-3d64-4efc-a30b-c416959ae317",
+  "first_seen": 1796706692,
+  "company": "Adobe",
+  "title": "Research Scientist/Engineer",
+  "location": "Seattle, WA",
+  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582",
+  "category": "ML",
+  "posted": "2026-12-07",
+  "date_posted": 1796601600,
+  "active": true,
+  "locations": [
+   "Seattle, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "adobe|research scientist engineer",
   "in_feed": true,
   "reason": null
  },
@@ -87,29 +158,6 @@
   ],
   "sponsorship": "Other",
   "group": "snap|embedded software engineer camera level 3",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:9d565854-e38d-4ddd-aca0-b1bebd056765",
-  "first_seen": 1796382363,
-  "company": "Aurora Innovation",
-  "title": "Software Engineer - Customer Experience",
-  "location": "Dallas, TX",
-  "url": "https://jobs.ashbyhq.com/aurora-operations-inc/dff3de6a-d620-46ce-88b6-347f433f370e/application?embed=true",
-  "category": "SWE",
-  "posted": "2026-12-03",
-  "date_posted": 1796256000,
-  "active": true,
-  "locations": [
-   "Dallas, TX"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "aurora innovation|software engineer customer experience",
   "in_feed": true,
   "reason": null
  },
@@ -3163,31 +3211,6 @@
   "reason": null
  },
  {
-  "id": "simplify:e5efd84d-ee5e-47b6-8b5c-f101e7094c9f",
-  "first_seen": 1792762544,
-  "company": "Apple",
-  "title": "Software Engineer - Infrastructure Services - Cloud Network Fault Tolerance",
-  "location": "California",
-  "url": "https://jobs.apple.com/en-us/details/200679765",
-  "category": "SWE",
-  "posted": "2026-08-25",
-  "date_posted": 1787626810,
-  "active": true,
-  "locations": [
-   "California"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's",
-   "PhD"
-  ],
-  "sponsorship": "Other",
-  "group": "apple|software engineer infrastructure services cloud network fault tolerance",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:9ecb4578-6a8a-4f73-ac53-0651cbbd7167",
   "company": "Amazon",
   "title": "Software Development Engineer - Amazon Leo",
@@ -3558,31 +3581,6 @@
   ],
   "sponsorship": "Other",
   "group": "wolverine trading|entry level c software engineer",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:e5f41de9-f6f5-454c-b80a-c5df9b9e417a",
-  "company": "Applied Intuition",
-  "title": "Research Engineer New Grad",
-  "location": "Sunnyvale, CA",
-  "url": "https://jobs.ashbyhq.com/applied/45fc41cd-8280-4010-ba1f-def6114b3e39/application?embed=true",
-  "category": "ML",
-  "posted": "2026-08-15",
-  "date_posted": 1786754505,
-  "active": true,
-  "first_seen": 1786806887.9321232,
-  "last_seen": 1789521191.4314806,
-  "locations": [
-   "Sunnyvale, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Master's",
-   "PhD"
-  ],
-  "sponsorship": "Other",
-  "group": "applied intuition|research engineer new grad",
   "in_feed": true,
   "reason": null
  },
@@ -7652,6 +7650,31 @@
   "reason": "closed",
   "closed_at": 1796382363,
   "last_seen": 1796382363
+ },
+ {
+  "id": "simplify:9d565854-e38d-4ddd-aca0-b1bebd056765",
+  "first_seen": 1796382363,
+  "company": "Aurora Innovation",
+  "title": "Software Engineer - Customer Experience",
+  "location": "Dallas, TX",
+  "url": "https://jobs.ashbyhq.com/aurora-operations-inc/dff3de6a-d620-46ce-88b6-347f433f370e/application?embed=true",
+  "category": "SWE",
+  "posted": "2026-12-03",
+  "date_posted": 1796256000,
+  "active": false,
+  "locations": [
+   "Dallas, TX"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "aurora innovation|software engineer customer experience",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796706692,
+  "last_seen": 1796706692
  },
  {
   "id": "simplify:cff3ff4e-4715-480b-b754-520ffd3968d5",
@@ -12321,6 +12344,33 @@
   "closed_at": 1792762544
  },
  {
+  "id": "simplify:e5efd84d-ee5e-47b6-8b5c-f101e7094c9f",
+  "first_seen": 1792762544,
+  "company": "Apple",
+  "title": "Software Engineer - Infrastructure Services - Cloud Network Fault Tolerance",
+  "location": "California",
+  "url": "https://jobs.apple.com/en-us/details/200679765",
+  "category": "SWE",
+  "posted": "2026-08-25",
+  "date_posted": 1787626810,
+  "active": false,
+  "locations": [
+   "California"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "apple|software engineer infrastructure services cloud network fault tolerance",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796706692,
+  "last_seen": 1796706692
+ },
+ {
   "id": "simplify:31f44b7e-6d0d-463a-802d-ce894a00130f",
   "company": "TikTok",
   "title": "Machine Learning Engineer - E-Commerce Knowledge Graph",
@@ -12834,6 +12884,32 @@
   "in_feed": false,
   "reason": "closed",
   "closed_at": 1789645945
+ },
+ {
+  "id": "simplify:e5f41de9-f6f5-454c-b80a-c5df9b9e417a",
+  "company": "Applied Intuition",
+  "title": "Research Engineer New Grad",
+  "location": "Sunnyvale, CA",
+  "url": "https://jobs.ashbyhq.com/applied/45fc41cd-8280-4010-ba1f-def6114b3e39/application?embed=true",
+  "category": "ML",
+  "posted": "2026-08-15",
+  "date_posted": 1786754505,
+  "active": false,
+  "first_seen": 1786806887.9321232,
+  "last_seen": 1796706692,
+  "locations": [
+   "Sunnyvale, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "applied intuition|research engineer new grad",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796706692
  },
  {
   "id": "simplify:8b82242b-ee49-413d-9ba5-a840c2dc3385",
@@ -15807,10 +15883,11 @@
   "region": "US",
   "degrees": [],
   "sponsorship": "Other",
-  "in_feed": false,
+  "in_feed": true,
   "closed_at": 1789570473,
-  "reason": "closed",
-  "group": "tesla|data collection operator optimus afternoon shift"
+  "reason": "untracked",
+  "group": "tesla|data collection operator optimus afternoon shift",
+  "why": "title"
  },
  {
   "id": "simplify:0e014b55-7295-4b7b-817a-ee4f8de89e5f",
