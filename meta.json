@@ -4,31 +4,31 @@
  "repo": "Alanhsiu/jobwatch",
  "branch": "main",
  "pages_url": "https://alanhsiu.github.io/jobwatch/",
- "last_run": 1796706692,
- "last_change": 1796706692,
+ "last_run": 1796755700,
+ "last_change": 1796755700,
  "last_result": "ok",
  "feed": {
-  "records": 18101,
-  "active": 3107,
-  "fetched_at": 1796706692,
+  "records": 18119,
+  "active": 3113,
+  "fetched_at": 1796755700,
   "attempts": 1
  },
  "counts": {
-  "active": 310,
-  "closed": 432,
+  "active": 309,
+  "closed": 433,
   "untracked": 39,
   "groups": 263,
   "companies": 49,
-  "new_this_run": 3,
+  "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 3,
+  "closed_this_run": 1,
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 136,
+  "category": 137,
   "phd": 141,
   "title": 15,
-  "region": 39,
+  "region": 38,
   "sponsorship": 0,
   "age": 26
  },
@@ -541,7 +541,7 @@
    "denied": 0
   },
   "microsoft": {
-   "active": 8,
+   "active": 7,
    "all_time": 53,
    "names": [
     "Microsoft"
@@ -996,8 +996,8 @@
   }
  },
  "telegram": {
-  "mode": "sent",
-  "delivered": 3,
+  "mode": "none",
+  "delivered": 0,
   "failed_chunks": 0,
   "creds": true
  },
