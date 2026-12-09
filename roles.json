@@ -1,24 +1,27 @@
 [
  {
-  "id": "simplify:09b85c76-5ea9-4efa-a54a-fe5548e6c474",
-  "first_seen": 1796706692,
-  "company": "Apple",
-  "title": "Home Energy Software Engineer",
-  "location": "Cupertino, CA",
-  "url": "https://jobs.apple.com/en-us/details/200693245",
+  "id": "simplify:aefd4461-4a5e-4662-b8ec-244ffd308dbd",
+  "first_seen": 1796792007,
+  "company": "Microsoft",
+  "title": "Software Engineer",
+  "location": "Annapolis Junction, MD, Redmond, WA, Reston, VA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557113820",
   "category": "SWE",
-  "posted": "2026-12-07",
-  "date_posted": 1796687871,
+  "posted": "2026-12-08",
+  "date_posted": 1796772006,
   "active": true,
   "locations": [
-   "Cupertino, CA"
+   "Annapolis Junction, MD",
+   "Redmond, WA",
+   "Reston, VA"
   ],
   "region": "US",
   "degrees": [
-   "Bachelor's"
+   "Bachelor's",
+   "Master's"
   ],
   "sponsorship": "Other",
-  "group": "apple|home energy software engineer",
+  "group": "microsoft|software engineer",
   "in_feed": true,
   "reason": null
  },
@@ -7601,6 +7604,31 @@
   "group": "figma|data scientist core data",
   "in_feed": true,
   "reason": null
+ },
+ {
+  "id": "simplify:09b85c76-5ea9-4efa-a54a-fe5548e6c474",
+  "first_seen": 1796706692,
+  "company": "Apple",
+  "title": "Home Energy Software Engineer",
+  "location": "Cupertino, CA",
+  "url": "https://jobs.apple.com/en-us/details/200693245",
+  "category": "SWE",
+  "posted": "2026-12-07",
+  "date_posted": 1796687871,
+  "active": false,
+  "locations": [
+   "Cupertino, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "apple|home energy software engineer",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796792007,
+  "last_seen": 1796792007
  },
  {
   "id": "simplify:dbb07a3f-5d8e-4780-a9d1-5ba224ebc7de",
