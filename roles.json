@@ -1,5 +1,74 @@
 [
  {
+  "id": "simplify:966cc1c0-ecc9-404e-8599-652f546489b8",
+  "first_seen": 1796851412,
+  "company": "ByteDance",
+  "title": "Software Engineer Graduate - GPU Resource Efficiency",
+  "location": "San Jose, CA",
+  "url": "https://jobs.bytedance.com/en/position/7717152533458979125/detail",
+  "category": "SWE",
+  "posted": "2026-12-09",
+  "date_posted": 1796802550,
+  "active": true,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "bytedance|software engineer graduate gpu resource efficiency",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:38265a74-ad43-4468-bf8d-8186eac4190c",
+  "first_seen": 1796851412,
+  "company": "Salesforce",
+  "title": "AI Builder New Grad - Emerging Talent",
+  "location": "SF, Chicago, IL, NYC",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378",
+  "category": "SWE",
+  "posted": "2026-12-09",
+  "date_posted": 1796774400,
+  "active": true,
+  "locations": [
+   "SF",
+   "Chicago, IL",
+   "NYC"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "salesforce|ai builder new grad emerging talent",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:f06165a6-0474-4f13-b3f9-55e9cb0225a3",
+  "first_seen": 1796851412,
+  "company": "Salesforce",
+  "title": "AI Builder New Grad - Emerging Talent",
+  "location": "SF, Chicago, IL, NYC",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1",
+  "category": "SWE",
+  "posted": "2026-12-09",
+  "date_posted": 1796774400,
+  "active": true,
+  "locations": [
+   "SF",
+   "Chicago, IL",
+   "NYC"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "salesforce|ai builder new grad emerging talent",
+  "in_feed": true,
+  "reason": null
+ },
+ {
   "id": "simplify:aefd4461-4a5e-4662-b8ec-244ffd308dbd",
   "first_seen": 1796792007,
   "company": "Microsoft",
@@ -190,31 +259,6 @@
   "reason": null
  },
  {
-  "id": "simplify:90df4d1e-e693-439a-b982-e7feab918993",
-  "first_seen": 1796382363,
-  "company": "NVIDIA",
-  "title": "Applied AI Engineer New Grad - Hardware Infrastructure",
-  "location": "United States",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766",
-  "category": "SWE",
-  "posted": "2026-12-03",
-  "date_posted": 1796256000,
-  "active": true,
-  "locations": [
-   "United States"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's",
-   "PhD"
-  ],
-  "sponsorship": "Other",
-  "group": "nvidia|applied ai engineer new grad hardware infrastructure",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:268ed9d8-f151-4032-84d8-a484bce71f78",
   "first_seen": 1796382363,
   "company": "NVIDIA",
@@ -262,30 +306,6 @@
   "group": "nvidia|developer technology engineer compute compression and data processing",
   "in_feed": true,
   "reason": null
- },
- {
-  "id": "simplify:86b0406b-d6a9-463d-91b1-26f51cfb8bf9",
-  "first_seen": 1796333811,
-  "company": "TikTok",
-  "title": "AI Data Strategy Program Manager Graduate - AI Data Service and Operations",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7714311398222809397",
-  "category": "ML",
-  "posted": "2026-12-02",
-  "date_posted": 1796254216,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|ai data strategy program manager graduate ai data service and operations",
-  "in_feed": true,
-  "reason": null,
-  "last_seen": 1796382363
  },
  {
   "id": "simplify:58ca15c2-55df-46d6-9d32-298f76e93c2f",
@@ -1845,31 +1865,6 @@
   "group": "apple|graphics software content engineer",
   "in_feed": true,
   "reason": null
- },
- {
-  "id": "simplify:c440c071-0612-4db0-b149-50dcb1876b45",
-  "first_seen": 1792019929,
-  "company": "TikTok",
-  "title": "Software Engineer Graduate - Data Ecosystem - 2027 Start",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7685769994391832837",
-  "category": "SWE",
-  "posted": "2026-10-14",
-  "date_posted": 1792017648,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|software engineer graduate data ecosystem 2027 start",
-  "in_feed": true,
-  "reason": null,
-  "last_seen": 1796382363
  },
  {
   "id": "simplify:3c75f0ca-29e4-400d-8e74-9adafaebcc9c",
@@ -6167,31 +6162,6 @@
   "reason": null
  },
  {
-  "id": "simplify:79b491ab-bce0-4dfc-8c6b-bf158961339b",
-  "company": "TikTok",
-  "title": "Design Engineering Graduate",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7667837906192877829",
-  "category": "SWE",
-  "posted": "2026-08-03",
-  "date_posted": 1785737705,
-  "active": true,
-  "first_seen": 1785776785.3406992,
-  "last_seen": 1788483176.4737847,
-  "in_feed": true,
-  "reason": null,
-  "group": "tiktok|design engineering graduate",
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other"
- },
- {
   "id": "simplify:b027e384-ef72-4db9-8ff3-c63ea36f4583",
   "company": "TikTok",
   "title": "Machine Learning Engineer New Grad",
@@ -7679,6 +7649,58 @@
   "reason": "closed",
   "closed_at": 1796706692,
   "last_seen": 1796706692
+ },
+ {
+  "id": "simplify:90df4d1e-e693-439a-b982-e7feab918993",
+  "first_seen": 1796382363,
+  "company": "NVIDIA",
+  "title": "Applied AI Engineer New Grad - Hardware Infrastructure",
+  "location": "United States",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766",
+  "category": "SWE",
+  "posted": "2026-12-03",
+  "date_posted": 1796256000,
+  "active": false,
+  "locations": [
+   "United States"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "nvidia|applied ai engineer new grad hardware infrastructure",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796851412,
+  "last_seen": 1796851412
+ },
+ {
+  "id": "simplify:86b0406b-d6a9-463d-91b1-26f51cfb8bf9",
+  "first_seen": 1796333811,
+  "company": "TikTok",
+  "title": "AI Data Strategy Program Manager Graduate - AI Data Service and Operations",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7714311398222809397",
+  "category": "ML",
+  "posted": "2026-12-02",
+  "date_posted": 1796254216,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|ai data strategy program manager graduate ai data service and operations",
+  "in_feed": false,
+  "reason": "closed",
+  "last_seen": 1796851412,
+  "closed_at": 1796851412
  },
  {
   "id": "simplify:cff3ff4e-4715-480b-b754-520ffd3968d5",
@@ -9951,6 +9973,32 @@
   "reason": "closed",
   "closed_at": 1792670761,
   "last_seen": 1792670761
+ },
+ {
+  "id": "simplify:c440c071-0612-4db0-b149-50dcb1876b45",
+  "first_seen": 1792019929,
+  "company": "TikTok",
+  "title": "Software Engineer Graduate - Data Ecosystem - 2027 Start",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7685769994391832837",
+  "category": "SWE",
+  "posted": "2026-10-14",
+  "date_posted": 1792017648,
+  "active": false,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|software engineer graduate data ecosystem 2027 start",
+  "in_feed": false,
+  "reason": "closed",
+  "last_seen": 1796851412,
+  "closed_at": 1796851412
  },
  {
   "id": "simplify:1fa2c9e1-e059-42a4-b327-8391cb6596fc",
@@ -14867,6 +14915,32 @@
   "reason": "untracked",
   "group": "tiktok|machine learning engineer new grad data search visual search",
   "why": "phd"
+ },
+ {
+  "id": "simplify:79b491ab-bce0-4dfc-8c6b-bf158961339b",
+  "company": "TikTok",
+  "title": "Design Engineering Graduate",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7667837906192877829",
+  "category": "SWE",
+  "posted": "2026-08-03",
+  "date_posted": 1785737705,
+  "active": false,
+  "first_seen": 1785776785.3406992,
+  "last_seen": 1796851412,
+  "in_feed": false,
+  "reason": "closed",
+  "group": "tiktok|design engineering graduate",
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "closed_at": 1796851412
  },
  {
   "id": "simplify:db70cc78-6903-4f3e-98df-d5eef1dabd84",
