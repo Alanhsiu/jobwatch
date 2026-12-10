@@ -1,5 +1,55 @@
 [
  {
+  "id": "simplify:edb6c91f-a9bd-4c37-845b-ee36e97b561f",
+  "first_seen": 1796898646,
+  "company": "Amazon",
+  "title": "Forward Deployed Engineer - AWS SDE Early Career",
+  "location": "Boston, MA, Seattle, WA, East Palo Alto, CA",
+  "url": "https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027",
+  "category": "SWE",
+  "posted": "2026-12-09",
+  "date_posted": 1796858594,
+  "active": true,
+  "locations": [
+   "Boston, MA",
+   "Seattle, WA",
+   "East Palo Alto, CA",
+   "NYC"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "amazon|forward deployed engineer aws sde early career",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:9f14147b-5770-4e13-bb8a-1cb0477dbc57",
+  "first_seen": 1796898646,
+  "company": "Amazon",
+  "title": "Forward Deployed Engineer – Software Engineer Early Career",
+  "location": "Seattle, WA, Arlington County, Arlington, VA",
+  "url": "https://amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027",
+  "category": "SWE",
+  "posted": "2026-12-09",
+  "date_posted": 1796858594,
+  "active": true,
+  "locations": [
+   "Seattle, WA",
+   "Arlington County, Arlington, VA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "amazon|forward deployed engineer software engineer early career",
+  "in_feed": true,
+  "reason": null
+ },
+ {
   "id": "simplify:966cc1c0-ecc9-404e-8599-652f546489b8",
   "first_seen": 1796851412,
   "company": "ByteDance",
@@ -95,6 +145,30 @@
   "reason": null
  },
  {
+  "id": "simplify:09b85c76-5ea9-4efa-a54a-fe5548e6c474",
+  "first_seen": 1796706692,
+  "company": "Apple",
+  "title": "Home Energy Software Engineer",
+  "location": "Cupertino, CA",
+  "url": "https://jobs.apple.com/en-us/details/200693245",
+  "category": "SWE",
+  "posted": "2026-12-07",
+  "date_posted": 1796687871,
+  "active": true,
+  "locations": [
+   "Cupertino, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "apple|home energy software engineer",
+  "in_feed": true,
+  "reason": null,
+  "last_seen": 1796792007
+ },
+ {
   "id": "simplify:a205b1c1-7868-488e-a537-af133025b629",
   "first_seen": 1796658339,
   "company": "Microsoft",
@@ -115,30 +189,6 @@
   ],
   "sponsorship": "Other",
   "group": "microsoft|software engineering coreai",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:4a88a9f7-ee23-4b1d-a2d1-6a617ad1d074",
-  "first_seen": 1796706692,
-  "company": "Adobe",
-  "title": "Research Scientist New Grad",
-  "location": "San Jose, CA",
-  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587",
-  "category": "ML",
-  "posted": "2026-12-07",
-  "date_posted": 1796601600,
-  "active": true,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Master's",
-   "PhD"
-  ],
-  "sponsorship": "Other",
-  "group": "adobe|research scientist new grad",
   "in_feed": true,
   "reason": null
  },
@@ -1421,6 +1471,32 @@
   "group": "amazon|software development engineer database",
   "in_feed": true,
   "reason": null
+ },
+ {
+  "id": "simplify:744cbad0-fb7b-4d61-bd7e-98bb423c0513",
+  "first_seen": 1793365922,
+  "company": "Microsoft",
+  "title": "Firmware Engineer",
+  "location": "Redmond, WA, Mountain View, CA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557039426",
+  "category": "HW",
+  "posted": "2026-10-30",
+  "date_posted": 1793342000,
+  "active": true,
+  "locations": [
+   "Redmond, WA",
+   "Mountain View, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|firmware engineer",
+  "in_feed": true,
+  "reason": null,
+  "last_seen": 1794069087
  },
  {
   "id": "simplify:72726ef8-aae1-4aa6-835c-d5e4330af956",
@@ -6610,36 +6686,6 @@
   "reason": null
  },
  {
-  "id": "simplify:de413639-c1d4-4d67-91c6-800f92bfe49b",
-  "company": "Amazon",
-  "title": "Software Development Engineer - Military Veterans",
-  "location": "Seattle, WA, Redmond, WA, Arlington, VA",
-  "url": "https://amazon.jobs/en/jobs/3179205/software-development-engineer-military-veterans",
-  "category": "SWE",
-  "posted": "2026-07-14",
-  "date_posted": 1784020125,
-  "active": true,
-  "first_seen": 1784564485.8354206,
-  "last_seen": 1789521191.4314806,
-  "locations": [
-   "Seattle, WA",
-   "Redmond, WA",
-   "Arlington, VA",
-   "Culver City, CA",
-   "Bellevue, WA",
-   "Denver, CO",
-   "Sunnyvale, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "amazon|software development engineer military veterans",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:e86b89ae-77b5-4654-8e2f-f42f32a10866",
   "company": "Hudson River Trading",
   "title": "Software Engineer - C++ or Python",
@@ -7576,29 +7622,30 @@
   "reason": null
  },
  {
-  "id": "simplify:09b85c76-5ea9-4efa-a54a-fe5548e6c474",
+  "id": "simplify:4a88a9f7-ee23-4b1d-a2d1-6a617ad1d074",
   "first_seen": 1796706692,
-  "company": "Apple",
-  "title": "Home Energy Software Engineer",
-  "location": "Cupertino, CA",
-  "url": "https://jobs.apple.com/en-us/details/200693245",
-  "category": "SWE",
+  "company": "Adobe",
+  "title": "Research Scientist New Grad",
+  "location": "San Jose, CA",
+  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587",
+  "category": "ML",
   "posted": "2026-12-07",
-  "date_posted": 1796687871,
+  "date_posted": 1796601600,
   "active": false,
   "locations": [
-   "Cupertino, CA"
+   "San Jose, CA"
   ],
   "region": "US",
   "degrees": [
-   "Bachelor's"
+   "Master's",
+   "PhD"
   ],
   "sponsorship": "Other",
-  "group": "apple|home energy software engineer",
+  "group": "adobe|research scientist new grad",
   "in_feed": false,
   "reason": "closed",
-  "closed_at": 1796792007,
-  "last_seen": 1796792007
+  "closed_at": 1796898646,
+  "last_seen": 1796898646
  },
  {
   "id": "simplify:dbb07a3f-5d8e-4780-a9d1-5ba224ebc7de",
@@ -8854,33 +8901,6 @@
   "reason": "closed",
   "closed_at": 1794218196,
   "last_seen": 1794218196
- },
- {
-  "id": "simplify:744cbad0-fb7b-4d61-bd7e-98bb423c0513",
-  "first_seen": 1793365922,
-  "company": "Microsoft",
-  "title": "Firmware Engineer",
-  "location": "Redmond, WA, Mountain View, CA",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393557039426",
-  "category": "HW",
-  "posted": "2026-10-30",
-  "date_posted": 1793342000,
-  "active": false,
-  "locations": [
-   "Redmond, WA",
-   "Mountain View, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "microsoft|firmware engineer",
-  "in_feed": false,
-  "reason": "closed",
-  "closed_at": 1794069087,
-  "last_seen": 1794069087
  },
  {
   "id": "simplify:22b41b69-61b2-4b32-88f6-61e9f4d4643d",
@@ -16026,6 +16046,37 @@
   "closed_at": 1784765156,
   "reason": "closed",
   "group": "google|business intelligence developer 1 google cloud"
+ },
+ {
+  "id": "simplify:de413639-c1d4-4d67-91c6-800f92bfe49b",
+  "company": "Amazon",
+  "title": "Software Development Engineer - Military Veterans",
+  "location": "Seattle, WA, Redmond, WA, Arlington, VA",
+  "url": "https://amazon.jobs/en/jobs/3179205/software-development-engineer-military-veterans",
+  "category": "SWE",
+  "posted": "2026-07-14",
+  "date_posted": 1784020125,
+  "active": false,
+  "first_seen": 1784564485.8354206,
+  "last_seen": 1796898646,
+  "locations": [
+   "Seattle, WA",
+   "Redmond, WA",
+   "Arlington, VA",
+   "Culver City, CA",
+   "Bellevue, WA",
+   "Denver, CO",
+   "Sunnyvale, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "amazon|software development engineer military veterans",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1796898646
  },
  {
   "id": "simplify:94b5c207-eda9-41bc-b43a-082ff957f285",
