@@ -4,31 +4,31 @@
  "repo": "Alanhsiu/jobwatch",
  "branch": "main",
  "pages_url": "https://alanhsiu.github.io/jobwatch/",
- "last_run": 1797206087,
- "last_change": 1797087330,
- "last_result": "ok-no-change",
+ "last_run": 1797338944,
+ "last_change": 1797338944,
+ "last_result": "ok",
  "feed": {
-  "records": 17881,
-  "active": 3047,
-  "fetched_at": 1797206087,
+  "records": 17856,
+  "active": 3088,
+  "fetched_at": 1797338944,
   "attempts": 1
  },
  "counts": {
   "active": 306,
-  "closed": 447,
+  "closed": 452,
   "untracked": 39,
-  "groups": 259,
-  "companies": 48,
-  "new_this_run": 0,
+  "groups": 257,
+  "companies": 47,
+  "new_this_run": 5,
   "silent_known_this_run": 0,
-  "closed_this_run": 0,
+  "closed_this_run": 6,
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 143,
-  "phd": 140,
-  "title": 16,
-  "region": 38,
+  "category": 142,
+  "phd": 139,
+  "title": 17,
+  "region": 37,
   "sponsorship": 0,
   "age": 17
  },
@@ -64,8 +64,8 @@
    "denied": 0
   },
   "anduril": {
-   "active": 7,
-   "all_time": 17,
+   "active": 8,
+   "all_time": 18,
    "names": [
     "Anduril"
    ],
@@ -86,8 +86,8 @@
    "denied": 0
   },
   "apple": {
-   "active": 12,
-   "all_time": 45,
+   "active": 13,
+   "all_time": 46,
    "names": [
     "Apple"
    ],
@@ -162,11 +162,9 @@
    "denied": 0
   },
   "bridgewater": {
-   "active": 1,
+   "active": 0,
    "all_time": 2,
-   "names": [
-    "Bridgewater Associates"
-   ],
+   "names": [],
    "denied": 0
   },
   "bytedance": {
@@ -406,7 +404,7 @@
   },
   "google": {
    "active": 1,
-   "all_time": 6,
+   "all_time": 7,
    "names": [
     "Google"
    ],
@@ -541,7 +539,7 @@
    "denied": 0
   },
   "microsoft": {
-   "active": 10,
+   "active": 9,
    "all_time": 56,
    "names": [
     "Microsoft"
@@ -793,8 +791,8 @@
    "denied": 0
   },
   "snap": {
-   "active": 1,
-   "all_time": 2,
+   "active": 2,
+   "all_time": 3,
    "names": [
     "Snap"
    ],
@@ -835,7 +833,7 @@
    "denied": 0
   },
   "tesla": {
-   "active": 5,
+   "active": 4,
    "all_time": 32,
    "names": [
     "Tesla"
@@ -954,7 +952,7 @@
   },
   "wolverine": {
    "active": 4,
-   "all_time": 6,
+   "all_time": 7,
    "names": [
     "Wolverine Trading"
    ],
@@ -994,8 +992,8 @@
   }
  },
  "telegram": {
-  "mode": "none",
-  "delivered": 0,
+  "mode": "sent",
+  "delivered": 5,
   "failed_chunks": 0,
   "creds": true
  },

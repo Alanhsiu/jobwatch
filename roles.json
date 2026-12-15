@@ -1,5 +1,73 @@
 [
  {
+  "id": "simplify:7a92a7a5-8028-43fc-86a9-4a3f2590ee2a",
+  "first_seen": 1797338944,
+  "company": "Apple",
+  "title": "Embedded Systems Engineer",
+  "location": "Austin, TX",
+  "url": "https://jobs.apple.com/en-us/details/200698884",
+  "category": "HW",
+  "posted": "2026-12-15",
+  "date_posted": 1797292964,
+  "active": true,
+  "locations": [
+   "Austin, TX"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "apple|embedded systems engineer",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:e69c889d-a0a2-48cf-a8c1-bd7aba306288",
+  "first_seen": 1797338944,
+  "company": "Google",
+  "title": "Research Engineer - Polaris",
+  "location": "Mountain View, CA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/93417524359504582",
+  "category": "ML",
+  "posted": "2026-12-14",
+  "date_posted": 1797291723,
+  "active": true,
+  "locations": [
+   "Mountain View, CA"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "google|research engineer polaris",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:b42047f7-23eb-4bdc-bab9-356e7d25acbb",
+  "first_seen": 1797338944,
+  "company": "Wolverine Trading",
+  "title": "Entry Level C++ Software Engineer",
+  "location": "Chicago, IL",
+  "url": "https://wolve.pinpointhq.com/en/postings/942c46cb-5ba6-4902-b2e2-b982335603f7?ats=pinpointhq",
+  "category": "SWE",
+  "posted": "2026-12-14",
+  "date_posted": 1797275257,
+  "active": true,
+  "locations": [
+   "Chicago, IL"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "wolverine trading|entry level c software engineer",
+  "in_feed": true,
+  "reason": null
+ },
+ {
   "id": "simplify:79abb93c-c539-4c40-bad2-ceb6b9fb4102",
   "first_seen": 1797087330,
   "company": "Microsoft",
@@ -22,27 +90,6 @@
   ],
   "sponsorship": "Other",
   "group": "microsoft|software engineer",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:20da7626-fb21-4296-9403-2ab3cd9b0492",
-  "first_seen": 1797032687,
-  "company": "Tesla",
-  "title": "Data Analyst - Production Control - Powerwall",
-  "location": "Sparks, NV",
-  "url": "https://www.tesla.com/careers/search/job/292493",
-  "category": "ML",
-  "posted": "2026-12-11",
-  "date_posted": 1797030638,
-  "active": true,
-  "locations": [
-   "Sparks, NV"
-  ],
-  "region": "US",
-  "degrees": [],
-  "sponsorship": "Other",
-  "group": "tesla|data analyst production control powerwall",
   "in_feed": true,
   "reason": null
  },
@@ -93,30 +140,6 @@
   ],
   "sponsorship": "Other",
   "group": "amazon|software development engineer robotics manipulation and automation",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:1848ff70-3e41-44c2-9070-8e9091a9c9c8",
-  "first_seen": 1796968733,
-  "company": "Microsoft",
-  "title": "Software Engineer - Engineering Operations",
-  "location": "United States",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393557113270",
-  "category": "SWE",
-  "posted": "2026-12-10",
-  "date_posted": 1796944249,
-  "active": true,
-  "locations": [
-   "United States"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "microsoft|software engineer engineering operations",
   "in_feed": true,
   "reason": null
  },
@@ -367,6 +390,29 @@
   "title": "Embedded Software Engineer - Camera - Level 3",
   "location": "San Diego, CA",
   "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694-1",
+  "category": "HW",
+  "posted": "2026-12-04",
+  "date_posted": 1796342400,
+  "active": true,
+  "locations": [
+   "San Diego, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "snap|embedded software engineer camera level 3",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:60618a98-7eda-4814-af5c-8f87ac52c19a",
+  "first_seen": 1797338944,
+  "company": "Snap",
+  "title": "Embedded Software Engineer - Camera - Level 3",
+  "location": "San Diego, CA",
+  "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694",
   "category": "HW",
   "posted": "2026-12-04",
   "date_posted": 1796342400,
@@ -1473,32 +1519,6 @@
   "reason": null
  },
  {
-  "id": "simplify:744cbad0-fb7b-4d61-bd7e-98bb423c0513",
-  "first_seen": 1793365922,
-  "company": "Microsoft",
-  "title": "Firmware Engineer",
-  "location": "Redmond, WA, Mountain View, CA",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393557039426",
-  "category": "HW",
-  "posted": "2026-10-30",
-  "date_posted": 1793342000,
-  "active": true,
-  "locations": [
-   "Redmond, WA",
-   "Mountain View, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "microsoft|firmware engineer",
-  "in_feed": true,
-  "reason": null,
-  "last_seen": 1794069087
- },
- {
   "id": "simplify:72726ef8-aae1-4aa6-835c-d5e4330af956",
   "first_seen": 1793318366,
   "company": "Amazon",
@@ -1647,6 +1667,31 @@
   "reason": null
  },
  {
+  "id": "simplify:add2af69-d211-451e-87a2-8feb56317943",
+  "first_seen": 1793064694,
+  "company": "Microsoft",
+  "title": "Software Engineer",
+  "location": "Redmond, WA, Reston, VA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557025694",
+  "category": "SWE",
+  "posted": "2026-10-26",
+  "date_posted": 1793054508,
+  "active": true,
+  "locations": [
+   "Redmond, WA",
+   "Reston, VA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|software engineer",
+  "in_feed": true,
+  "reason": null,
+  "last_seen": 1796755700
+ },
+ {
   "id": "simplify:881a59a5-91b7-453d-a86e-a73f4684462e",
   "first_seen": 1793064694,
   "company": "Tesla",
@@ -1785,6 +1830,32 @@
   ],
   "sponsorship": "Other",
   "group": "amazon|robotics embedded software development engineer",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:72e6fea2-1172-47a7-ba68-e81f532d614f",
+  "first_seen": 1797338944,
+  "company": "Anduril",
+  "title": "Early Career Business Operations Analyst - Connected Warfare",
+  "location": "Seattle, WA, Washington, DC, Costa Mesa, CA",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271811007",
+  "category": "ML",
+  "posted": "2026-10-21",
+  "date_posted": 1792620375,
+  "active": true,
+  "locations": [
+   "Seattle, WA",
+   "Washington, DC",
+   "Costa Mesa, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "anduril|early career business operations analyst connected warfare",
   "in_feed": true,
   "reason": null
  },
@@ -2708,27 +2779,6 @@
   "reason": null
  },
  {
-  "id": "simplify:42f706ad-c2f4-4190-9175-61c8b63fda22",
-  "first_seen": 1791985864,
-  "company": "Google",
-  "title": "Research Engineer",
-  "location": "Mountain View, CA",
-  "url": "https://www.google.com/about/careers/applications/jobs/results/114077679900074694",
-  "category": "ML",
-  "posted": "2026-09-11",
-  "date_posted": 1789164755,
-  "active": true,
-  "locations": [
-   "Mountain View, CA"
-  ],
-  "region": "US",
-  "degrees": [],
-  "sponsorship": "Other",
-  "group": "google|research engineer",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:281fb399-0f01-46dc-9b50-d761b69e53ab",
   "company": "Two Sigma",
   "title": "Software Engineer",
@@ -3092,30 +3142,6 @@
   "group": "tiktok|machine learning engineer graduate e commerce recommendation video",
   "in_feed": true,
   "reason": null
- },
- {
-  "id": "simplify:2c1a920f-ed76-4384-9a74-6cf0d01a9123",
-  "company": "Bridgewater Associates",
-  "title": "Trading Associate",
-  "location": "Westport, CT",
-  "url": "https://job-boards.greenhouse.io/bridgewater89/jobs/8750718002",
-  "category": "Quant",
-  "posted": "2026-08-26",
-  "date_posted": 1787784238,
-  "active": true,
-  "first_seen": 1787804808.9766827,
-  "last_seen": 1788397308.120081,
-  "in_feed": true,
-  "reason": null,
-  "group": "bridgewater associates|trading associate",
-  "locations": [
-   "Westport, CT"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other"
  },
  {
   "id": "simplify:b9818860-8ae5-4d0d-85c4-fa881f59838a",
@@ -3532,31 +3558,6 @@
   ],
   "sponsorship": "Other",
   "group": "tiktok|data scientist graduate multimedia",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:13e63ccc-9879-4a3a-a29a-f10688ec7ba6",
-  "company": "Wolverine Trading",
-  "title": "Entry Level C++ Software Engineer",
-  "location": "Chicago, IL",
-  "url": "https://wolve.pinpointhq.com/en/postings/1f33c89b-2592-498d-b45a-1b2092cf944e?ats=pinpointhq",
-  "category": "SWE",
-  "posted": "2026-08-15",
-  "date_posted": 1786754508,
-  "active": true,
-  "first_seen": 1786806887.9321232,
-  "last_seen": 1789521191.4314806,
-  "locations": [
-   "Chicago, IL"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "wolverine trading|entry level c software engineer",
   "in_feed": true,
   "reason": null
  },
@@ -7524,6 +7525,55 @@
   "reason": null
  },
  {
+  "id": "simplify:20da7626-fb21-4296-9403-2ab3cd9b0492",
+  "first_seen": 1797032687,
+  "company": "Tesla",
+  "title": "Data Analyst - Production Control - Powerwall",
+  "location": "Sparks, NV",
+  "url": "https://www.tesla.com/careers/search/job/292493",
+  "category": "ML",
+  "posted": "2026-12-11",
+  "date_posted": 1797030638,
+  "active": false,
+  "locations": [
+   "Sparks, NV"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "tesla|data analyst production control powerwall",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1797338944,
+  "last_seen": 1797338944
+ },
+ {
+  "id": "simplify:1848ff70-3e41-44c2-9070-8e9091a9c9c8",
+  "first_seen": 1796968733,
+  "company": "Microsoft",
+  "title": "Software Engineer - Engineering Operations",
+  "location": "United States",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557113270",
+  "category": "SWE",
+  "posted": "2026-12-10",
+  "date_posted": 1796944249,
+  "active": false,
+  "locations": [
+   "United States"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|software engineer engineering operations",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1797338944,
+  "last_seen": 1797338944
+ },
+ {
   "id": "simplify:4a88a9f7-ee23-4b1d-a2d1-6a617ad1d074",
   "first_seen": 1796706692,
   "company": "Adobe",
@@ -8935,6 +8985,33 @@
   "last_seen": 1794218196
  },
  {
+  "id": "simplify:744cbad0-fb7b-4d61-bd7e-98bb423c0513",
+  "first_seen": 1793365922,
+  "company": "Microsoft",
+  "title": "Firmware Engineer",
+  "location": "Redmond, WA, Mountain View, CA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557039426",
+  "category": "HW",
+  "posted": "2026-10-30",
+  "date_posted": 1793342000,
+  "active": false,
+  "locations": [
+   "Redmond, WA",
+   "Mountain View, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|firmware engineer",
+  "in_feed": false,
+  "reason": "closed",
+  "last_seen": 1797338944,
+  "closed_at": 1797338944
+ },
+ {
   "id": "simplify:22b41b69-61b2-4b32-88f6-61e9f4d4643d",
   "first_seen": 1793318366,
   "company": "Amazon",
@@ -9190,32 +9267,6 @@
   "reason": "closed",
   "closed_at": 1794419782,
   "last_seen": 1794419782
- },
- {
-  "id": "simplify:add2af69-d211-451e-87a2-8feb56317943",
-  "first_seen": 1793064694,
-  "company": "Microsoft",
-  "title": "Software Engineer",
-  "location": "Redmond, WA, Reston, VA",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393557025694",
-  "category": "SWE",
-  "posted": "2026-10-26",
-  "date_posted": 1793054508,
-  "active": false,
-  "locations": [
-   "Redmond, WA",
-   "Reston, VA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "microsoft|software engineer",
-  "in_feed": false,
-  "reason": "closed",
-  "closed_at": 1796755700,
-  "last_seen": 1796755700
  },
  {
   "id": "simplify:ffedf0e5-2d73-47af-aa9d-0ef0ae4b42d6",
@@ -11787,6 +11838,29 @@
   "closed_at": 1794016884
  },
  {
+  "id": "simplify:42f706ad-c2f4-4190-9175-61c8b63fda22",
+  "first_seen": 1791985864,
+  "company": "Google",
+  "title": "Research Engineer",
+  "location": "Mountain View, CA",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/114077679900074694",
+  "category": "ML",
+  "posted": "2026-09-11",
+  "date_posted": 1789164755,
+  "active": false,
+  "locations": [
+   "Mountain View, CA"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "google|research engineer",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1797338944,
+  "last_seen": 1797338944
+ },
+ {
   "id": "simplify:a9b5356a-b658-407e-858e-29e74df5f581",
   "company": "Microsoft",
   "title": "Software Engineer - CoreAI",
@@ -12326,6 +12400,31 @@
   "in_feed": false,
   "reason": "closed",
   "closed_at": 1791964053
+ },
+ {
+  "id": "simplify:2c1a920f-ed76-4384-9a74-6cf0d01a9123",
+  "company": "Bridgewater Associates",
+  "title": "Trading Associate",
+  "location": "Westport, CT",
+  "url": "https://job-boards.greenhouse.io/bridgewater89/jobs/8750718002",
+  "category": "Quant",
+  "posted": "2026-08-26",
+  "date_posted": 1787784238,
+  "active": false,
+  "first_seen": 1787804808.9766827,
+  "last_seen": 1797338944,
+  "in_feed": false,
+  "reason": "closed",
+  "group": "bridgewater associates|trading associate",
+  "locations": [
+   "Westport, CT"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "closed_at": 1797338944
  },
  {
   "id": "simplify:ad7fc6cf-4649-4523-8f4a-2b113297ea41",
@@ -13066,6 +13165,32 @@
   "in_feed": false,
   "reason": "closed",
   "closed_at": 1789645945
+ },
+ {
+  "id": "simplify:13e63ccc-9879-4a3a-a29a-f10688ec7ba6",
+  "company": "Wolverine Trading",
+  "title": "Entry Level C++ Software Engineer",
+  "location": "Chicago, IL",
+  "url": "https://wolve.pinpointhq.com/en/postings/1f33c89b-2592-498d-b45a-1b2092cf944e?ats=pinpointhq",
+  "category": "SWE",
+  "posted": "2026-08-15",
+  "date_posted": 1786754508,
+  "active": false,
+  "first_seen": 1786806887.9321232,
+  "last_seen": 1797338944,
+  "locations": [
+   "Chicago, IL"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "wolverine trading|entry level c software engineer",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1797338944
  },
  {
   "id": "simplify:e5f41de9-f6f5-454c-b80a-c5df9b9e417a",
