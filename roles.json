@@ -617,6 +617,31 @@
   "reason": null
  },
  {
+  "id": "simplify:cff3ff4e-4715-480b-b754-520ffd3968d5",
+  "first_seen": 1796247822,
+  "company": "Amazon",
+  "title": "Member of Technical Staff - Frontier AI & Robotics",
+  "location": "United States",
+  "url": "https://amazon.jobs/en/jobs/10618478/member-of-technical-staff-frontier-ai-robotics-far",
+  "category": "ML",
+  "posted": "2026-12-02",
+  "date_posted": 1796169856,
+  "active": true,
+  "locations": [
+   "United States"
+  ],
+  "region": "US",
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "amazon|member of technical staff frontier ai robotics",
+  "in_feed": true,
+  "reason": null,
+  "last_seen": 1796333811
+ },
+ {
   "id": "simplify:e561160e-d698-4c56-bbf9-49aeafeb37f4",
   "first_seen": 1796333811,
   "company": "Adobe",
@@ -1951,30 +1976,6 @@
   "reason": null
  },
  {
-  "id": "simplify:b13f54cd-bea8-496e-90d2-fc9e388ea1ab",
-  "first_seen": 1792543267,
-  "company": "AQR Capital Management",
-  "title": "Software Engineer",
-  "location": "Greenwich, CT",
-  "url": "https://careers.aqr.com/jobs?gh_jid=8284812&gh_jid=8284812",
-  "category": "SWE",
-  "posted": "2026-10-20",
-  "date_posted": 1792535030,
-  "active": true,
-  "locations": [
-   "Greenwich, CT"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "aqr capital management|software engineer",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:79eb7a85-c4c3-4b07-b781-f8a67ec940c5",
   "first_seen": 1792543267,
   "company": "SambaNova Systems",
@@ -3048,27 +3049,6 @@
   "reason": null
  },
  {
-  "id": "simplify:bcf0ebb5-fa28-4ab5-94e0-888b2793c7e6",
-  "first_seen": 1791074788,
-  "company": "Anduril",
-  "title": "Mission Software Engineer - Undersea Reconnaissance & Strike",
-  "location": "Washington, DC",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5226473007",
-  "category": "SWE",
-  "posted": "2026-09-01",
-  "date_posted": 1788238641,
-  "active": true,
-  "locations": [
-   "Washington, DC"
-  ],
-  "region": "US",
-  "degrees": [],
-  "sponsorship": "Other",
-  "group": "anduril|mission software engineer undersea reconnaissance strike",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:fde7a562-b1ef-4e1a-b87e-4ec14e137f58",
   "first_seen": 1791074788,
   "company": "Anduril",
@@ -3280,27 +3260,6 @@
   ],
   "sponsorship": "Other",
   "group": "tiktok|data engineer graduate data platform global live",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:157b6bc2-6368-407f-9ba7-8af25443d0be",
-  "first_seen": 1791074788,
-  "company": "Anduril",
-  "title": "Mission Software Engineer - Undersea Reconnaissance & Strike",
-  "location": "Quincy, MA",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5221253007",
-  "category": "SWE",
-  "posted": "2026-08-25",
-  "date_posted": 1787682237,
-  "active": true,
-  "locations": [
-   "Quincy, MA"
-  ],
-  "region": "US",
-  "degrees": [],
-  "sponsorship": "Other",
-  "group": "anduril|mission software engineer undersea reconnaissance strike",
   "in_feed": true,
   "reason": null
  },
@@ -7843,32 +7802,6 @@
   "last_seen": 1797087330
  },
  {
-  "id": "simplify:cff3ff4e-4715-480b-b754-520ffd3968d5",
-  "first_seen": 1796247822,
-  "company": "Amazon",
-  "title": "Member of Technical Staff - Frontier AI & Robotics",
-  "location": "United States",
-  "url": "https://amazon.jobs/en/jobs/10618478/member-of-technical-staff-frontier-ai-robotics-far",
-  "category": "ML",
-  "posted": "2026-12-02",
-  "date_posted": 1796169856,
-  "active": false,
-  "locations": [
-   "United States"
-  ],
-  "region": "US",
-  "degrees": [
-   "Master's",
-   "PhD"
-  ],
-  "sponsorship": "Other",
-  "group": "amazon|member of technical staff frontier ai robotics",
-  "in_feed": false,
-  "reason": "closed",
-  "closed_at": 1796333811,
-  "last_seen": 1796333811
- },
- {
   "id": "simplify:f40b30d4-bec6-411a-88e9-7307cfbd07f8",
   "first_seen": 1796092727,
   "company": "Apple",
@@ -9805,6 +9738,32 @@
   "reason": "closed",
   "closed_at": 1793205763,
   "last_seen": 1793205763
+ },
+ {
+  "id": "simplify:b13f54cd-bea8-496e-90d2-fc9e388ea1ab",
+  "first_seen": 1792543267,
+  "company": "AQR Capital Management",
+  "title": "Software Engineer",
+  "location": "Greenwich, CT",
+  "url": "https://careers.aqr.com/jobs?gh_jid=8284812&gh_jid=8284812",
+  "category": "SWE",
+  "posted": "2026-10-20",
+  "date_posted": 1792535030,
+  "active": false,
+  "locations": [
+   "Greenwich, CT"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "aqr capital management|software engineer",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1797447582,
+  "last_seen": 1797447582
  },
  {
   "id": "simplify:ca7b6f2d-22c2-4d9a-baab-b5e91077acc8",
@@ -12317,6 +12276,29 @@
   "closed_at": 1794344043
  },
  {
+  "id": "simplify:bcf0ebb5-fa28-4ab5-94e0-888b2793c7e6",
+  "first_seen": 1791074788,
+  "company": "Anduril",
+  "title": "Mission Software Engineer - Undersea Reconnaissance & Strike",
+  "location": "Washington, DC",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5226473007",
+  "category": "SWE",
+  "posted": "2026-09-01",
+  "date_posted": 1788238641,
+  "active": false,
+  "locations": [
+   "Washington, DC"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "anduril|mission software engineer undersea reconnaissance strike",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1797447582,
+  "last_seen": 1797447582
+ },
+ {
   "id": "simplify:7c00bd35-b4d2-47d6-aa55-d4f4d70f9b5e",
   "company": "Millennium Physician Group",
   "title": "Medical Economics Analyst",
@@ -12690,6 +12672,29 @@
   "in_feed": false,
   "reason": "closed",
   "closed_at": 1792762544
+ },
+ {
+  "id": "simplify:157b6bc2-6368-407f-9ba7-8af25443d0be",
+  "first_seen": 1791074788,
+  "company": "Anduril",
+  "title": "Mission Software Engineer - Undersea Reconnaissance & Strike",
+  "location": "Quincy, MA",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5221253007",
+  "category": "SWE",
+  "posted": "2026-08-25",
+  "date_posted": 1787682237,
+  "active": false,
+  "locations": [
+   "Quincy, MA"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "anduril|mission software engineer undersea reconnaissance strike",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1797447582,
+  "last_seen": 1797447582
  },
  {
   "id": "simplify:e5efd84d-ee5e-47b6-8b5c-f101e7094c9f",
