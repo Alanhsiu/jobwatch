@@ -1,5 +1,71 @@
 [
  {
+  "id": "simplify:85b3069a-0910-40a1-9e8b-8406c0a0ae93",
+  "first_seen": 1797404568,
+  "company": "Roblox",
+  "title": "Software Engineer – Early Career",
+  "location": "San Mateo, CA",
+  "url": "https://careers.roblox.com/jobs/8435831?gh_jid=8435831",
+  "category": "SWE",
+  "posted": "2026-12-15",
+  "date_posted": 1797376780,
+  "active": true,
+  "locations": [
+   "San Mateo, CA"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "roblox|software engineer early career",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:3e6e18ec-8bfa-495a-b5b8-03e9a3929336",
+  "first_seen": 1797404568,
+  "company": "Roblox",
+  "title": "Frontend Software Engineer – Early Career",
+  "location": "San Mateo, CA",
+  "url": "https://careers.roblox.com/jobs/8430269?gh_jid=8430269",
+  "category": "SWE",
+  "posted": "2026-12-15",
+  "date_posted": 1797376757,
+  "active": true,
+  "locations": [
+   "San Mateo, CA"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "roblox|frontend software engineer early career",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:e4f058b6-ac42-4067-8b56-653048329985",
+  "first_seen": 1797404568,
+  "company": "Roblox",
+  "title": "Machine Learning Engineer – Early Career",
+  "location": "San Mateo, CA",
+  "url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
+  "category": "ML",
+  "posted": "2026-12-15",
+  "date_posted": 1797376728,
+  "active": true,
+  "locations": [
+   "San Mateo, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "roblox|machine learning engineer early career",
+  "in_feed": true,
+  "reason": null
+ },
+ {
   "id": "simplify:7a92a7a5-8028-43fc-86a9-4a3f2590ee2a",
   "first_seen": 1797338944,
   "company": "Apple",
@@ -788,6 +854,31 @@
   "group": "apple|engineer new grad evolve an apple services rotation program",
   "in_feed": true,
   "reason": null
+ },
+ {
+  "id": "simplify:b3468972-56ab-4076-a1ee-c523f1a719cd",
+  "first_seen": 1795180337,
+  "company": "Apple",
+  "title": "AR/VR Software Engineer - Spatial System UI - Vision Products Software",
+  "location": "Sunnyvale, CA, Boulder, CO",
+  "url": "https://jobs.apple.com/en-us/details/200696147",
+  "category": "SWE",
+  "posted": "2026-11-20",
+  "date_posted": 1795159460,
+  "active": true,
+  "locations": [
+   "Sunnyvale, CA",
+   "Boulder, CO"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "apple|ar vr software engineer spatial system ui vision products software",
+  "in_feed": true,
+  "reason": null,
+  "last_seen": 1796968733
  },
  {
   "id": "simplify:71d51955-83c3-40f4-b49d-17df92603b43",
@@ -2702,30 +2793,6 @@
   ],
   "sponsorship": "Other",
   "group": "apple|systems software engineer",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:8531a8a8-615c-4eb3-8f19-b6a80d1d5d15",
-  "first_seen": 1789570473,
-  "company": "OpenAI",
-  "title": "Software Engineer - Applied Emerging Talent",
-  "location": "SF",
-  "url": "https://jobs.ashbyhq.com/openai/55150071-fce8-48f5-aea4-14ed78b83511/application?embed=true",
-  "category": "SWE",
-  "posted": "2026-09-15",
-  "date_posted": 1789435486,
-  "active": true,
-  "locations": [
-   "SF"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "openai|software engineer applied emerging talent",
   "in_feed": true,
   "reason": null
  },
@@ -7853,32 +7920,6 @@
   "closed_at": 1796564598
  },
  {
-  "id": "simplify:b3468972-56ab-4076-a1ee-c523f1a719cd",
-  "first_seen": 1795180337,
-  "company": "Apple",
-  "title": "AR/VR Software Engineer - Spatial System UI - Vision Products Software",
-  "location": "Sunnyvale, CA, Boulder, CO",
-  "url": "https://jobs.apple.com/en-us/details/200696147",
-  "category": "SWE",
-  "posted": "2026-11-20",
-  "date_posted": 1795159460,
-  "active": false,
-  "locations": [
-   "Sunnyvale, CA",
-   "Boulder, CO"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "apple|ar vr software engineer spatial system ui vision products software",
-  "in_feed": false,
-  "reason": "closed",
-  "closed_at": 1796968733,
-  "last_seen": 1796968733
- },
- {
   "id": "simplify:542753ed-5d89-4aa7-855f-a20530ae5084",
   "first_seen": 1794922692,
   "company": "Microsoft",
@@ -11730,6 +11771,32 @@
   "in_feed": false,
   "reason": "closed",
   "closed_at": 1796165502
+ },
+ {
+  "id": "simplify:8531a8a8-615c-4eb3-8f19-b6a80d1d5d15",
+  "first_seen": 1789570473,
+  "company": "OpenAI",
+  "title": "Software Engineer - Applied Emerging Talent",
+  "location": "SF",
+  "url": "https://jobs.ashbyhq.com/openai/55150071-fce8-48f5-aea4-14ed78b83511/application?embed=true",
+  "category": "SWE",
+  "posted": "2026-09-15",
+  "date_posted": 1789435486,
+  "active": false,
+  "locations": [
+   "SF"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "openai|software engineer applied emerging talent",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1797404568,
+  "last_seen": 1797404568
  },
  {
   "id": "simplify:86cb0b1e-3691-4e3c-a4ec-c65f90643d87",

@@ -4,33 +4,33 @@
  "repo": "Alanhsiu/jobwatch",
  "branch": "main",
  "pages_url": "https://alanhsiu.github.io/jobwatch/",
- "last_run": 1797338944,
- "last_change": 1797338944,
+ "last_run": 1797404568,
+ "last_change": 1797404568,
  "last_result": "ok",
  "feed": {
-  "records": 17856,
-  "active": 3088,
-  "fetched_at": 1797338944,
+  "records": 17919,
+  "active": 3103,
+  "fetched_at": 1797404568,
   "attempts": 1
  },
  "counts": {
-  "active": 306,
+  "active": 309,
   "closed": 452,
   "untracked": 39,
-  "groups": 257,
-  "companies": 47,
-  "new_this_run": 5,
+  "groups": 259,
+  "companies": 46,
+  "new_this_run": 3,
   "silent_known_this_run": 0,
-  "closed_this_run": 6,
+  "closed_this_run": 1,
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 142,
-  "phd": 139,
+  "category": 143,
+  "phd": 140,
   "title": 17,
   "region": 37,
   "sponsorship": 0,
-  "age": 17
+  "age": 18
  },
  "keywords": {
   "adobe": {
@@ -86,7 +86,7 @@
    "denied": 0
   },
   "apple": {
-   "active": 13,
+   "active": 14,
    "all_time": 46,
    "names": [
     "Apple"
@@ -599,11 +599,9 @@
    "denied": 0
   },
   "openai": {
-   "active": 1,
+   "active": 0,
    "all_time": 1,
-   "names": [
-    "OpenAI"
-   ],
+   "names": [],
    "denied": 0
   },
   "optiver": {
@@ -719,8 +717,8 @@
    "denied": 0
   },
   "roblox": {
-   "active": 1,
-   "all_time": 4,
+   "active": 4,
+   "all_time": 7,
    "names": [
     "Roblox"
    ],
@@ -993,7 +991,7 @@
  },
  "telegram": {
   "mode": "sent",
-  "delivered": 5,
+  "delivered": 3,
   "failed_chunks": 0,
   "creds": true
  },
