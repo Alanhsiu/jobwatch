@@ -4,21 +4,21 @@
  "repo": "Alanhsiu/jobwatch",
  "branch": "main",
  "pages_url": "https://alanhsiu.github.io/jobwatch/",
- "last_run": 1797496600,
- "last_change": 1797496600,
+ "last_run": 1797525785,
+ "last_change": 1797525785,
  "last_result": "ok",
  "feed": {
-  "records": 17883,
-  "active": 3085,
-  "fetched_at": 1797496600,
+  "records": 17867,
+  "active": 3090,
+  "fetched_at": 1797525785,
   "attempts": 1
  },
  "counts": {
-  "active": 309,
-  "closed": 455,
+  "active": 310,
+  "closed": 456,
   "untracked": 39,
-  "groups": 261,
-  "companies": 44,
+  "groups": 262,
+  "companies": 45,
   "new_this_run": 2,
   "silent_known_this_run": 0,
   "closed_this_run": 1,
@@ -26,16 +26,16 @@
  },
  "rejects": {
   "category": 141,
-  "phd": 143,
-  "title": 15,
-  "region": 38,
+  "phd": 144,
+  "title": 14,
+  "region": 37,
   "sponsorship": 0,
   "age": 17
  },
  "keywords": {
   "adobe": {
-   "active": 6,
-   "all_time": 17,
+   "active": 7,
+   "all_time": 18,
    "names": [
     "Adobe"
    ],
@@ -86,7 +86,7 @@
    "denied": 0
   },
   "apple": {
-   "active": 15,
+   "active": 14,
    "all_time": 48,
    "names": [
     "Apple"
@@ -549,9 +549,11 @@
    "denied": 0
   },
   "mistral": {
-   "active": 0,
-   "all_time": 0,
-   "names": [],
+   "active": 1,
+   "all_time": 1,
+   "names": [
+    "Mistral AI"
+   ],
    "denied": 0
   },
   "mongodb": {
