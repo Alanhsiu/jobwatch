@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[alanhsiu.github.io/jobwatch](https://alanhsiu.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_307 open new-grad roles at 45 companies · list last changed 2026-12-16 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 102 · ByteDance 33 · Amazon 27 · Apple 14 · Palantir 12 · Microsoft 9 · NVIDIA 8 · Shield AI 7 · …
+_308 open new-grad roles at 44 companies · list last changed 2026-12-17 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 102 · ByteDance 33 · Amazon 28 · Apple 14 · Palantir 12 · Microsoft 10 · NVIDIA 8 · Shield AI 7 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -330,11 +330,12 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details>
-<summary>Amazon (27)</summary>
+<summary>Amazon (28)</summary>
 
 - [Software Development Engineer - Robotics Manipulation and Automation](https://amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027) — Seattle, WA, North Reading, MA, Westborough, MA · posted 2026-12-10 · HW · BS/MS/PhD
 - [Forward Deployed Engineer - AWS SDE Early Career](https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027) — Boston, MA, Seattle, WA, East Palo Alto, CA · posted 2026-12-09 · SWE · BS
 - [Forward Deployed Engineer – Software Engineer Early Career](https://amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027) — Seattle, WA, Arlington County, Arlington, VA · posted 2026-12-09 · SWE · BS
+- [Software Development Engineer - AWS Neuron Graph Compiler](https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler) — Cupertino, CA · posted 2026-12-04 · SWE
 - [Member of Technical Staff - Frontier AI & Robotics](https://amazon.jobs/en/jobs/10618478/member-of-technical-staff-frontier-ai-robotics-far) — United States · posted 2026-12-02 · ML · MS/PhD
 - [Software Developer Engineer](https://amazon.jobs/en/jobs/10616800/software-dev-engineer) — San Jose, CA, San José Province, San José, Costa Rica · posted 2026-11-30 · SWE · BS
 - [Front-End Engineer](https://amazon.jobs/en/jobs/10610793/front-end-engineer-2027-us) — Seattle, WA · posted 2026-11-24 · SWE · BS
@@ -388,8 +389,9 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
-<summary>Microsoft (9)</summary>
+<summary>Microsoft (10)</summary>
 
+- [Software Engineer Security](https://apply.careers.microsoft.com/careers/job/1970393557054037) — Redmond, WA · posted 2026-12-16 · SWE · BS/MS
 - [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557098591) · [2](https://apply.careers.microsoft.com/careers/job/1970393557113820) · [3](https://apply.careers.microsoft.com/careers/job/1970393557113844) · [4](https://apply.careers.microsoft.com/careers/job/1970393557113257) · [5](https://apply.careers.microsoft.com/careers/job/1970393557075456) · [6](https://apply.careers.microsoft.com/careers/job/1970393557053350) · [7](https://apply.careers.microsoft.com/careers/job/1970393557025694) — Annapolis Junction, MD, Redmond, WA, Reston, VA; Annapolis Junction, MD; Redmond, WA; United States; Reston, VA; Redmond, WA, Reston, VA · posted 2026-12-11 · SWE · BS/MS
 - [Software Engineering - CoreAI](https://apply.careers.microsoft.com/careers/job/1970393557114914) — United States · posted 2026-12-07 · SWE · BS/MS
 - [Software Engineer - Ctj - Poly](https://apply.careers.microsoft.com/careers/job/1970393556860973) — Annapolis Junction, MD, Reston, VA · posted 2026-06-18 · SWE · BS
@@ -614,12 +616,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 <summary>Anthropic (1)</summary>
 
 - [Claude Corps](https://job-boards.greenhouse.io/claudecorps/jobs/4402649009) — United States · posted 2026-09-29 · SWE
-
-</details>
-<details open>
-<summary>Belvedere Trading (1)</summary>
-
-- [Quantitative Trader](https://jobs.lever.co/belvederetrading/34369a5c-55c0-4e9f-9d2e-4f21b9418bee/apply) — Chicago, IL · posted 2026-08-07 · Quant
 
 </details>
 <details open>

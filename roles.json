@@ -1,5 +1,29 @@
 [
  {
+  "id": "simplify:9298478b-5d9a-4b79-a9e7-db848af3782b",
+  "first_seen": 1797470879,
+  "company": "Microsoft",
+  "title": "Software Engineer Security",
+  "location": "Redmond, WA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557054037",
+  "category": "SWE",
+  "posted": "2026-12-16",
+  "date_posted": 1797450186,
+  "active": true,
+  "locations": [
+   "Redmond, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|software engineer security",
+  "in_feed": true,
+  "reason": null
+ },
+ {
   "id": "simplify:85b3069a-0910-40a1-9e8b-8406c0a0ae93",
   "first_seen": 1797404568,
   "company": "Roblox",
@@ -448,6 +472,28 @@
   "group": "microsoft|software engineer",
   "in_feed": true,
   "reason": null
+ },
+ {
+  "id": "simplify:4ddd3857-d361-49d5-8681-942b34a1fbb4",
+  "first_seen": 1796442067,
+  "company": "Amazon",
+  "title": "Software Development Engineer - AWS Neuron Graph Compiler",
+  "location": "Cupertino, CA",
+  "url": "https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler",
+  "category": "SWE",
+  "posted": "2026-12-04",
+  "date_posted": 1796425818,
+  "active": true,
+  "locations": [
+   "Cupertino, CA"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "amazon|software development engineer aws neuron graph compiler",
+  "in_feed": true,
+  "reason": null,
+  "last_seen": 1796968733
  },
  {
   "id": "simplify:2d87d735-d33b-4a2f-9a1c-24a9656869f9",
@@ -4459,28 +4505,6 @@
   "reason": null
  },
  {
-  "id": "simplify:9b0f8950-0501-4d6a-b6c6-0079f375db8f",
-  "company": "Belvedere Trading",
-  "title": "Quantitative Trader",
-  "location": "Chicago, IL",
-  "url": "https://jobs.lever.co/belvederetrading/34369a5c-55c0-4e9f-9d2e-4f21b9418bee/apply",
-  "category": "Quant",
-  "posted": "2026-08-07",
-  "date_posted": 1786140656,
-  "active": true,
-  "first_seen": 1786145900.8493967,
-  "last_seen": 1789521191.4314806,
-  "locations": [
-   "Chicago, IL"
-  ],
-  "region": "US",
-  "degrees": [],
-  "sponsorship": "Other",
-  "group": "belvedere trading|quantitative trader",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:d2423d18-b85e-42bc-91ad-3e14d9570554",
   "company": "TikTok",
   "title": "Recommendation Architecture AI/ML Infrastructure Engineer Graduate - Data-Arch-Tiktok Live",
@@ -7624,29 +7648,6 @@
   "reason": "closed",
   "closed_at": 1796898646,
   "last_seen": 1796898646
- },
- {
-  "id": "simplify:4ddd3857-d361-49d5-8681-942b34a1fbb4",
-  "first_seen": 1796442067,
-  "company": "Amazon",
-  "title": "Software Development Engineer - AWS Neuron Graph Compiler",
-  "location": "Cupertino, CA",
-  "url": "https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler",
-  "category": "SWE",
-  "posted": "2026-12-04",
-  "date_posted": 1796425818,
-  "active": false,
-  "locations": [
-   "Cupertino, CA"
-  ],
-  "region": "US",
-  "degrees": [],
-  "sponsorship": "Other",
-  "group": "amazon|software development engineer aws neuron graph compiler",
-  "in_feed": false,
-  "reason": "closed",
-  "closed_at": 1796968733,
-  "last_seen": 1796968733
  },
  {
   "id": "simplify:dbb07a3f-5d8e-4780-a9d1-5ba224ebc7de",
@@ -13972,6 +13973,29 @@
   "reason": "untracked",
   "why": "title",
   "group": "tesla|data labeler tesla ai"
+ },
+ {
+  "id": "simplify:9b0f8950-0501-4d6a-b6c6-0079f375db8f",
+  "company": "Belvedere Trading",
+  "title": "Quantitative Trader",
+  "location": "Chicago, IL",
+  "url": "https://jobs.lever.co/belvederetrading/34369a5c-55c0-4e9f-9d2e-4f21b9418bee/apply",
+  "category": "Quant",
+  "posted": "2026-08-07",
+  "date_posted": 1786140656,
+  "active": false,
+  "first_seen": 1786145900.8493967,
+  "last_seen": 1797470879,
+  "locations": [
+   "Chicago, IL"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "belvedere trading|quantitative trader",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1797470879
  },
  {
   "id": "simplify:f4b05847-d015-43a2-b07f-482144c9580f",
