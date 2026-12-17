@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[alanhsiu.github.io/jobwatch](https://alanhsiu.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_310 open new-grad roles at 45 companies · list last changed 2026-12-17 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 102 · ByteDance 33 · Amazon 28 · Apple 14 · Palantir 12 · Microsoft 10 · NVIDIA 8 · Adobe 7 · …
+_311 open new-grad roles at 45 companies · list last changed 2026-12-17 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 102 · ByteDance 33 · Amazon 29 · Apple 14 · Palantir 12 · Microsoft 10 · NVIDIA 8 · Adobe 7 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -330,8 +330,9 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details>
-<summary>Amazon (28)</summary>
+<summary>Amazon (29)</summary>
 
+- [Software Development Engineer - SoC HAL](https://amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal) — Cupertino, CA · posted 2026-12-17 · SWE · BS
 - [Software Development Engineer - Robotics Manipulation and Automation](https://amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027) — Seattle, WA, North Reading, MA, Westborough, MA · posted 2026-12-10 · HW · BS/MS/PhD
 - [Forward Deployed Engineer - AWS SDE Early Career](https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027) — Boston, MA, Seattle, WA, East Palo Alto, CA · posted 2026-12-09 · SWE · BS
 - [Forward Deployed Engineer – Software Engineer Early Career](https://amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027) — Seattle, WA, Arlington County, Arlington, VA · posted 2026-12-09 · SWE · BS
