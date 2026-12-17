@@ -1,5 +1,51 @@
 [
  {
+  "id": "simplify:cba63735-27af-40ab-8a8c-5a3d0ee7f03b",
+  "first_seen": 1797496600,
+  "company": "Apple",
+  "title": "AI/ML Resident - Machine Learning Research",
+  "location": "SF",
+  "url": "https://jobs.apple.com/en-us/details/200700410",
+  "category": "ML",
+  "posted": "2026-12-17",
+  "date_posted": 1797475881,
+  "active": true,
+  "locations": [
+   "SF"
+  ],
+  "region": "US",
+  "degrees": [
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "apple|ai ml resident machine learning research",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:d1b126ad-0a68-4630-a389-d0341e506542",
+  "first_seen": 1797496600,
+  "company": "Apple",
+  "title": "AI and Machine Learning Resident - Siri Speech",
+  "location": "Cupertino, CA",
+  "url": "https://jobs.apple.com/en-us/details/200700430",
+  "category": "ML",
+  "posted": "2026-12-17",
+  "date_posted": 1797475879,
+  "active": true,
+  "locations": [
+   "Cupertino, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "apple|ai and machine learning resident siri speech",
+  "in_feed": true,
+  "reason": null
+ },
+ {
   "id": "simplify:9298478b-5d9a-4b79-a9e7-db848af3782b",
   "first_seen": 1797470879,
   "company": "Microsoft",
@@ -377,30 +423,6 @@
   "group": "microsoft|software engineer",
   "in_feed": true,
   "reason": null
- },
- {
-  "id": "simplify:09b85c76-5ea9-4efa-a54a-fe5548e6c474",
-  "first_seen": 1796706692,
-  "company": "Apple",
-  "title": "Home Energy Software Engineer",
-  "location": "Cupertino, CA",
-  "url": "https://jobs.apple.com/en-us/details/200693245",
-  "category": "SWE",
-  "posted": "2026-12-07",
-  "date_posted": 1796687871,
-  "active": true,
-  "locations": [
-   "Cupertino, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "apple|home energy software engineer",
-  "in_feed": true,
-  "reason": null,
-  "last_seen": 1796792007
  },
  {
   "id": "simplify:a205b1c1-7868-488e-a537-af133025b629",
@@ -7622,6 +7644,31 @@
   "reason": "closed",
   "closed_at": 1797338944,
   "last_seen": 1797338944
+ },
+ {
+  "id": "simplify:09b85c76-5ea9-4efa-a54a-fe5548e6c474",
+  "first_seen": 1796706692,
+  "company": "Apple",
+  "title": "Home Energy Software Engineer",
+  "location": "Cupertino, CA",
+  "url": "https://jobs.apple.com/en-us/details/200693245",
+  "category": "SWE",
+  "posted": "2026-12-07",
+  "date_posted": 1796687871,
+  "active": false,
+  "locations": [
+   "Cupertino, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "apple|home energy software engineer",
+  "in_feed": false,
+  "reason": "closed",
+  "last_seen": 1797496600,
+  "closed_at": 1797496600
  },
  {
   "id": "simplify:4a88a9f7-ee23-4b1d-a2d1-6a617ad1d074",
