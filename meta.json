@@ -4,31 +4,31 @@
  "repo": "Alanhsiu/jobwatch",
  "branch": "main",
  "pages_url": "https://alanhsiu.github.io/jobwatch/",
- "last_run": 1797557602,
- "last_change": 1797557602,
+ "last_run": 1797582557,
+ "last_change": 1797582557,
  "last_result": "ok",
  "feed": {
-  "records": 17849,
-  "active": 3114,
-  "fetched_at": 1797557602,
+  "records": 17854,
+  "active": 3097,
+  "fetched_at": 1797582557,
   "attempts": 1
  },
  "counts": {
   "active": 311,
-  "closed": 456,
+  "closed": 458,
   "untracked": 39,
   "groups": 262,
-  "companies": 45,
-  "new_this_run": 0,
+  "companies": 46,
+  "new_this_run": 2,
   "silent_known_this_run": 0,
-  "closed_this_run": 1,
+  "closed_this_run": 2,
   "untracked_this_run": 0
  },
  "rejects": {
   "category": 142,
   "phd": 144,
   "title": 14,
-  "region": 36,
+  "region": 35,
   "sponsorship": 0,
   "age": 17
  },
@@ -86,15 +86,16 @@
    "denied": 0
   },
   "apple": {
-   "active": 14,
-   "all_time": 48,
+   "active": 15,
+   "all_time": 49,
    "names": [
-    "Apple"
+    "Apple",
+    "Good Apple"
    ],
    "denied": 0
   },
   "applied intuition": {
-   "active": 2,
+   "active": 1,
    "all_time": 6,
    "names": [
     "Applied Intuition"
@@ -575,8 +576,8 @@
    "denied": 0
   },
   "nvidia": {
-   "active": 8,
-   "all_time": 38,
+   "active": 9,
+   "all_time": 39,
    "names": [
     "NVIDIA"
    ],
@@ -745,7 +746,7 @@
    "denied": 0
   },
   "scale ai": {
-   "active": 2,
+   "active": 1,
    "all_time": 2,
    "names": [
     "Scale AI"
@@ -988,8 +989,8 @@
   }
  },
  "telegram": {
-  "mode": "none",
-  "delivered": 0,
+  "mode": "sent",
+  "delivered": 2,
   "failed_chunks": 0,
   "creds": true
  },

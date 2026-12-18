@@ -1,5 +1,57 @@
 [
  {
+  "id": "simplify:9548272f-11ce-4e09-908a-bad97f0ca3ff",
+  "first_seen": 1797582557,
+  "company": "NVIDIA",
+  "title": "Developer Technology Engineer New Grad - AI",
+  "location": "Salt Lake City, UT, Austin, TX, Redmond, WA",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1",
+  "category": "ML",
+  "posted": "2026-12-18",
+  "date_posted": 1797561035,
+  "active": true,
+  "locations": [
+   "Salt Lake City, UT",
+   "Austin, TX",
+   "Redmond, WA",
+   "Santa Clara, CA",
+   "Durham, NC",
+   "Boulder, CO"
+  ],
+  "region": "US",
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "nvidia|developer technology engineer new grad ai",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:258c75b6-5887-4ae3-a852-6172ab1ff52b",
+  "first_seen": 1797582557,
+  "company": "Good Apple",
+  "title": "Data Analyst",
+  "location": "NYC",
+  "url": "https://goodapple.applytojob.com/apply/Z8TdorkT0r/Data-Analyst",
+  "category": "ML",
+  "posted": "2026-12-18",
+  "date_posted": 1797559482,
+  "active": true,
+  "locations": [
+   "NYC"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "good apple|data analyst",
+  "in_feed": true,
+  "reason": null
+ },
+ {
   "id": "simplify:f35b3cad-8b66-4199-bd06-5719c1b60cac",
   "first_seen": 1797545735,
   "company": "Amazon",
@@ -2700,29 +2752,6 @@
   "reason": null
  },
  {
-  "id": "simplify:1f43ae17-edcd-41d2-ae22-578b9224a6e9",
-  "first_seen": 1790226183,
-  "company": "Scale AI",
-  "title": "Software Engineer New Grad - Public Sector",
-  "location": "SF",
-  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4736426005",
-  "category": "SWE",
-  "posted": "2026-09-23",
-  "date_posted": 1790202325,
-  "active": true,
-  "locations": [
-   "SF"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "scale ai|software engineer new grad public sector",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:571da82a-c8c1-4683-bcd8-35ce56fdb8c4",
   "first_seen": 1790149819,
   "company": "Anduril",
@@ -3726,31 +3755,6 @@
   ],
   "sponsorship": "Other",
   "group": "wolverine trading|entry level c software engineer",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:880f2a36-5a43-4a08-ba33-5d4e5a77f266",
-  "first_seen": 1789570473,
-  "company": "Applied Intuition",
-  "title": "Embedded Software Engineer New Grad",
-  "location": "Sunnyvale, CA",
-  "url": "https://jobs.ashbyhq.com/applied/6971d533-1536-448b-96b8-544ad5383f44/application?embed=true",
-  "category": "HW",
-  "posted": "2026-08-15",
-  "date_posted": 1786754501,
-  "active": true,
-  "locations": [
-   "Sunnyvale, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's",
-   "PhD"
-  ],
-  "sponsorship": "Other",
-  "group": "applied intuition|embedded software engineer new grad",
   "in_feed": true,
   "reason": null
  },
@@ -11439,6 +11443,31 @@
   "last_seen": 1790422466
  },
  {
+  "id": "simplify:1f43ae17-edcd-41d2-ae22-578b9224a6e9",
+  "first_seen": 1790226183,
+  "company": "Scale AI",
+  "title": "Software Engineer New Grad - Public Sector",
+  "location": "SF",
+  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4736426005",
+  "category": "SWE",
+  "posted": "2026-09-23",
+  "date_posted": 1790202325,
+  "active": false,
+  "locations": [
+   "SF"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "scale ai|software engineer new grad public sector",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1797582557,
+  "last_seen": 1797582557
+ },
+ {
   "id": "simplify:39e6bebf-6cf0-4612-982e-5fd9d4af764d",
   "first_seen": 1790149819,
   "company": "TikTok",
@@ -13463,6 +13492,33 @@
   "reason": "closed",
   "closed_at": 1797087330,
   "last_seen": 1797087330
+ },
+ {
+  "id": "simplify:880f2a36-5a43-4a08-ba33-5d4e5a77f266",
+  "first_seen": 1789570473,
+  "company": "Applied Intuition",
+  "title": "Embedded Software Engineer New Grad",
+  "location": "Sunnyvale, CA",
+  "url": "https://jobs.ashbyhq.com/applied/6971d533-1536-448b-96b8-544ad5383f44/application?embed=true",
+  "category": "HW",
+  "posted": "2026-08-15",
+  "date_posted": 1786754501,
+  "active": false,
+  "locations": [
+   "Sunnyvale, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "applied intuition|embedded software engineer new grad",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1797582557,
+  "last_seen": 1797582557
  },
  {
   "id": "simplify:8b82242b-ee49-413d-9ba5-a840c2dc3385",
