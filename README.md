@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[alanhsiu.github.io/jobwatch](https://alanhsiu.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_311 open new-grad roles at 45 companies · list last changed 2026-12-17 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 102 · ByteDance 33 · Amazon 29 · Apple 14 · Palantir 12 · Microsoft 10 · NVIDIA 8 · Adobe 7 · …
+_311 open new-grad roles at 45 companies · list last changed 2026-12-18 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 102 · ByteDance 33 · Amazon 29 · Apple 14 · Palantir 12 · Microsoft 11 · NVIDIA 8 · Adobe 7 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -390,10 +390,10 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
-<summary>Microsoft (10)</summary>
+<summary>Microsoft (11)</summary>
 
 - [Software Engineer Security](https://apply.careers.microsoft.com/careers/job/1970393557054037) — Redmond, WA · posted 2026-12-16 · SWE · BS/MS
-- [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557098591) · [2](https://apply.careers.microsoft.com/careers/job/1970393557113820) · [3](https://apply.careers.microsoft.com/careers/job/1970393557113844) · [4](https://apply.careers.microsoft.com/careers/job/1970393557113257) · [5](https://apply.careers.microsoft.com/careers/job/1970393557075456) · [6](https://apply.careers.microsoft.com/careers/job/1970393557053350) · [7](https://apply.careers.microsoft.com/careers/job/1970393557025694) — Annapolis Junction, MD, Redmond, WA, Reston, VA; Annapolis Junction, MD; Redmond, WA; United States; Reston, VA; Redmond, WA, Reston, VA · posted 2026-12-11 · SWE · BS/MS
+- [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557098591) · [2](https://apply.careers.microsoft.com/careers/job/1970393557113820) · [3](https://apply.careers.microsoft.com/careers/job/1970393557113844) · [4](https://apply.careers.microsoft.com/careers/job/1970393557113257) · [5](https://apply.careers.microsoft.com/careers/job/1970393557075456) · [6](https://apply.careers.microsoft.com/careers/job/1970393557053350) · [7](https://apply.careers.microsoft.com/careers/job/1970393557025694) · [8](https://apply.careers.microsoft.com/careers/job/1970393556932425) — Annapolis Junction, MD, Redmond, WA, Reston, VA; Annapolis Junction, MD; Redmond, WA; United States; Reston, VA; Redmond, WA, Reston, VA · posted 2026-12-11 · SWE · BS/MS
 - [Software Engineering - CoreAI](https://apply.careers.microsoft.com/careers/job/1970393557114914) — United States · posted 2026-12-07 · SWE · BS/MS
 - [Software Engineer - Ctj - Poly](https://apply.careers.microsoft.com/careers/job/1970393556860973) — Annapolis Junction, MD, Reston, VA · posted 2026-06-18 · SWE · BS
 
@@ -522,14 +522,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
-<summary>Applied Intuition (3)</summary>
-
-- [Forward Deployed Engineer New Grad](https://jobs.ashbyhq.com/applied/31140958-d768-452c-8498-0b1c7f403943/application?embed=true) — Sunnyvale, CA · posted 2026-09-03 · SWE · BS/MS
-- [Software Engineer New Grad - December 2026](https://jobs.ashbyhq.com/applied/a837cbd6-9fe4-4d74-a2dc-84f602c40694/application?embed=true) — Ann Arbor, MI, Sunnyvale, CA · posted 2026-08-15 · SWE · BS/MS
-- [Embedded Software Engineer New Grad](https://jobs.ashbyhq.com/applied/6971d533-1536-448b-96b8-544ad5383f44/application?embed=true) — Sunnyvale, CA · posted 2026-08-15 · HW · BS/MS/PhD
-
-</details>
-<details open>
 <summary>Cerebras (3)</summary>
 
 - [Kernel Engineer New Grad](https://jobs.ashbyhq.com/cerebras/9c7da4b8-446b-4bf2-8d07-23241590bf2e/application?embed=true) — Canada, United States · posted 2026-07-23 · SWE · BS/MS/PhD
@@ -558,6 +550,13 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 - [Quantitative Trader](https://twosigma.avature.net/careers/JobDetail/14440) — NYC · posted 2026-11-25 · Quant · BS
 - [Software Engineer](https://twosigma.avature.net/careers/JobDetail/14014) — NYC · posted 2026-09-08 · SWE · BS/MS/PhD
 - [Quantitative Researcher - Full-Time Campus Hire](https://twosigma.avature.net/careers/JobDetail/13946) — NYC · posted 2026-08-02 · Quant · BS/MS/PhD
+
+</details>
+<details open>
+<summary>Applied Intuition (2)</summary>
+
+- [Forward Deployed Engineer New Grad](https://jobs.ashbyhq.com/applied/31140958-d768-452c-8498-0b1c7f403943/application?embed=true) — Sunnyvale, CA · posted 2026-09-03 · SWE · BS/MS
+- [Embedded Software Engineer New Grad](https://jobs.ashbyhq.com/applied/6971d533-1536-448b-96b8-544ad5383f44/application?embed=true) — Sunnyvale, CA · posted 2026-08-15 · HW · BS/MS/PhD
 
 </details>
 <details open>
