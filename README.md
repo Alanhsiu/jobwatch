@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[alanhsiu.github.io/jobwatch](https://alanhsiu.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_310 open new-grad roles at 46 companies · list last changed 2026-12-18 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 102 · ByteDance 33 · Amazon 29 · Apple 14 · Palantir 12 · Microsoft 9 · NVIDIA 9 · Adobe 7 · …
+_311 open new-grad roles at 46 companies · list last changed 2026-12-19 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 102 · ByteDance 33 · Amazon 31 · Apple 14 · Palantir 12 · Microsoft 9 · NVIDIA 9 · Adobe 7 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -330,8 +330,10 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details>
-<summary>Amazon (29)</summary>
+<summary>Amazon (31)</summary>
 
+- [Software Development Engineer](https://amazon.jobs/en/jobs/10508336/software-development-engineer) — Seattle, WA, Cupertino, CA · posted 2026-12-18 · SWE · BS
+- [Software Development Engineer New Grad - Product Knowledge Store](https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store) — Seattle, WA · posted 2026-12-18 · SWE · BS
 - [Software Development Engineer - SoC HAL](https://amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal) — Cupertino, CA · posted 2026-12-17 · SWE · BS
 - [Software Development Engineer - Robotics Manipulation and Automation](https://amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027) — Seattle, WA, North Reading, MA, Westborough, MA · posted 2026-12-10 · HW · BS/MS/PhD
 - [Forward Deployed Engineer - AWS SDE Early Career](https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027) — Boston, MA, Seattle, WA, East Palo Alto, CA · posted 2026-12-09 · SWE · BS
@@ -498,15 +500,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
-<summary>Tesla (4)</summary>
-
-- [Firmware Software Development Engineer - SI Hardware](https://www.tesla.com/careers/search/job/291734) — Austin, TX · posted 2026-12-02 · HW · BS
-- [Data Collection Coordinator - Optimus](https://www.tesla.com/careers/search/job/257533) — Fremont, CA · posted 2026-10-26 · ML
-- [AI Engineer - Whole Body Controls - Optimus](https://www.tesla.com/careers/search/job/275999) — Palo Alto, CA · posted 2026-07-06 · ML
-- [Applied Reinforcement Learning Engineer - Whole Body Controls - Optimus](https://www.tesla.com/careers/search/job/276000) — Palo Alto, CA · posted 2026-07-06 · ML
-
-</details>
-<details open>
 <summary>Wolverine Trading (4)</summary>
 
 - [Entry Level C++ Software Engineer](https://wolve.pinpointhq.com/en/postings/942c46cb-5ba6-4902-b2e2-b982335603f7?ats=pinpointhq) · [2](https://wolve.pinpointhq.com/en/postings/2b2e514b-4709-4897-960d-77909fe33ab8?ats=pinpointhq) · [3](https://wolve.pinpointhq.com/en/postings/e03d9864-a128-40ff-91b5-dfc9fd1b59d6?ats=pinpointhq) — Chicago, IL · posted 2026-12-14 · SWE · BS/MS
@@ -542,6 +535,14 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 - [Graduate Software Engineer](https://www.citadelsecurities.com/careers/details/software-engineer-university-graduate-us/) — Miami, FL, NYC · posted 2026-07-06 · SWE · BS/MS/PhD
 - [Quantitative Trader – University Graduate](https://www.citadelsecurities.com/careers/details/quantitative-trader-university-graduate-us-miami/) · [2](https://www.citadelsecurities.com/careers/details/quantitative-trader-university-graduate-us-new-york/) — Miami, FL; NYC · posted 2026-07-06 · Quant · BS/MS/PhD
+
+</details>
+<details open>
+<summary>Tesla (3)</summary>
+
+- [Data Collection Coordinator - Optimus](https://www.tesla.com/careers/search/job/257533) — Fremont, CA · posted 2026-10-26 · ML
+- [AI Engineer - Whole Body Controls - Optimus](https://www.tesla.com/careers/search/job/275999) — Palo Alto, CA · posted 2026-07-06 · ML
+- [Applied Reinforcement Learning Engineer - Whole Body Controls - Optimus](https://www.tesla.com/careers/search/job/276000) — Palo Alto, CA · posted 2026-07-06 · ML
 
 </details>
 <details open>

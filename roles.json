@@ -1,5 +1,52 @@
 [
  {
+  "id": "simplify:b00fa69c-9498-4085-8fff-51ea26c09f35",
+  "first_seen": 1797643515,
+  "company": "Amazon",
+  "title": "Software Development Engineer",
+  "location": "Seattle, WA, Cupertino, CA",
+  "url": "https://amazon.jobs/en/jobs/10508336/software-development-engineer",
+  "category": "SWE",
+  "posted": "2026-12-18",
+  "date_posted": 1797637979,
+  "active": true,
+  "locations": [
+   "Seattle, WA",
+   "Cupertino, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "amazon|software development engineer",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:52c41999-ffe4-42cd-853e-189bd63c7e09",
+  "first_seen": 1797643515,
+  "company": "Amazon",
+  "title": "Software Development Engineer New Grad - Product Knowledge Store",
+  "location": "Seattle, WA",
+  "url": "https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store",
+  "category": "SWE",
+  "posted": "2026-12-18",
+  "date_posted": 1797637974,
+  "active": true,
+  "locations": [
+   "Seattle, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "amazon|software development engineer new grad product knowledge store",
+  "in_feed": true,
+  "reason": null
+ },
+ {
   "id": "simplify:a12775f1-ae29-4ca7-8df8-242bdced05c3",
   "first_seen": 1797626391,
   "company": "Anthropic",
@@ -783,29 +830,6 @@
   ],
   "sponsorship": "Other",
   "group": "microsoft|software engineer",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:8ad9e3e1-8643-45f2-9720-8299198971f7",
-  "first_seen": 1796333811,
-  "company": "Tesla",
-  "title": "Firmware Software Development Engineer - SI Hardware",
-  "location": "Austin, TX",
-  "url": "https://www.tesla.com/careers/search/job/291734",
-  "category": "HW",
-  "posted": "2026-12-02",
-  "date_posted": 1796252772,
-  "active": true,
-  "locations": [
-   "Austin, TX"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tesla|firmware software development engineer si hardware",
   "in_feed": true,
   "reason": null
  },
@@ -7847,6 +7871,31 @@
   "reason": "closed",
   "last_seen": 1796851412,
   "closed_at": 1796851412
+ },
+ {
+  "id": "simplify:8ad9e3e1-8643-45f2-9720-8299198971f7",
+  "first_seen": 1796333811,
+  "company": "Tesla",
+  "title": "Firmware Software Development Engineer - SI Hardware",
+  "location": "Austin, TX",
+  "url": "https://www.tesla.com/careers/search/job/291734",
+  "category": "HW",
+  "posted": "2026-12-02",
+  "date_posted": 1796252772,
+  "active": false,
+  "locations": [
+   "Austin, TX"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tesla|firmware software development engineer si hardware",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1797643515,
+  "last_seen": 1797643515
  },
  {
   "id": "simplify:8e0d5348-1daa-4067-bb02-d5f4da33e06a",

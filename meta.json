@@ -4,30 +4,30 @@
  "repo": "Alanhsiu/jobwatch",
  "branch": "main",
  "pages_url": "https://alanhsiu.github.io/jobwatch/",
- "last_run": 1797626391,
- "last_change": 1797626391,
+ "last_run": 1797643515,
+ "last_change": 1797643515,
  "last_result": "ok",
  "feed": {
-  "records": 17888,
-  "active": 3061,
-  "fetched_at": 1797626391,
+  "records": 17845,
+  "active": 3065,
+  "fetched_at": 1797643515,
   "attempts": 1
  },
  "counts": {
-  "active": 310,
-  "closed": 460,
+  "active": 311,
+  "closed": 461,
   "untracked": 39,
-  "groups": 262,
+  "groups": 263,
   "companies": 46,
-  "new_this_run": 1,
+  "new_this_run": 2,
   "silent_known_this_run": 0,
-  "closed_this_run": 2,
+  "closed_this_run": 1,
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 140,
+  "category": 139,
   "phd": 145,
-  "title": 14,
+  "title": 15,
   "region": 36,
   "sponsorship": 0,
   "age": 17
@@ -56,8 +56,8 @@
    "denied": 0
   },
   "amazon": {
-   "active": 29,
-   "all_time": 54,
+   "active": 31,
+   "all_time": 56,
    "names": [
     "Amazon"
    ],
@@ -830,7 +830,7 @@
    "denied": 0
   },
   "tesla": {
-   "active": 4,
+   "active": 3,
    "all_time": 32,
    "names": [
     "Tesla"
@@ -990,7 +990,7 @@
  },
  "telegram": {
   "mode": "sent",
-  "delivered": 1,
+  "delivered": 2,
   "failed_chunks": 0,
   "creds": true
  },
