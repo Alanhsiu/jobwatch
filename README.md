@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[alanhsiu.github.io/jobwatch](https://alanhsiu.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_311 open new-grad roles at 46 companies · list last changed 2026-12-19 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 102 · ByteDance 33 · Amazon 31 · Apple 14 · Palantir 12 · Microsoft 9 · NVIDIA 9 · Adobe 7 · …
+_312 open new-grad roles at 46 companies · list last changed 2026-12-19 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 102 · ByteDance 33 · Amazon 31 · Apple 15 · Palantir 12 · Microsoft 9 · NVIDIA 9 · Adobe 7 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -363,8 +363,9 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
-<summary>Apple (14)</summary>
+<summary>Apple (15)</summary>
 
+- [Systems Software Engineer](https://jobs.apple.com/en-us/details/200700499) — San Diego, CA · posted 2026-12-19 · SWE · BS
 - [AI/ML Resident - Machine Learning Research](https://jobs.apple.com/en-us/details/200700410) — SF · posted 2026-12-17 · ML · MS
 - [AI and Machine Learning Resident - Siri Speech](https://jobs.apple.com/en-us/details/200700430) — Cupertino, CA · posted 2026-12-17 · ML · BS
 - [Embedded Systems Engineer](https://jobs.apple.com/en-us/details/200698884) — Austin, TX · posted 2026-12-15 · HW · BS
