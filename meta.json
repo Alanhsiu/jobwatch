@@ -4,24 +4,24 @@
  "repo": "Alanhsiu/jobwatch",
  "branch": "main",
  "pages_url": "https://alanhsiu.github.io/jobwatch/",
- "last_run": 1797770303,
- "last_change": 1797690130,
- "last_result": "ok-no-change",
+ "last_run": 1797868121,
+ "last_change": 1797868121,
+ "last_result": "ok",
  "feed": {
-  "records": 17758,
-  "active": 3045,
-  "fetched_at": 1797770303,
+  "records": 17696,
+  "active": 3037,
+  "fetched_at": 1797868121,
   "attempts": 1
  },
  "counts": {
-  "active": 311,
-  "closed": 463,
+  "active": 309,
+  "closed": 465,
   "untracked": 38,
-  "groups": 264,
-  "companies": 46,
+  "groups": 262,
+  "companies": 45,
   "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 0,
+  "closed_this_run": 2,
   "untracked_this_run": 0
  },
  "rejects": {
@@ -522,11 +522,9 @@
    "denied": 0
   },
   "marshall wace": {
-   "active": 1,
+   "active": 0,
    "all_time": 2,
-   "names": [
-    "Marshall Wace"
-   ],
+   "names": [],
    "denied": 0
   },
   "meta": {
@@ -536,7 +534,7 @@
    "denied": 0
   },
   "microsoft": {
-   "active": 8,
+   "active": 7,
    "all_time": 57,
    "names": [
     "Microsoft"

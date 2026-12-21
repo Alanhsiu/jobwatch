@@ -240,30 +240,6 @@
   "reason": null
  },
  {
-  "id": "simplify:9298478b-5d9a-4b79-a9e7-db848af3782b",
-  "first_seen": 1797470879,
-  "company": "Microsoft",
-  "title": "Software Engineer Security",
-  "location": "Redmond, WA",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393557054037",
-  "category": "SWE",
-  "posted": "2026-12-16",
-  "date_posted": 1797450186,
-  "active": true,
-  "locations": [
-   "Redmond, WA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "microsoft|software engineer security",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:62d49226-0c5c-4ab5-857d-c5e7ff831bfd",
   "first_seen": 1797525785,
   "company": "Adobe",
@@ -3378,29 +3354,6 @@
   ],
   "sponsorship": "Other",
   "group": "tiktok|machine learning engineer graduate e commerce recommendation video",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:b9818860-8ae5-4d0d-85c4-fa881f59838a",
-  "company": "Marshall Wace",
-  "title": "Quant Research - Quantitative Associate Programme",
-  "location": "London, UK, NYC",
-  "url": "https://job-boards.greenhouse.io/mw-tech-grad/jobs/8636830002",
-  "category": "Quant",
-  "posted": "2026-08-26",
-  "date_posted": 1787752837,
-  "active": true,
-  "first_seen": 1787760821.8362327,
-  "last_seen": 1789521191.4314806,
-  "locations": [
-   "London, UK",
-   "NYC"
-  ],
-  "region": "US",
-  "degrees": [],
-  "sponsorship": "Other",
-  "group": "marshall wace|quant research quantitative associate programme",
   "in_feed": true,
   "reason": null
  },
@@ -7642,6 +7595,32 @@
   "group": "figma|data scientist core data",
   "in_feed": true,
   "reason": null
+ },
+ {
+  "id": "simplify:9298478b-5d9a-4b79-a9e7-db848af3782b",
+  "first_seen": 1797470879,
+  "company": "Microsoft",
+  "title": "Software Engineer Security",
+  "location": "Redmond, WA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557054037",
+  "category": "SWE",
+  "posted": "2026-12-16",
+  "date_posted": 1797450186,
+  "active": false,
+  "locations": [
+   "Redmond, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|software engineer security",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1797868121,
+  "last_seen": 1797868121
  },
  {
   "id": "simplify:20da7626-fb21-4296-9403-2ab3cd9b0492",
@@ -12721,6 +12700,30 @@
   ],
   "sponsorship": "Other",
   "closed_at": 1793896389
+ },
+ {
+  "id": "simplify:b9818860-8ae5-4d0d-85c4-fa881f59838a",
+  "company": "Marshall Wace",
+  "title": "Quant Research - Quantitative Associate Programme",
+  "location": "London, UK, NYC",
+  "url": "https://job-boards.greenhouse.io/mw-tech-grad/jobs/8636830002",
+  "category": "Quant",
+  "posted": "2026-08-26",
+  "date_posted": 1787752837,
+  "active": false,
+  "first_seen": 1787760821.8362327,
+  "last_seen": 1797868121,
+  "locations": [
+   "London, UK",
+   "NYC"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "marshall wace|quant research quantitative associate programme",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1797868121
  },
  {
   "id": "simplify:143cf8b4-9bbc-484e-b9c2-cbebf98d57e9",
