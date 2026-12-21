@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[alanhsiu.github.io/jobwatch](https://alanhsiu.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_309 open new-grad roles at 45 companies · list last changed 2026-12-21 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 102 · ByteDance 33 · Amazon 31 · Apple 15 · Palantir 12 · NVIDIA 9 · Adobe 7 · Microsoft 7 · …
+_310 open new-grad roles at 46 companies · list last changed 2026-12-21 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 102 · ByteDance 33 · Amazon 31 · Apple 15 · Palantir 12 · NVIDIA 9 · Adobe 7 · Microsoft 7 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -653,6 +653,12 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 <summary>Hudson River Trading (1)</summary>
 
 - [Software Engineer - C++ or Python](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052122) — Austin, TX, Chicago, IL, NYC · posted 2026-07-13 · SWE · BS/MS
+
+</details>
+<details open>
+<summary>Marshall Wace (1)</summary>
+
+- [Quant Research - Quantitative Associate Programme](https://job-boards.greenhouse.io/mw-tech-grad/jobs/8636830002) — London, UK, NYC · posted 2026-08-26 · Quant
 
 </details>
 <details open>
