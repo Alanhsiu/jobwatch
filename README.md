@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[alanhsiu.github.io/jobwatch](https://alanhsiu.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_310 open new-grad roles at 46 companies · list last changed 2026-12-21 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 102 · ByteDance 33 · Amazon 31 · Apple 15 · Palantir 12 · NVIDIA 9 · Adobe 7 · Microsoft 7 · …
+_310 open new-grad roles at 46 companies · list last changed 2026-12-22 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 102 · ByteDance 33 · Amazon 31 · Apple 15 · Palantir 12 · NVIDIA 9 · Adobe 7 · Microsoft 7 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works

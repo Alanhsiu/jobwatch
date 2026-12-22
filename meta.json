@@ -4,19 +4,19 @@
  "repo": "Alanhsiu/jobwatch",
  "branch": "main",
  "pages_url": "https://alanhsiu.github.io/jobwatch/",
- "last_run": 1797894424,
- "last_change": 1797894424,
+ "last_run": 1797922271,
+ "last_change": 1797922271,
  "last_result": "ok",
  "feed": {
-  "records": 17720,
-  "active": 3026,
-  "fetched_at": 1797894424,
+  "records": 17747,
+  "active": 3042,
+  "fetched_at": 1797922271,
   "attempts": 1
  },
  "counts": {
   "active": 310,
-  "closed": 464,
-  "untracked": 38,
+  "closed": 463,
+  "untracked": 39,
   "groups": 263,
   "companies": 46,
   "new_this_run": 0,
@@ -27,7 +27,7 @@
  "rejects": {
   "category": 138,
   "phd": 145,
-  "title": 14,
+  "title": 15,
   "region": 36,
   "sponsorship": 0,
   "age": 18
