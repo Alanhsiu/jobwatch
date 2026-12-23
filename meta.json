@@ -4,33 +4,33 @@
  "repo": "Alanhsiu/jobwatch",
  "branch": "main",
  "pages_url": "https://alanhsiu.github.io/jobwatch/",
- "last_run": 1797955064,
- "last_change": 1797955064,
+ "last_run": 1797993399,
+ "last_change": 1797993399,
  "last_result": "ok",
  "feed": {
-  "records": 17756,
-  "active": 3034,
-  "fetched_at": 1797955064,
+  "records": 17789,
+  "active": 3041,
+  "fetched_at": 1797993399,
   "attempts": 1
  },
  "counts": {
-  "active": 311,
-  "closed": 463,
+  "active": 314,
+  "closed": 462,
   "untracked": 39,
-  "groups": 264,
-  "companies": 46,
-  "new_this_run": 1,
+  "groups": 266,
+  "companies": 47,
+  "new_this_run": 2,
   "silent_known_this_run": 0,
-  "closed_this_run": 0,
+  "closed_this_run": 1,
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 138,
+  "category": 139,
   "phd": 145,
   "title": 15,
   "region": 36,
   "sponsorship": 0,
-  "age": 18
+  "age": 17
  },
  "keywords": {
   "adobe": {
@@ -56,15 +56,15 @@
    "denied": 0
   },
   "amazon": {
-   "active": 31,
-   "all_time": 56,
+   "active": 32,
+   "all_time": 57,
    "names": [
     "Amazon"
    ],
    "denied": 0
   },
   "anduril": {
-   "active": 6,
+   "active": 5,
    "all_time": 18,
    "names": [
     "Anduril"
@@ -536,7 +536,7 @@
    "denied": 0
   },
   "microsoft": {
-   "active": 7,
+   "active": 8,
    "all_time": 57,
    "names": [
     "Microsoft"
@@ -576,8 +576,8 @@
    "denied": 0
   },
   "nvidia": {
-   "active": 10,
-   "all_time": 40,
+   "active": 11,
+   "all_time": 41,
    "names": [
     "NVIDIA"
    ],
@@ -904,9 +904,11 @@
    "denied": 0
   },
   "virtu": {
-   "active": 0,
+   "active": 1,
    "all_time": 3,
-   "names": [],
+   "names": [
+    "Virtu Financial"
+   ],
    "denied": 0
   },
   "voleon": {
@@ -990,7 +992,7 @@
  },
  "telegram": {
   "mode": "sent",
-  "delivered": 1,
+  "delivered": 2,
   "failed_chunks": 0,
   "creds": true
  },

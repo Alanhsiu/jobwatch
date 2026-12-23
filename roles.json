@@ -1,5 +1,55 @@
 [
  {
+  "id": "simplify:f611ea58-154b-46b4-b432-75ce50130362",
+  "first_seen": 1797993399,
+  "company": "Amazon",
+  "title": "Software Engineer Early Career - AWS Data Services",
+  "location": "Boston, MA, Seattle, WA, Austin, TX",
+  "url": "https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us",
+  "category": "SWE",
+  "posted": "2026-12-22",
+  "date_posted": 1797980619,
+  "active": true,
+  "locations": [
+   "Boston, MA",
+   "Seattle, WA",
+   "Austin, TX",
+   "Arlington County, Arlington, VA",
+   "NYC"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "amazon|software engineer early career aws data services",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:d7f77a23-ce75-47a4-8cf4-c9f143a06fc4",
+  "first_seen": 1797993399,
+  "company": "NVIDIA",
+  "title": "Software Engineer New Grad - Full Stack",
+  "location": "United States",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572",
+  "category": "SWE",
+  "posted": "2026-12-22",
+  "date_posted": 1797897600,
+  "active": true,
+  "locations": [
+   "United States"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "nvidia|software engineer new grad full stack",
+  "in_feed": true,
+  "reason": null
+ },
+ {
   "id": "simplify:e35d18ac-e509-451b-a45c-0f855f65e5ba",
   "first_seen": 1797955064,
   "company": "NVIDIA",
@@ -2914,30 +2964,6 @@
   ],
   "sponsorship": "Other",
   "group": "headlands tech holdings|c software developer new grad",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:bbf97353-45cc-4b6c-b3a6-50e3aafa73fd",
-  "first_seen": 1789599741,
-  "company": "Anduril",
-  "title": "Software Engineer - Battlespace Awareness",
-  "location": "Fort Collins, CO, Broomfield, CO",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5240165007",
-  "category": "SWE",
-  "posted": "2026-09-16",
-  "date_posted": 1789596349,
-  "active": true,
-  "locations": [
-   "Fort Collins, CO",
-   "Broomfield, CO"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "anduril|software engineer battlespace awareness",
   "in_feed": true,
   "reason": null
  },
@@ -6715,6 +6741,31 @@
   "reason": null
  },
  {
+  "id": "simplify:3aa50c82-9381-4d06-bbd0-5f063ed38312",
+  "company": "Microsoft",
+  "title": "Software Engineer",
+  "location": "Redmond, WA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
+  "category": "SWE",
+  "posted": "2026-07-15",
+  "date_posted": 1784106196,
+  "active": true,
+  "first_seen": 1784564485.8354206,
+  "last_seen": 1797690130,
+  "in_feed": true,
+  "reason": null,
+  "group": "microsoft|software engineer",
+  "locations": [
+   "Redmond, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other"
+ },
+ {
   "id": "simplify:3ace8680-5997-4467-ad7e-82ecc656e241",
   "company": "Five Rings Capital",
   "title": "Campus Full Time - Software Developer",
@@ -7616,6 +7667,30 @@
   "degrees": [],
   "sponsorship": "Other",
   "group": "apple|software engineer silicon engineering documentation tools",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:f65657ff-9f42-4256-ac69-c3a4b36628ea",
+  "company": "Virtu Financial",
+  "title": "Software Engineer - Desktop Frontend Developer - C#/Winforms",
+  "location": "NYC",
+  "url": "https://job-boards.greenhouse.io/virtu/jobs/8516902002",
+  "category": "SWE",
+  "posted": "2026-05-04",
+  "date_posted": 1777932683,
+  "active": true,
+  "first_seen": 1784014543.6740808,
+  "last_seen": 1795048326,
+  "locations": [
+   "NYC"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "virtu financial|software engineer desktop frontend developer c winforms",
   "in_feed": true,
   "reason": null
  },
@@ -11853,6 +11928,32 @@
   "reason": "closed",
   "closed_at": 1796092727,
   "last_seen": 1796092727
+ },
+ {
+  "id": "simplify:bbf97353-45cc-4b6c-b3a6-50e3aafa73fd",
+  "first_seen": 1789599741,
+  "company": "Anduril",
+  "title": "Software Engineer - Battlespace Awareness",
+  "location": "Fort Collins, CO, Broomfield, CO",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5240165007",
+  "category": "SWE",
+  "posted": "2026-09-16",
+  "date_posted": 1789596349,
+  "active": false,
+  "locations": [
+   "Fort Collins, CO",
+   "Broomfield, CO"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "anduril|software engineer battlespace awareness",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1797993399,
+  "last_seen": 1797993399
  },
  {
   "id": "simplify:ca630382-1fea-4112-9b6a-01ce87b4f3ce",
@@ -16554,32 +16655,6 @@
   "group": "cerebras|software engineer tools infrastructure devops"
  },
  {
-  "id": "simplify:3aa50c82-9381-4d06-bbd0-5f063ed38312",
-  "company": "Microsoft",
-  "title": "Software Engineer",
-  "location": "Redmond, WA",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
-  "category": "SWE",
-  "posted": "2026-07-15",
-  "date_posted": 1784106196,
-  "active": false,
-  "first_seen": 1784564485.8354206,
-  "last_seen": 1797690130,
-  "in_feed": false,
-  "reason": "closed",
-  "group": "microsoft|software engineer",
-  "locations": [
-   "Redmond, WA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "closed_at": 1797690130
- },
- {
   "id": "simplify:1fa3e9a7-321d-47ac-ac1b-3223f34a6cbf",
   "company": "Tesla",
   "title": "Data Labeler",
@@ -19160,31 +19235,6 @@
   "closed_at": 1784014543,
   "reason": "closed",
   "group": "squarepoint capital|trading infrastructure specialist"
- },
- {
-  "id": "simplify:f65657ff-9f42-4256-ac69-c3a4b36628ea",
-  "company": "Virtu Financial",
-  "title": "Software Engineer - Desktop Frontend Developer - C#/Winforms",
-  "location": "NYC",
-  "url": "https://job-boards.greenhouse.io/virtu/jobs/8516902002",
-  "category": "SWE",
-  "posted": "2026-05-04",
-  "date_posted": 1777932683,
-  "active": false,
-  "first_seen": 1784014543.6740808,
-  "last_seen": 1795048326,
-  "locations": [
-   "NYC"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "virtu financial|software engineer desktop frontend developer c winforms",
-  "in_feed": false,
-  "reason": "closed",
-  "closed_at": 1795048326
  },
  {
   "id": "simplify:bfa6d860-85c2-4118-8d8c-e224b9e52584",
