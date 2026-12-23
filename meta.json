@@ -4,30 +4,30 @@
  "repo": "Alanhsiu/jobwatch",
  "branch": "main",
  "pages_url": "https://alanhsiu.github.io/jobwatch/",
- "last_run": 1797993399,
- "last_change": 1797993399,
+ "last_run": 1798025943,
+ "last_change": 1798025943,
  "last_result": "ok",
  "feed": {
-  "records": 17789,
-  "active": 3041,
-  "fetched_at": 1797993399,
+  "records": 17791,
+  "active": 3025,
+  "fetched_at": 1798025943,
   "attempts": 1
  },
  "counts": {
-  "active": 314,
-  "closed": 462,
+  "active": 313,
+  "closed": 463,
   "untracked": 39,
-  "groups": 266,
+  "groups": 265,
   "companies": 47,
-  "new_this_run": 2,
+  "new_this_run": 0,
   "silent_known_this_run": 0,
   "closed_this_run": 1,
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 139,
+  "category": 138,
   "phd": 145,
-  "title": 15,
+  "title": 13,
   "region": 36,
   "sponsorship": 0,
   "age": 17
@@ -64,7 +64,7 @@
    "denied": 0
   },
   "anduril": {
-   "active": 5,
+   "active": 4,
    "all_time": 18,
    "names": [
     "Anduril"
@@ -991,8 +991,8 @@
   }
  },
  "telegram": {
-  "mode": "sent",
-  "delivered": 2,
+  "mode": "none",
+  "delivered": 0,
   "failed_chunks": 0,
   "creds": true
  },
