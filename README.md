@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[alanhsiu.github.io/jobwatch](https://alanhsiu.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_312 open new-grad roles at 48 companies · list last changed 2026-12-24 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 102 · ByteDance 33 · Amazon 32 · Apple 15 · Palantir 12 · NVIDIA 11 · Microsoft 8 · Adobe 7 · …
+_314 open new-grad roles at 48 companies · list last changed 2026-12-24 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 102 · Amazon 34 · ByteDance 33 · Apple 15 · Palantir 12 · NVIDIA 11 · Microsoft 8 · Adobe 7 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -295,6 +295,42 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details>
+<summary>Amazon (34)</summary>
+
+- [Software Engineer Early Career - AWS Data Services](https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) — Boston, MA, Seattle, WA, Austin, TX · posted 2026-12-22 · SWE · BS
+- [Software Development Engineer](https://amazon.jobs/en/jobs/10508336/software-development-engineer) — Seattle, WA, Cupertino, CA · posted 2026-12-18 · SWE · BS
+- [Software Development Engineer New Grad - Product Knowledge Store](https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store) — Seattle, WA · posted 2026-12-18 · SWE · BS
+- [Software Development Engineer - SoC HAL](https://amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal) — Cupertino, CA · posted 2026-12-17 · SWE · BS
+- [Systems Development Engineer](https://amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us) — Seattle, WA, Arlington County, Arlington, VA · posted 2026-12-11 · SWE · BS
+- [Software Development Engineer - Robotics Manipulation and Automation](https://amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027) — Seattle, WA, North Reading, MA, Westborough, MA · posted 2026-12-10 · HW · BS/MS/PhD
+- [Forward Deployed Engineer - AWS SDE Early Career](https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027) — Boston, MA, Seattle, WA, East Palo Alto, CA · posted 2026-12-09 · SWE · BS
+- [Forward Deployed Engineer – Software Engineer Early Career](https://amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027) — Seattle, WA, Arlington County, Arlington, VA · posted 2026-12-09 · SWE · BS
+- [Software Development Engineer - AWS Neuron Graph Compiler](https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler) — Cupertino, CA · posted 2026-12-04 · SWE
+- [Member of Technical Staff - Frontier AI & Robotics](https://amazon.jobs/en/jobs/10618478/member-of-technical-staff-frontier-ai-robotics-far) — United States · posted 2026-12-02 · ML · MS/PhD
+- [Software Developer Engineer](https://amazon.jobs/en/jobs/10616800/software-dev-engineer) — San Jose, CA, San José Province, San José, Costa Rica · posted 2026-11-30 · SWE · BS
+- [Front-End Engineer](https://amazon.jobs/en/jobs/10610793/front-end-engineer-2027-us) — Seattle, WA · posted 2026-11-24 · SWE · BS
+- [Software Development Engineer - Robotics](https://amazon.jobs/en/jobs/10607764/software-development-engineer-robotics-2027) · [2](https://amazon.jobs/en/jobs/10567489/software-development-engineer-robotics-early-career-2027) — Austin, TX, North Reading, MA, Westborough, MA; Seattle, WA, Nashville, TN, Austin, TX · posted 2026-11-18 · SWE · BS
+- [Software Engineer 1 - Commerce](https://amazon.jobs/en/jobs/10599912/software-engineer-i-commerce) — Seattle, WA, SF · posted 2026-11-11 · SWE · BS
+- [Software Development Engineer Early Career - Amazon Dedicated Cloud](https://amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc) — Seattle, WA, Jessup, MD, Arlington County, Arlington, VA · posted 2026-11-11 · SWE · BS/MS/PhD
+- [Software Development Engineer – Early Career](https://amazon.jobs/en/jobs/10597803/software-development-engineer-amazon-leo-early-career-2027-us) — Redmond, WA · posted 2026-11-05 · SWE · BS/MS
+- [Software Development Engineer – Early Career - Embedded Systems](https://amazon.jobs/en/jobs/10598021/software-development-engineer-embedded-systems-amazon-leo-early-career-2027-us) · [2](https://amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us) — Redmond, WA, Northridge, LA; Seattle, WA, Cupertino, CA, United States · posted 2026-11-05 · HW · BS/MS
+- [Software Developer Engineer 1 - Security Platform](https://amazon.jobs/en/jobs/10597112/software-dev-engineer-i-security-platform) — Seattle, WA, SF, Irvine, CA · posted 2026-11-05 · SWE · BS
+- [Software Development Engineer - Database](https://amazon.jobs/en/jobs/10593902/software-development-engineer-database-early-career-2027-us) — Boston, MA, Seattle, WA, Austin, TX · posted 2026-10-30 · SWE · BS/MS
+- [Software Privacy Engineer - Multiple Teams](https://amazon.jobs/en/jobs/10592045/software-privacy-engineer-trust-platform-automation-devices-services-trust-privacy-and-accessibility-tpa) · [2](https://amazon.jobs/en/jobs/10538147/software-privacy-engineer-trust-platform-automation-devices-services-trust-privacy-and-accessibility-tpa) — Bellevue, WA · posted 2026-10-29 · SWE · BS
+- [Applied Scientist - North America Sort Centers - Amazon Transportation Services](https://amazon.jobs/en/jobs/10592906/applied-scientist-north-america-sort-centers-amazon-transportation-services-north-america-sort-centers-amazon-transportation-services) — Bellevue, WA · posted 2026-10-29 · ML · MS/PhD
+- [Software Developer Engineer 1 - Graviton Software - Annapurna Labs](https://amazon.jobs/en/jobs/10526808/software-dev-engineer-i-graviton-software-annapurna-labs) — Austin, TX · posted 2026-10-27 · SWE · BS
+- [Software Development Engineer - Prime Video Personalization & Discovery](https://amazon.jobs/en/jobs/10412948/software-dev-engineer-prime-video-personalization-discovery) — Seattle, WA · posted 2026-10-23 · SWE · BS/MS
+- [Software Development Engineer 1 Early Career - Annapurna Labs](https://amazon.jobs/en/jobs/10558915/software-development-engineer-i-annapurna-labs-early-career-2027) — Seattle, WA, Austin, TX, NYC · posted 2026-10-23 · SWE · BS/MS
+- [System Development Engineer - Region Reliability Engineering](https://amazon.jobs/en/jobs/10550753/system-development-engineer-region-reliability-engineering) — Denver, CO · posted 2026-10-23 · SWE
+- [Robotics Embedded Software Development Engineer](https://amazon.jobs/en/jobs/10522935/robotics-embedded-software-development-engineer) — North Reading, MA, Westborough, MA · posted 2026-10-22 · HW · BS
+- [Software Engineer – Early Career](https://amazon.jobs/en/jobs/10583340/software-development-engineer-early-career-2027-us) — Madison, WI, Boston, MA, Seattle, WA · posted 2026-10-19 · SWE · BS/MS
+- [Software Development Engineer – Early Career - Amazon Dedicated Cloud - ADC](https://amazon.jobs/en/jobs/10529546/software-development-engineer-amazon-dedicated-cloud-early-career-2026-amazon-dedicated-cloud-adc) — Seattle, WA, Jessup, MD, Arlington County, Arlington, VA · posted 2026-10-02 · SWE · BS
+- [Robotics System Development Engineer](https://amazon.jobs/en/jobs/10523031/robotics-system-development-engineer) — Austin, TX · posted 2026-09-01 · SWE · BS
+- [Software Development Engineer - Amazon Leo](https://amazon.jobs/en/jobs/10513110/software-development-engineer-amazon-leo-early-career-2026) — Redmond, WA, Northridge, LA · posted 2026-08-25 · SWE · BS/MS
+- [EFA Network Software Engineer 1 - Annapurna Labs](https://amazon.jobs/en/jobs/10481932/efa-network-software-engineer-i-annapurna-labs) — Seattle, WA · posted 2026-07-22 · SWE · BS/MS
+
+</details>
+<details>
 <summary>ByteDance (33)</summary>
 
 - [Software Engineer Graduate - GPU Resource Efficiency](https://jobs.bytedance.com/en/position/7717152533458979125/detail) — San Jose, CA · posted 2026-12-09 · SWE · BS
@@ -327,40 +363,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 - [Software Engineer New Grad - AI Infra Compute](https://jobs.bytedance.com/en/position/7667303429264115973/detail) — Seattle, WA · posted 2026-08-03 · SWE · MS
 - [Artificial Intelligence Software Engineer - Development Infrastructure](https://jobs.bytedance.com/en/position/7667901772678302005/detail) — San Jose, CA · posted 2026-08-03 · SWE · BS/MS
 - [Software Engineer AI Agent Infrastructure - Security Engineering](https://jobs.bytedance.com/en/position/7667976924430633269/detail) — San Jose, CA · posted 2026-08-03 · SWE · BS/MS
-
-</details>
-<details>
-<summary>Amazon (32)</summary>
-
-- [Software Engineer Early Career - AWS Data Services](https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) — Boston, MA, Seattle, WA, Austin, TX · posted 2026-12-22 · SWE · BS
-- [Software Development Engineer](https://amazon.jobs/en/jobs/10508336/software-development-engineer) — Seattle, WA, Cupertino, CA · posted 2026-12-18 · SWE · BS
-- [Software Development Engineer New Grad - Product Knowledge Store](https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store) — Seattle, WA · posted 2026-12-18 · SWE · BS
-- [Software Development Engineer - SoC HAL](https://amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal) — Cupertino, CA · posted 2026-12-17 · SWE · BS
-- [Software Development Engineer - Robotics Manipulation and Automation](https://amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027) — Seattle, WA, North Reading, MA, Westborough, MA · posted 2026-12-10 · HW · BS/MS/PhD
-- [Forward Deployed Engineer - AWS SDE Early Career](https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027) — Boston, MA, Seattle, WA, East Palo Alto, CA · posted 2026-12-09 · SWE · BS
-- [Forward Deployed Engineer – Software Engineer Early Career](https://amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027) — Seattle, WA, Arlington County, Arlington, VA · posted 2026-12-09 · SWE · BS
-- [Software Development Engineer - AWS Neuron Graph Compiler](https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler) — Cupertino, CA · posted 2026-12-04 · SWE
-- [Member of Technical Staff - Frontier AI & Robotics](https://amazon.jobs/en/jobs/10618478/member-of-technical-staff-frontier-ai-robotics-far) — United States · posted 2026-12-02 · ML · MS/PhD
-- [Software Developer Engineer](https://amazon.jobs/en/jobs/10616800/software-dev-engineer) — San Jose, CA, San José Province, San José, Costa Rica · posted 2026-11-30 · SWE · BS
-- [Front-End Engineer](https://amazon.jobs/en/jobs/10610793/front-end-engineer-2027-us) — Seattle, WA · posted 2026-11-24 · SWE · BS
-- [Software Development Engineer - Robotics](https://amazon.jobs/en/jobs/10607764/software-development-engineer-robotics-2027) · [2](https://amazon.jobs/en/jobs/10567489/software-development-engineer-robotics-early-career-2027) — Austin, TX, North Reading, MA, Westborough, MA; Seattle, WA, Nashville, TN, Austin, TX · posted 2026-11-18 · SWE · BS
-- [Software Development Engineer Early Career - Amazon Dedicated Cloud](https://amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc) — Seattle, WA, Jessup, MD, Arlington County, Arlington, VA · posted 2026-11-11 · SWE · BS/MS/PhD
-- [Software Development Engineer – Early Career](https://amazon.jobs/en/jobs/10597803/software-development-engineer-amazon-leo-early-career-2027-us) — Redmond, WA · posted 2026-11-05 · SWE · BS/MS
-- [Software Development Engineer – Early Career - Embedded Systems](https://amazon.jobs/en/jobs/10598021/software-development-engineer-embedded-systems-amazon-leo-early-career-2027-us) · [2](https://amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us) — Redmond, WA, Northridge, LA; Seattle, WA, Cupertino, CA, United States · posted 2026-11-05 · HW · BS/MS
-- [Software Developer Engineer 1 - Security Platform](https://amazon.jobs/en/jobs/10597112/software-dev-engineer-i-security-platform) — Seattle, WA, SF, Irvine, CA · posted 2026-11-05 · SWE · BS
-- [Software Development Engineer - Database](https://amazon.jobs/en/jobs/10593902/software-development-engineer-database-early-career-2027-us) — Boston, MA, Seattle, WA, Austin, TX · posted 2026-10-30 · SWE · BS/MS
-- [Software Privacy Engineer - Multiple Teams](https://amazon.jobs/en/jobs/10592045/software-privacy-engineer-trust-platform-automation-devices-services-trust-privacy-and-accessibility-tpa) · [2](https://amazon.jobs/en/jobs/10538147/software-privacy-engineer-trust-platform-automation-devices-services-trust-privacy-and-accessibility-tpa) — Bellevue, WA · posted 2026-10-29 · SWE · BS
-- [Applied Scientist - North America Sort Centers - Amazon Transportation Services](https://amazon.jobs/en/jobs/10592906/applied-scientist-north-america-sort-centers-amazon-transportation-services-north-america-sort-centers-amazon-transportation-services) — Bellevue, WA · posted 2026-10-29 · ML · MS/PhD
-- [Software Developer Engineer 1 - Graviton Software - Annapurna Labs](https://amazon.jobs/en/jobs/10526808/software-dev-engineer-i-graviton-software-annapurna-labs) — Austin, TX · posted 2026-10-27 · SWE · BS
-- [Software Development Engineer - Prime Video Personalization & Discovery](https://amazon.jobs/en/jobs/10412948/software-dev-engineer-prime-video-personalization-discovery) — Seattle, WA · posted 2026-10-23 · SWE · BS/MS
-- [Software Development Engineer 1 Early Career - Annapurna Labs](https://amazon.jobs/en/jobs/10558915/software-development-engineer-i-annapurna-labs-early-career-2027) — Seattle, WA, Austin, TX, NYC · posted 2026-10-23 · SWE · BS/MS
-- [System Development Engineer - Region Reliability Engineering](https://amazon.jobs/en/jobs/10550753/system-development-engineer-region-reliability-engineering) — Denver, CO · posted 2026-10-23 · SWE
-- [Robotics Embedded Software Development Engineer](https://amazon.jobs/en/jobs/10522935/robotics-embedded-software-development-engineer) — North Reading, MA, Westborough, MA · posted 2026-10-22 · HW · BS
-- [Software Engineer – Early Career](https://amazon.jobs/en/jobs/10583340/software-development-engineer-early-career-2027-us) — Madison, WI, Boston, MA, Seattle, WA · posted 2026-10-19 · SWE · BS/MS
-- [Software Development Engineer – Early Career - Amazon Dedicated Cloud - ADC](https://amazon.jobs/en/jobs/10529546/software-development-engineer-amazon-dedicated-cloud-early-career-2026-amazon-dedicated-cloud-adc) — Seattle, WA, Jessup, MD, Arlington County, Arlington, VA · posted 2026-10-02 · SWE · BS
-- [Robotics System Development Engineer](https://amazon.jobs/en/jobs/10523031/robotics-system-development-engineer) — Austin, TX · posted 2026-09-01 · SWE · BS
-- [Software Development Engineer - Amazon Leo](https://amazon.jobs/en/jobs/10513110/software-development-engineer-amazon-leo-early-career-2026) — Redmond, WA, Northridge, LA · posted 2026-08-25 · SWE · BS/MS
-- [EFA Network Software Engineer 1 - Annapurna Labs](https://amazon.jobs/en/jobs/10481932/efa-network-software-engineer-i-annapurna-labs) — Seattle, WA · posted 2026-07-22 · SWE · BS/MS
 
 </details>
 <details open>
@@ -438,11 +440,11 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 <details open>
 <summary>Shield AI (6)</summary>
 
+- [Software Engineer 1 New Grad](https://jobs.ashbyhq.com/shield/7e0ae8a3-4872-431c-a04a-2f2b8988b527/application?embed=true) — Washington, DC · posted 2026-11-13 · SWE · BS/MS/PhD
 - [Engineer 2 New Grad - Software - Autonomy Capabilities](https://jobs.ashbyhq.com/shield/24de5a65-86ce-4269-ad26-0a3e85b42eec/application?embed=true) — Arlington County, Arlington, VA, San Diego, CA · posted 2026-11-11 · HW · BS/MS/PhD
 - [Engineer 2 New Grad - Software - Perception](https://jobs.ashbyhq.com/shield/2aa92f37-7e2f-4c12-9f2c-1316e1a743a7/application?embed=true) — United States · posted 2026-11-11 · SWE · BS/MS/PhD
 - [Engineer 2 New Grad - Multiple Teams](https://jobs.ashbyhq.com/shield/e7cb113f-9656-452c-a214-40241dfc04b0/application?embed=true) — Washington, DC · posted 2026-11-08 · SWE · BS/MS/PhD
 - [Software Engineer 1 New Grad - Software - Autonomy Capabilities](https://jobs.ashbyhq.com/shield/955d48ad-9380-4621-91f4-51f3f093ac10/application?embed=true) — United States · posted 2026-11-08 · SWE · BS/MS/PhD
-- [Engineer 1 New Grad - Software Integration](https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252/application?embed=true) — Washington, DC · posted 2026-11-04 · HW · BS
 - [Autonomous Software Engineer New Grad](https://jobs.ashbyhq.com/shield/c0735824-2b3c-46a2-a888-99e7376a9606/application?embed=true) — San Diego, CA · posted 2026-11-03 · HW · BS/MS/PhD
 
 </details>
