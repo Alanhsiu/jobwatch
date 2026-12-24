@@ -4,31 +4,31 @@
  "repo": "Alanhsiu/jobwatch",
  "branch": "main",
  "pages_url": "https://alanhsiu.github.io/jobwatch/",
- "last_run": 1798025943,
- "last_change": 1798025943,
+ "last_run": 1798072216,
+ "last_change": 1798072216,
  "last_result": "ok",
  "feed": {
-  "records": 17791,
-  "active": 3025,
-  "fetched_at": 1798025943,
+  "records": 17726,
+  "active": 3018,
+  "fetched_at": 1798072216,
   "attempts": 1
  },
  "counts": {
-  "active": 313,
-  "closed": 463,
+  "active": 312,
+  "closed": 465,
   "untracked": 39,
-  "groups": 265,
-  "companies": 47,
-  "new_this_run": 0,
+  "groups": 264,
+  "companies": 48,
+  "new_this_run": 1,
   "silent_known_this_run": 0,
-  "closed_this_run": 1,
+  "closed_this_run": 2,
   "untracked_this_run": 0
  },
  "rejects": {
   "category": 138,
   "phd": 145,
   "title": 13,
-  "region": 36,
+  "region": 37,
   "sponsorship": 0,
   "age": 17
  },
@@ -48,7 +48,7 @@
    "denied": 0
   },
   "akuna": {
-   "active": 3,
+   "active": 2,
    "all_time": 5,
    "names": [
     "Akuna Capital University"
@@ -264,9 +264,11 @@
    "denied": 0
   },
   "databricks": {
-   "active": 0,
-   "all_time": 2,
-   "names": [],
+   "active": 1,
+   "all_time": 3,
+   "names": [
+    "Databricks"
+   ],
    "denied": 0
   },
   "datadog": {
@@ -766,7 +768,7 @@
    "denied": 0
   },
   "shield ai": {
-   "active": 7,
+   "active": 6,
    "all_time": 35,
    "names": [
     "Shield AI"
@@ -991,8 +993,8 @@
   }
  },
  "telegram": {
-  "mode": "none",
-  "delivered": 0,
+  "mode": "sent",
+  "delivered": 1,
   "failed_chunks": 0,
   "creds": true
  },

@@ -1,5 +1,30 @@
 [
  {
+  "id": "simplify:18708b91-8b32-4f78-889c-308cda1b2178",
+  "first_seen": 1798072216,
+  "company": "Databricks",
+  "title": "AI Forward Deployed Engineer New Grad",
+  "location": "SF, NYC",
+  "url": "https://boards.greenhouse.io/embed/job_app?token=8975456002",
+  "category": "SWE",
+  "posted": "2026-12-23",
+  "date_posted": 1798051363,
+  "active": true,
+  "locations": [
+   "SF",
+   "NYC"
+  ],
+  "region": "US",
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "databricks|ai forward deployed engineer new grad",
+  "in_feed": true,
+  "reason": null
+ },
+ {
   "id": "simplify:f611ea58-154b-46b4-b432-75ce50130362",
   "first_seen": 1797993399,
   "company": "Amazon",
@@ -1526,31 +1551,6 @@
   ],
   "sponsorship": "Other",
   "group": "wolverine trading|c software engineer new grad",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:ef376430-19cd-41b4-baa8-322fc5fcf45a",
-  "first_seen": 1794389746,
-  "company": "Shield AI",
-  "title": "Engineer 1 New Grad - Software - Perception",
-  "location": "Washington, DC",
-  "url": "https://jobs.ashbyhq.com/shield/e4ac2482-6da7-4ab9-bab8-7bccbf3f6ae7/application?embed=true",
-  "category": "SWE",
-  "posted": "2026-11-08",
-  "date_posted": 1794096000,
-  "active": true,
-  "locations": [
-   "Washington, DC"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's",
-   "PhD"
-  ],
-  "sponsorship": "Other",
-  "group": "shield ai|engineer 1 new grad software perception",
   "in_feed": true,
   "reason": null
  },
@@ -6865,32 +6865,6 @@
   "reason": null
  },
  {
-  "id": "simplify:0ddd865a-c11f-4160-8014-9d9cb6889252",
-  "company": "Akuna Capital University",
-  "title": "Junior Quantitative Researcher",
-  "location": "Chicago, IL",
-  "url": "https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541",
-  "category": "Quant",
-  "posted": "2026-07-13",
-  "date_posted": 1783980595,
-  "active": true,
-  "first_seen": 1784014543.6740808,
-  "last_seen": 1791337144,
-  "locations": [
-   "Chicago, IL"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's",
-   "PhD"
-  ],
-  "sponsorship": "Other",
-  "group": "akuna capital university|junior quantitative researcher",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:a92f1e72-634c-4222-886a-0b93307f9477",
   "company": "Akuna Capital University",
   "title": "Junior Quantitative Developer & Strategist",
@@ -8656,6 +8630,33 @@
   "reason": "closed",
   "closed_at": 1795495899,
   "last_seen": 1795495899
+ },
+ {
+  "id": "simplify:ef376430-19cd-41b4-baa8-322fc5fcf45a",
+  "first_seen": 1794389746,
+  "company": "Shield AI",
+  "title": "Engineer 1 New Grad - Software - Perception",
+  "location": "Washington, DC",
+  "url": "https://jobs.ashbyhq.com/shield/e4ac2482-6da7-4ab9-bab8-7bccbf3f6ae7/application?embed=true",
+  "category": "SWE",
+  "posted": "2026-11-08",
+  "date_posted": 1794096000,
+  "active": false,
+  "locations": [
+   "Washington, DC"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "shield ai|engineer 1 new grad software perception",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1798072216,
+  "last_seen": 1798072216
  },
  {
   "id": "simplify:07edd5c1-ff46-4123-aaab-3b21723aefff",
@@ -17054,6 +17055,33 @@
   "in_feed": false,
   "reason": "closed",
   "closed_at": 1791337144
+ },
+ {
+  "id": "simplify:0ddd865a-c11f-4160-8014-9d9cb6889252",
+  "company": "Akuna Capital University",
+  "title": "Junior Quantitative Researcher",
+  "location": "Chicago, IL",
+  "url": "https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541",
+  "category": "Quant",
+  "posted": "2026-07-13",
+  "date_posted": 1783980595,
+  "active": false,
+  "first_seen": 1784014543.6740808,
+  "last_seen": 1798072216,
+  "locations": [
+   "Chicago, IL"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "akuna capital university|junior quantitative researcher",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1798072216
  },
  {
   "id": "simplify:5ea8412e-6f15-4f24-b9a2-a32f48b02a27",
