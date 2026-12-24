@@ -1,5 +1,32 @@
 [
  {
+  "id": "simplify:f6654a77-b51c-496f-b98b-f9864688b6a7",
+  "first_seen": 1798153519,
+  "company": "Amazon",
+  "title": "Software Development Engineer - Machine Learning/Automated Reasoning",
+  "location": "Seattle, WA, Arlington County, Arlington, VA, NYC",
+  "url": "https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
+  "category": "SWE",
+  "posted": "2026-12-24",
+  "date_posted": 1798140723,
+  "active": true,
+  "locations": [
+   "Seattle, WA",
+   "Arlington County, Arlington, VA",
+   "NYC",
+   "Bellevue, WA",
+   "Sunnyvale, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "amazon|software development engineer machine learning automated reasoning",
+  "in_feed": true,
+  "reason": null
+ },
+ {
   "id": "simplify:18708b91-8b32-4f78-889c-308cda1b2178",
   "first_seen": 1798072216,
   "company": "Databricks",
