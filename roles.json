@@ -1245,32 +1245,6 @@
   "reason": null
  },
  {
-  "id": "simplify:eeb8a3d8-a05a-4abf-b269-e5682537a216",
-  "first_seen": 1795231009,
-  "company": "Apple",
-  "title": "Engineer New Grad - Evolve - An Apple Services Rotation Program",
-  "location": "Seattle, WA, NYC, Cupertino, CA",
-  "url": "https://jobs.apple.com/en-us/details/200695965",
-  "category": "SWE",
-  "posted": "2026-11-20",
-  "date_posted": 1795216305,
-  "active": true,
-  "locations": [
-   "Seattle, WA",
-   "NYC",
-   "Cupertino, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "apple|engineer new grad evolve an apple services rotation program",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:b3468972-56ab-4076-a1ee-c523f1a719cd",
   "first_seen": 1795180337,
   "company": "Apple",
@@ -8100,6 +8074,34 @@
   "reason": "closed",
   "last_seen": 1796564598,
   "closed_at": 1796564598
+ },
+ {
+  "id": "simplify:eeb8a3d8-a05a-4abf-b269-e5682537a216",
+  "first_seen": 1795231009,
+  "company": "Apple",
+  "title": "Engineer New Grad - Evolve - An Apple Services Rotation Program",
+  "location": "Seattle, WA, NYC, Cupertino, CA",
+  "url": "https://jobs.apple.com/en-us/details/200695965",
+  "category": "SWE",
+  "posted": "2026-11-20",
+  "date_posted": 1795216305,
+  "active": false,
+  "locations": [
+   "Seattle, WA",
+   "NYC",
+   "Cupertino, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "apple|engineer new grad evolve an apple services rotation program",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1798180166,
+  "last_seen": 1798180166
  },
  {
   "id": "simplify:542753ed-5d89-4aa7-855f-a20530ae5084",

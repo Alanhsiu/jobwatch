@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[alanhsiu.github.io/jobwatch](https://alanhsiu.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_315 open new-grad roles at 48 companies · list last changed 2026-12-24 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 102 · Amazon 35 · ByteDance 33 · Apple 15 · Palantir 12 · NVIDIA 11 · Microsoft 8 · Adobe 7 · …
+_314 open new-grad roles at 48 companies · list last changed 2026-12-25 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 102 · Amazon 35 · ByteDance 33 · Apple 14 · Palantir 12 · NVIDIA 11 · Microsoft 8 · Adobe 7 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -367,14 +367,13 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
-<summary>Apple (15)</summary>
+<summary>Apple (14)</summary>
 
 - [Systems Software Engineer](https://jobs.apple.com/en-us/details/200700499) — San Diego, CA · posted 2026-12-19 · SWE · BS
 - [AI/ML Resident - Machine Learning Research](https://jobs.apple.com/en-us/details/200700410) — SF · posted 2026-12-17 · ML · MS
 - [AI and Machine Learning Resident - Siri Speech](https://jobs.apple.com/en-us/details/200700430) — Cupertino, CA · posted 2026-12-17 · ML · BS
 - [Embedded Systems Engineer](https://jobs.apple.com/en-us/details/200698884) — Austin, TX · posted 2026-12-15 · HW · BS
 - [AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software](https://jobs.apple.com/en-us/details/200698930) — Sunnyvale, CA · posted 2026-12-11 · SWE · BS
-- [Engineer New Grad - Evolve - An Apple Services Rotation Program](https://jobs.apple.com/en-us/details/200695965) — Seattle, WA, NYC, Cupertino, CA · posted 2026-11-20 · SWE · BS/MS
 - [AR/VR Software Engineer - Spatial System UI - Vision Products Software](https://jobs.apple.com/en-us/details/200696147) — Sunnyvale, CA, Boulder, CO · posted 2026-11-20 · SWE · BS
 - [Darwin Runtime Engineer - Core OS](https://jobs.apple.com/en-us/details/200678840) — Cupertino, CA · posted 2026-11-11 · SWE · BS/MS
 - [Cellular Power Optimization Software Engineer - Wireless Technologies & Ecosystems](https://jobs.apple.com/en-us/details/200692894) · [2](https://jobs.apple.com/en-us/details/200692907) — San Diego, CA · posted 2026-11-02 · SWE · BS/MS

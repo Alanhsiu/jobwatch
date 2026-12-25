@@ -4,33 +4,33 @@
  "repo": "Alanhsiu/jobwatch",
  "branch": "main",
  "pages_url": "https://alanhsiu.github.io/jobwatch/",
- "last_run": 1798153519,
- "last_change": 1798153519,
+ "last_run": 1798180166,
+ "last_change": 1798180166,
  "last_result": "ok",
  "feed": {
-  "records": 17648,
-  "active": 3030,
-  "fetched_at": 1798153519,
+  "records": 17655,
+  "active": 3036,
+  "fetched_at": 1798180166,
   "attempts": 1
  },
  "counts": {
-  "active": 315,
-  "closed": 465,
+  "active": 314,
+  "closed": 466,
   "untracked": 39,
-  "groups": 267,
+  "groups": 266,
   "companies": 48,
-  "new_this_run": 1,
+  "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 0,
+  "closed_this_run": 1,
   "untracked_this_run": 0
  },
  "rejects": {
   "category": 139,
-  "phd": 143,
+  "phd": 144,
   "title": 13,
   "region": 37,
   "sponsorship": 0,
-  "age": 16
+  "age": 15
  },
  "keywords": {
   "adobe": {
@@ -86,7 +86,7 @@
    "denied": 0
   },
   "apple": {
-   "active": 16,
+   "active": 15,
    "all_time": 50,
    "names": [
     "Apple",
@@ -993,8 +993,8 @@
   }
  },
  "telegram": {
-  "mode": "sent",
-  "delivered": 1,
+  "mode": "none",
+  "delivered": 0,
   "failed_chunks": 0,
   "creds": true
  },
