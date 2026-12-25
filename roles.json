@@ -4145,30 +4145,6 @@
   "reason": null
  },
  {
-  "id": "simplify:ae31bcf5-3524-4c9f-8b9e-361d60f9fa17",
-  "company": "TikTok",
-  "title": "Backend Software Engineer New Grad - Creator Strategy",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7672976491146004741",
-  "category": "SWE",
-  "posted": "2026-08-13",
-  "date_posted": 1786583338,
-  "active": true,
-  "first_seen": 1786636477.063051,
-  "last_seen": 1796382363,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|backend software engineer new grad creator strategy",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:82b0f083-f346-4f10-91bf-8d21a2b88675",
   "company": "TikTok",
   "title": "Software Engineer Graduate - Recommendation Architecture - Feeds Infrastructure",
@@ -4798,31 +4774,6 @@
   ],
   "sponsorship": "Other",
   "group": "tiktok|backend software engineer graduate data lifecycle management",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:65374907-a79c-4477-928a-78fd06e99828",
-  "company": "TikTok",
-  "title": "Backend Software Engineer Graduate - Privacy and Security - Product",
-  "location": "San Jose, CA",
-  "url": "https://lifeattiktok.com/search/7670387719826786565",
-  "category": "SWE",
-  "posted": "2026-08-07",
-  "date_posted": 1786065502,
-  "active": true,
-  "first_seen": 1786066953.0025477,
-  "last_seen": 1796382363,
-  "locations": [
-   "San Jose, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "tiktok|backend software engineer graduate privacy and security product",
   "in_feed": true,
   "reason": null
  },
@@ -14003,6 +13954,31 @@
   "group": "bytedance|research engineer graduate seed infra"
  },
  {
+  "id": "simplify:ae31bcf5-3524-4c9f-8b9e-361d60f9fa17",
+  "company": "TikTok",
+  "title": "Backend Software Engineer New Grad - Creator Strategy",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7672976491146004741",
+  "category": "SWE",
+  "posted": "2026-08-13",
+  "date_posted": 1786583338,
+  "active": false,
+  "first_seen": 1786636477.063051,
+  "last_seen": 1798213788,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|backend software engineer new grad creator strategy",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1798213788
+ },
+ {
   "id": "simplify:51d49505-2900-4370-b8a9-df3e597de705",
   "company": "TikTok",
   "title": "Machine Learning Engineer Graduate - E-Commerce Governance",
@@ -14545,6 +14521,32 @@
   "in_feed": false,
   "reason": "closed",
   "closed_at": 1790883454
+ },
+ {
+  "id": "simplify:65374907-a79c-4477-928a-78fd06e99828",
+  "company": "TikTok",
+  "title": "Backend Software Engineer Graduate - Privacy and Security - Product",
+  "location": "San Jose, CA",
+  "url": "https://lifeattiktok.com/search/7670387719826786565",
+  "category": "SWE",
+  "posted": "2026-08-07",
+  "date_posted": 1786065502,
+  "active": false,
+  "first_seen": 1786066953.0025477,
+  "last_seen": 1798213788,
+  "locations": [
+   "San Jose, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "tiktok|backend software engineer graduate privacy and security product",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1798213788
  },
  {
   "id": "simplify:eede34f5-aa2a-4ae6-b182-e6f39969e693",

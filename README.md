@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[alanhsiu.github.io/jobwatch](https://alanhsiu.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_314 open new-grad roles at 48 companies · list last changed 2026-12-25 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 102 · Amazon 35 · ByteDance 33 · Apple 14 · Palantir 12 · NVIDIA 11 · Microsoft 8 · Adobe 7 · …
+_312 open new-grad roles at 48 companies · list last changed 2026-12-25 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 100 · Amazon 35 · ByteDance 33 · Apple 14 · Palantir 12 · NVIDIA 11 · Microsoft 8 · Adobe 7 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -205,7 +205,7 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 ## Current roles
 <!-- JOBS:START -->
 <details>
-<summary>TikTok (102)</summary>
+<summary>TikTok (100)</summary>
 
 - [Backend Software Engineer - Data Lifecycle Management](https://lifeattiktok.com/search/7710030288165996805) — San Jose, CA · posted 2026-11-25 · SWE · BS
 - [Research Scientist Graduate](https://lifeattiktok.com/search/7695929967028750645) — Seattle, WA · posted 2026-10-13 · ML · BS/MS
@@ -227,7 +227,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 - [Software Engineer Graduate - Media Engine](https://lifeattiktok.com/search/7673667938889009461) — San Jose, CA · posted 2026-08-14 · SWE · MS
 - [Backend Software Engineer Graduate - Creation Platform](https://lifeattiktok.com/search/7673669198965278981) · [2](https://lifeattiktok.com/search/7670292836050422021) — San Jose, CA · posted 2026-08-14 · SWE · BS/MS
 - [Software Engineer Graduate - Recommendation Infrastructure](https://lifeattiktok.com/search/7673284715407886597) — San Jose, CA · posted 2026-08-13 · SWE · BS
-- [Backend Software Engineer New Grad - Creator Strategy](https://lifeattiktok.com/search/7672976491146004741) — San Jose, CA · posted 2026-08-13 · SWE · BS
 - [Software Engineer Graduate - Recommendation Architecture - Feeds Infrastructure](https://lifeattiktok.com/search/7672530785573980421) — Seattle, WA · posted 2026-08-13 · SWE · BS
 - [Graduate Software Engineer - Media Engine](https://lifeattiktok.com/search/7670367152357673221) — San Jose, CA · posted 2026-08-12 · SWE · BS
 - [Large Language Model Post-training Engineer Graduate - Research & Product](https://lifeattiktok.com/search/7670285949976201477) — San Jose, CA · posted 2026-08-12 · ML · BS
@@ -240,7 +239,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 - [Machine Learning Engineer Graduate - E-Commerce Recommendation Foundation](https://lifeattiktok.com/search/7672880386574338309) · [2](https://lifeattiktok.com/search/7672882500030138629) — Seattle, WA; San Jose, CA · posted 2026-08-12 · ML · BS
 - [Recommendation Architecture AI/ML Infrastructure Engineer Graduate - Data-Arch-Tiktok Live](https://lifeattiktok.com/search/7670876337129425205) — San Jose, CA · posted 2026-08-07 · ML · BS/MS
 - [Backend Software Engineer Graduate - Data Lifecycle Management](https://lifeattiktok.com/search/7670391173613160757) — San Jose, CA · posted 2026-08-07 · SWE · BS/MS
-- [Backend Software Engineer Graduate - Privacy and Security - Product](https://lifeattiktok.com/search/7670387719826786565) — San Jose, CA · posted 2026-08-07 · SWE · BS/MS
 - [Machine Learning Engineer Graduate - E-Commerce Recommendation/Search Alliance](https://lifeattiktok.com/search/7669913085331409205) · [2](https://lifeattiktok.com/search/7669910326745434421) — San Jose, CA; Seattle, WA · posted 2026-08-06 · ML · BS
 - [Machine Learning Engineer Graduate - E-Commerce Recommendation Live](https://lifeattiktok.com/search/7670285495593273605) · [2](https://lifeattiktok.com/search/7670285949553707317) — San Jose, CA; Seattle, WA · posted 2026-08-06 · ML · BS
 - [Software Engineer Graduate - Data Arch - E-commerce](https://lifeattiktok.com/search/7668582542044072245) — Seattle, WA · posted 2026-08-06 · SWE · BS/MS
