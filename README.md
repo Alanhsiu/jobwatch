@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[alanhsiu.github.io/jobwatch](https://alanhsiu.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_312 open new-grad roles at 48 companies · list last changed 2026-12-25 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 100 · Amazon 35 · ByteDance 33 · Apple 14 · Palantir 12 · NVIDIA 11 · Microsoft 8 · Adobe 7 · …
+_311 open new-grad roles at 47 companies · list last changed 2026-12-27 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 100 · Amazon 35 · ByteDance 33 · Apple 14 · Palantir 12 · NVIDIA 11 · Microsoft 8 · Adobe 7 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -628,12 +628,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 <summary>DRW (1)</summary>
 
 - [Quantitative Researcher](https://job-boards.greenhouse.io/drweng/jobs/8030406) — Chicago, IL, NYC · posted 2026-07-13 · Quant · BS/MS/PhD
-
-</details>
-<details open>
-<summary>Figma (1)</summary>
-
-- [Data Scientist, Core Data](https://job-boards.greenhouse.io/figma/jobs/5976930004?gh_jid=5976930004) — New York, NY, San Francisco, CA · posted 2026-05-01 · ML · MS
 
 </details>
 <details open>

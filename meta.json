@@ -4,24 +4,24 @@
  "repo": "Alanhsiu/jobwatch",
  "branch": "main",
  "pages_url": "https://alanhsiu.github.io/jobwatch/",
- "last_run": 1798307087,
- "last_change": 1798213788,
- "last_result": "ok-no-change",
+ "last_run": 1798390800,
+ "last_change": 1798390800,
+ "last_result": "ok",
  "feed": {
-  "records": 17941,
-  "active": 3375,
-  "fetched_at": 1798307087,
+  "records": 17905,
+  "active": 3414,
+  "fetched_at": 1798390800,
   "attempts": 1
  },
  "counts": {
-  "active": 312,
-  "closed": 468,
+  "active": 311,
+  "closed": 469,
   "untracked": 39,
-  "groups": 264,
-  "companies": 48,
+  "groups": 263,
+  "companies": 47,
   "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 0,
+  "closed_this_run": 1,
   "untracked_this_run": 0
  },
  "rejects": {
@@ -336,11 +336,9 @@
    "denied": 0
   },
   "figma": {
-   "active": 1,
+   "active": 0,
    "all_time": 1,
-   "names": [
-    "Figma"
-   ],
+   "names": [],
    "denied": 0
   },
   "figure": {

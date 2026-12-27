@@ -7647,31 +7647,6 @@
   "reason": null
  },
  {
-  "id": "simplify:c924c806-5fa8-4f1d-9765-da6d89a05dc7",
-  "company": "Figma",
-  "title": "Data Scientist, Core Data",
-  "location": "New York, NY, San Francisco, CA",
-  "url": "https://job-boards.greenhouse.io/figma/jobs/5976930004?gh_jid=5976930004",
-  "category": "ML",
-  "posted": "2026-05-01",
-  "date_posted": 1777636575,
-  "active": true,
-  "first_seen": 1784014543.6740808,
-  "last_seen": 1784014543.6740808,
-  "locations": [
-   "New York, NY",
-   "San Francisco, CA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "figma|data scientist core data",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:9298478b-5d9a-4b79-a9e7-db848af3782b",
   "first_seen": 1797470879,
   "company": "Microsoft",
@@ -19369,6 +19344,32 @@
   "in_feed": false,
   "reason": "closed",
   "closed_at": 1794444664
+ },
+ {
+  "id": "simplify:c924c806-5fa8-4f1d-9765-da6d89a05dc7",
+  "company": "Figma",
+  "title": "Data Scientist, Core Data",
+  "location": "New York, NY, San Francisco, CA",
+  "url": "https://job-boards.greenhouse.io/figma/jobs/5976930004?gh_jid=5976930004",
+  "category": "ML",
+  "posted": "2026-05-01",
+  "date_posted": 1777636575,
+  "active": false,
+  "first_seen": 1784014543.6740808,
+  "last_seen": 1798390800,
+  "locations": [
+   "New York, NY",
+   "San Francisco, CA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "figma|data scientist core data",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1798390800
  },
  {
   "id": "simplify:72d39aa8-4e41-4461-b86b-7aa17e2f4da1",
