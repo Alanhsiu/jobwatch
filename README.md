@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[alanhsiu.github.io/jobwatch](https://alanhsiu.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_309 open new-grad roles at 46 companies · list last changed 2026-12-28 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 100 · Amazon 35 · ByteDance 33 · Apple 14 · Palantir 12 · NVIDIA 10 · Microsoft 8 · Adobe 7 · …
+_310 open new-grad roles at 46 companies · list last changed 2026-12-29 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 100 · Amazon 35 · ByteDance 33 · Apple 14 · Palantir 12 · Microsoft 9 · NVIDIA 9 · Adobe 7 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -394,9 +394,15 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
-<summary>NVIDIA (10)</summary>
+<summary>Microsoft (9)</summary>
 
-- [System Software Engineer New Grad](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573) — United States · posted 2026-12-21 · SWE · BS/MS/PhD
+- [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557073452) · [2](https://apply.careers.microsoft.com/careers/job/1970393557159027) · [3](https://apply.careers.microsoft.com/careers/job/1970393557098591) · [4](https://apply.careers.microsoft.com/careers/job/1970393557113820) · [5](https://apply.careers.microsoft.com/careers/job/1970393557113844) · [6](https://apply.careers.microsoft.com/careers/job/1970393557113257) · [7](https://apply.careers.microsoft.com/careers/job/1970393557075456) · [8](https://apply.careers.microsoft.com/careers/job/1970393557025694) — Redmond, WA; Annapolis Junction, MD, Redmond, WA, Reston, VA; Annapolis Junction, MD; United States; Redmond, WA, Reston, VA · posted 2026-12-29 · SWE · BS/MS
+- [Software Engineering - CoreAI](https://apply.careers.microsoft.com/careers/job/1970393557114914) — United States · posted 2026-12-07 · SWE · BS/MS
+
+</details>
+<details open>
+<summary>NVIDIA (9)</summary>
+
 - [Developer Technology Engineer New Grad - AI](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) — Salt Lake City, UT, Austin, TX, Redmond, WA · posted 2026-12-18 · ML · MS/PhD
 - [AI and Quant Devtech Engineer New Grad](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894) — California, NYC · posted 2026-12-03 · SWE · MS/PhD
 - [Developer Technology Engineer - Compute Compression and Data Processing](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999) — Canada, Santa Clara, CA, United States · posted 2026-12-03 · SWE · MS/PhD
@@ -406,13 +412,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 - [Architecture Energy Modeling Engineer - Power Modeling, Methodology and Analysis](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Architecture-Energy-Modeling-Engineer---New-College-Grad-2026_JR2023398) — Santa Clara, CA · posted 2026-08-21 · ML · MS/PhD
 - [Backend Compiler Engineer New Grad](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242) — Canada, Santa Clara, CA · posted 2026-07-13 · SWE · BS/MS/PhD
 - [Software Engineer New Grad - Hardware Tools and Methodology](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Hardware-Tools-and-Methodology---New-College-Grad-2026_JR2018659) — Santa Clara, CA · posted 2026-06-03 · SWE · MS/PhD
-
-</details>
-<details open>
-<summary>Microsoft (8)</summary>
-
-- [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557098591) · [2](https://apply.careers.microsoft.com/careers/job/1970393557113820) · [3](https://apply.careers.microsoft.com/careers/job/1970393557113844) · [4](https://apply.careers.microsoft.com/careers/job/1970393557113257) · [5](https://apply.careers.microsoft.com/careers/job/1970393557075456) · [6](https://apply.careers.microsoft.com/careers/job/1970393557025694) · [7](https://apply.careers.microsoft.com/careers/job/1970393556932425) — Annapolis Junction, MD, Redmond, WA, Reston, VA; Annapolis Junction, MD; Redmond, WA; United States; Redmond, WA, Reston, VA · posted 2026-12-11 · SWE · BS/MS
-- [Software Engineering - CoreAI](https://apply.careers.microsoft.com/careers/job/1970393557114914) — United States · posted 2026-12-07 · SWE · BS/MS
 
 </details>
 <details open>
@@ -506,6 +505,14 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
+<summary>Akuna Capital University (3)</summary>
+
+- [Junior Trader](https://www.akunacapital.com/careers/job/7773141/?gh_jid=7773141) — Chicago, IL · posted 2026-07-13 · Quant · BS/MS/PhD
+- [Junior Quantitative Researcher](https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541) — Chicago, IL · posted 2026-07-13 · Quant · BS/MS/PhD
+- [Junior Quantitative Developer & Strategist](https://www.akunacapital.com/careers/job/8016687/?gh_jid=8016687) — Chicago, IL · posted 2026-07-13 · Quant · BS/MS/PhD
+
+</details>
+<details open>
 <summary>Cerebras (3)</summary>
 
 - [Kernel Engineer New Grad](https://jobs.ashbyhq.com/cerebras/9c7da4b8-446b-4bf2-8d07-23241590bf2e/application?embed=true) — Canada, United States · posted 2026-07-23 · SWE · BS/MS/PhD
@@ -542,13 +549,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 - [Quantitative Trader](https://twosigma.avature.net/careers/JobDetail/14440) — NYC · posted 2026-11-25 · Quant · BS
 - [Software Engineer](https://twosigma.avature.net/careers/JobDetail/14014) — NYC · posted 2026-09-08 · SWE · BS/MS/PhD
 - [Quantitative Researcher - Full-Time Campus Hire](https://twosigma.avature.net/careers/JobDetail/13946) — NYC · posted 2026-08-02 · Quant · BS/MS/PhD
-
-</details>
-<details open>
-<summary>Akuna Capital University (2)</summary>
-
-- [Junior Trader](https://www.akunacapital.com/careers/job/7773141/?gh_jid=7773141) — Chicago, IL · posted 2026-07-13 · Quant · BS/MS/PhD
-- [Junior Quantitative Developer & Strategist](https://www.akunacapital.com/careers/job/8016687/?gh_jid=8016687) — Chicago, IL · posted 2026-07-13 · Quant · BS/MS/PhD
 
 </details>
 <details open>
@@ -674,7 +674,7 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 <details open>
 <summary>Perplexity AI (1)</summary>
 
-- [Member of Technical Staff - Software Engineer - AI Policy and Strategic Initiatives](https://jobs.ashbyhq.com/perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0/application?embed=true) — Washington, DC, SF · posted 2026-11-30 · SWE
+- [Member of Technical Staff - Software Engineer, AI Policy and Strategic Initiatives](https://jobs.ashbyhq.com/perplexity/7e730968-12e8-44b6-a8d6-2b9dbfeff725/application?embed=true) — Washington, DC, SF · posted 2026-12-28 · SWE
 
 </details>
 <details open>

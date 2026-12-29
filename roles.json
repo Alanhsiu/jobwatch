@@ -1,5 +1,75 @@
 [
  {
+  "id": "simplify:a66b93d0-cfcd-4c91-a5f6-8cbe46103e9a",
+  "first_seen": 1798513403,
+  "company": "Microsoft",
+  "title": "Software Engineer",
+  "location": "Redmond, WA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557073452",
+  "category": "SWE",
+  "posted": "2026-12-29",
+  "date_posted": 1798508526,
+  "active": true,
+  "locations": [
+   "Redmond, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|software engineer",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:9b1f9a0f-f3c7-4e7d-aca7-4787526f4fb1",
+  "first_seen": 1798513403,
+  "company": "Microsoft",
+  "title": "Software Engineer",
+  "location": "Redmond, WA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557159027",
+  "category": "SWE",
+  "posted": "2026-12-28",
+  "date_posted": 1798487754,
+  "active": true,
+  "locations": [
+   "Redmond, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|software engineer",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:6239fc69-2809-4147-b669-18f77755d8b9",
+  "first_seen": 1798513403,
+  "company": "Perplexity AI",
+  "title": "Member of Technical Staff - Software Engineer, AI Policy and Strategic Initiatives",
+  "location": "Washington, DC, SF",
+  "url": "https://jobs.ashbyhq.com/perplexity/7e730968-12e8-44b6-a8d6-2b9dbfeff725/application?embed=true",
+  "category": "SWE",
+  "posted": "2026-12-28",
+  "date_posted": 1798416000,
+  "active": true,
+  "locations": [
+   "Washington, DC",
+   "SF"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "perplexity ai|member of technical staff software engineer ai policy and strategic initiatives",
+  "in_feed": true,
+  "reason": null
+ },
+ {
   "id": "simplify:f6654a77-b51c-496f-b98b-f9864688b6a7",
   "first_seen": 1798153519,
   "company": "Amazon",
@@ -75,31 +145,6 @@
   ],
   "sponsorship": "Other",
   "group": "amazon|software engineer early career aws data services",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:e35d18ac-e509-451b-a45c-0f855f65e5ba",
-  "first_seen": 1797955064,
-  "company": "NVIDIA",
-  "title": "System Software Engineer New Grad",
-  "location": "United States",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573",
-  "category": "SWE",
-  "posted": "2026-12-21",
-  "date_posted": 1797811200,
-  "active": true,
-  "locations": [
-   "United States"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's",
-   "PhD"
-  ],
-  "sponsorship": "Other",
-  "group": "nvidia|system software engineer new grad",
   "in_feed": true,
   "reason": null
  },
@@ -1126,28 +1171,6 @@
   ],
   "sponsorship": "Other",
   "group": "nvidia|deep learning software engineer new grad inference and model optimization",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:5a82b32e-ad48-4cee-9768-d32b98646db0",
-  "first_seen": 1796039640,
-  "company": "Perplexity AI",
-  "title": "Member of Technical Staff - Software Engineer - AI Policy and Strategic Initiatives",
-  "location": "Washington, DC, SF",
-  "url": "https://jobs.ashbyhq.com/perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0/application?embed=true",
-  "category": "SWE",
-  "posted": "2026-11-30",
-  "date_posted": 1795996800,
-  "active": true,
-  "locations": [
-   "Washington, DC",
-   "SF"
-  ],
-  "region": "US",
-  "degrees": [],
-  "sponsorship": "Other",
-  "group": "perplexity ai|member of technical staff software engineer ai policy and strategic initiatives",
   "in_feed": true,
   "reason": null
  },
@@ -6696,31 +6719,6 @@
   "reason": null
  },
  {
-  "id": "simplify:3aa50c82-9381-4d06-bbd0-5f063ed38312",
-  "company": "Microsoft",
-  "title": "Software Engineer",
-  "location": "Redmond, WA",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
-  "category": "SWE",
-  "posted": "2026-07-15",
-  "date_posted": 1784106196,
-  "active": true,
-  "first_seen": 1784564485.8354206,
-  "last_seen": 1797690130,
-  "in_feed": true,
-  "reason": null,
-  "group": "microsoft|software engineer",
-  "locations": [
-   "Redmond, WA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other"
- },
- {
   "id": "simplify:3ace8680-5997-4467-ad7e-82ecc656e241",
   "company": "Five Rings Capital",
   "title": "Campus Full Time - Software Developer",
@@ -6841,6 +6839,32 @@
   ],
   "sponsorship": "Other",
   "group": "akuna capital university|junior trader",
+  "in_feed": true,
+  "reason": null
+ },
+ {
+  "id": "simplify:0ddd865a-c11f-4160-8014-9d9cb6889252",
+  "company": "Akuna Capital University",
+  "title": "Junior Quantitative Researcher",
+  "location": "Chicago, IL",
+  "url": "https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541",
+  "category": "Quant",
+  "posted": "2026-07-13",
+  "date_posted": 1783980595,
+  "active": true,
+  "first_seen": 1784014543.6740808,
+  "last_seen": 1798072216,
+  "locations": [
+   "Chicago, IL"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "akuna capital university|junior quantitative researcher",
   "in_feed": true,
   "reason": null
  },
@@ -7625,6 +7649,33 @@
   "last_seen": 1798441112
  },
  {
+  "id": "simplify:e35d18ac-e509-451b-a45c-0f855f65e5ba",
+  "first_seen": 1797955064,
+  "company": "NVIDIA",
+  "title": "System Software Engineer New Grad",
+  "location": "United States",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573",
+  "category": "SWE",
+  "posted": "2026-12-21",
+  "date_posted": 1797811200,
+  "active": false,
+  "locations": [
+   "United States"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "nvidia|system software engineer new grad",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1798513403,
+  "last_seen": 1798513403
+ },
+ {
   "id": "simplify:9298478b-5d9a-4b79-a9e7-db848af3782b",
   "first_seen": 1797470879,
   "company": "Microsoft",
@@ -7952,6 +8003,30 @@
   "reason": "closed",
   "closed_at": 1796333811,
   "last_seen": 1796333811
+ },
+ {
+  "id": "simplify:5a82b32e-ad48-4cee-9768-d32b98646db0",
+  "first_seen": 1796039640,
+  "company": "Perplexity AI",
+  "title": "Member of Technical Staff - Software Engineer - AI Policy and Strategic Initiatives",
+  "location": "Washington, DC, SF",
+  "url": "https://jobs.ashbyhq.com/perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0/application?embed=true",
+  "category": "SWE",
+  "posted": "2026-11-30",
+  "date_posted": 1795996800,
+  "active": false,
+  "locations": [
+   "Washington, DC",
+   "SF"
+  ],
+  "region": "US",
+  "degrees": [],
+  "sponsorship": "Other",
+  "group": "perplexity ai|member of technical staff software engineer ai policy and strategic initiatives",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1798513403,
+  "last_seen": 1798513403
  },
  {
   "id": "simplify:0b03f09e-f8ed-4344-8984-f9e750cc2440",
@@ -16690,6 +16765,32 @@
   "group": "cerebras|software engineer tools infrastructure devops"
  },
  {
+  "id": "simplify:3aa50c82-9381-4d06-bbd0-5f063ed38312",
+  "company": "Microsoft",
+  "title": "Software Engineer",
+  "location": "Redmond, WA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
+  "category": "SWE",
+  "posted": "2026-07-15",
+  "date_posted": 1784106196,
+  "active": false,
+  "first_seen": 1784564485.8354206,
+  "last_seen": 1798513403,
+  "in_feed": false,
+  "reason": "closed",
+  "group": "microsoft|software engineer",
+  "locations": [
+   "Redmond, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "closed_at": 1798513403
+ },
+ {
   "id": "simplify:1fa3e9a7-321d-47ac-ac1b-3223f34a6cbf",
   "company": "Tesla",
   "title": "Data Labeler",
@@ -17088,33 +17189,6 @@
   "in_feed": false,
   "reason": "closed",
   "closed_at": 1791337144
- },
- {
-  "id": "simplify:0ddd865a-c11f-4160-8014-9d9cb6889252",
-  "company": "Akuna Capital University",
-  "title": "Junior Quantitative Researcher",
-  "location": "Chicago, IL",
-  "url": "https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541",
-  "category": "Quant",
-  "posted": "2026-07-13",
-  "date_posted": 1783980595,
-  "active": false,
-  "first_seen": 1784014543.6740808,
-  "last_seen": 1798072216,
-  "locations": [
-   "Chicago, IL"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's",
-   "PhD"
-  ],
-  "sponsorship": "Other",
-  "group": "akuna capital university|junior quantitative researcher",
-  "in_feed": false,
-  "reason": "closed",
-  "closed_at": 1798072216
  },
  {
   "id": "simplify:5ea8412e-6f15-4f24-b9a2-a32f48b02a27",
@@ -18530,17 +18604,16 @@
   "active": false,
   "first_seen": 1784014543.6740808,
   "last_seen": 1784851514.9686809,
-  "in_feed": true,
+  "in_feed": false,
   "closed_at": 1784851514,
-  "reason": "untracked",
+  "reason": "closed",
   "group": "tesla|data collection operator optimus",
   "locations": [
    "Dallas, TX"
   ],
   "region": "US",
   "degrees": [],
-  "sponsorship": "Other",
-  "why": "title"
+  "sponsorship": "Other"
  },
  {
   "id": "simplify:cd77dcd5-5398-4e0e-933c-9a0d9ec1ddc0",
