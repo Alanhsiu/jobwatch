@@ -4,20 +4,20 @@
  "repo": "Alanhsiu/jobwatch",
  "branch": "main",
  "pages_url": "https://alanhsiu.github.io/jobwatch/",
- "last_run": 1798598887,
- "last_change": 1798598887,
+ "last_run": 1798631998,
+ "last_change": 1798631998,
  "last_result": "ok",
  "feed": {
-  "records": 17998,
-  "active": 3490,
-  "fetched_at": 1798598887,
+  "records": 17994,
+  "active": 3480,
+  "fetched_at": 1798631998,
   "attempts": 1
  },
  "counts": {
-  "active": 311,
-  "closed": 473,
+  "active": 312,
+  "closed": 472,
   "untracked": 38,
-  "groups": 262,
+  "groups": 263,
   "companies": 47,
   "new_this_run": 0,
   "silent_known_this_run": 0,
@@ -25,7 +25,7 @@
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 137,
+  "category": 136,
   "phd": 145,
   "title": 12,
   "region": 38,
@@ -844,7 +844,7 @@
    "denied": 0
   },
   "tiktok": {
-   "active": 100,
+   "active": 101,
    "all_time": 164,
    "names": [
     "TikTok"
