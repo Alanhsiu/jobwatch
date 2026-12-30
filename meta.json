@@ -4,31 +4,31 @@
  "repo": "Alanhsiu/jobwatch",
  "branch": "main",
  "pages_url": "https://alanhsiu.github.io/jobwatch/",
- "last_run": 1798513403,
- "last_change": 1798513403,
+ "last_run": 1798598887,
+ "last_change": 1798598887,
  "last_result": "ok",
  "feed": {
-  "records": 17969,
-  "active": 3504,
-  "fetched_at": 1798513403,
+  "records": 17998,
+  "active": 3490,
+  "fetched_at": 1798598887,
   "attempts": 1
  },
  "counts": {
-  "active": 310,
-  "closed": 474,
+  "active": 311,
+  "closed": 473,
   "untracked": 38,
-  "groups": 261,
-  "companies": 46,
-  "new_this_run": 3,
+  "groups": 262,
+  "companies": 47,
+  "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 3,
+  "closed_this_run": 0,
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 138,
+  "category": 137,
   "phd": 145,
   "title": 12,
-  "region": 37,
+  "region": 38,
   "sponsorship": 0,
   "age": 14
  },
@@ -852,9 +852,11 @@
    "denied": 0
   },
   "together ai": {
-   "active": 0,
+   "active": 1,
    "all_time": 1,
-   "names": [],
+   "names": [
+    "Together AI"
+   ],
    "denied": 0
   },
   "tower research": {
@@ -989,8 +991,8 @@
   }
  },
  "telegram": {
-  "mode": "sent",
-  "delivered": 3,
+  "mode": "none",
+  "delivered": 0,
   "failed_chunks": 0,
   "creds": true
  },

@@ -2972,6 +2972,30 @@
   "reason": null
  },
  {
+  "id": "simplify:af76c7bd-9c7f-4bb7-8258-217044808327",
+  "first_seen": 1789802660,
+  "company": "Together AI",
+  "title": "Software Engineer New Grad",
+  "location": "SF",
+  "url": "https://job-boards.greenhouse.io/togetherai/jobs/5211582007",
+  "category": "SWE",
+  "posted": "2026-09-18",
+  "date_posted": 1789770003,
+  "active": true,
+  "locations": [
+   "SF"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "group": "together ai|software engineer new grad",
+  "in_feed": true,
+  "reason": null,
+  "last_seen": 1791874429
+ },
+ {
   "id": "simplify:a47dfc85-2d9a-4cad-9a29-0c244dc1a46e",
   "first_seen": 1789621243,
   "company": "Tower Research Capital",
@@ -11828,31 +11852,6 @@
   "reason": "closed",
   "closed_at": 1790149819,
   "last_seen": 1790149819
- },
- {
-  "id": "simplify:af76c7bd-9c7f-4bb7-8258-217044808327",
-  "first_seen": 1789802660,
-  "company": "Together AI",
-  "title": "Software Engineer New Grad",
-  "location": "SF",
-  "url": "https://job-boards.greenhouse.io/togetherai/jobs/5211582007",
-  "category": "SWE",
-  "posted": "2026-09-18",
-  "date_posted": 1789770003,
-  "active": false,
-  "locations": [
-   "SF"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "group": "together ai|software engineer new grad",
-  "in_feed": false,
-  "reason": "closed",
-  "closed_at": 1791874429,
-  "last_seen": 1791874429
  },
  {
   "id": "simplify:5f473e5a-c08d-4e76-ae09-29c68b392aea",

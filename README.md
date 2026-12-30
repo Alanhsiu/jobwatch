@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[alanhsiu.github.io/jobwatch](https://alanhsiu.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_310 open new-grad roles at 46 companies · list last changed 2026-12-29 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 100 · Amazon 35 · ByteDance 33 · Apple 14 · Palantir 12 · Microsoft 9 · NVIDIA 9 · Adobe 7 · …
+_311 open new-grad roles at 47 companies · list last changed 2026-12-30 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 100 · Amazon 35 · ByteDance 33 · Apple 14 · Palantir 12 · Microsoft 9 · NVIDIA 9 · Adobe 7 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -681,6 +681,12 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 <summary>Scale AI (1)</summary>
 
 - [Software Engineer New Grad](https://job-boards.greenhouse.io/scaleai/jobs/4730836005) — SF · posted 2026-09-04 · SWE · BS
+
+</details>
+<details open>
+<summary>Together AI (1)</summary>
+
+- [Software Engineer New Grad](https://job-boards.greenhouse.io/togetherai/jobs/5211582007) — SF · posted 2026-09-18 · SWE · BS
 
 </details>
 <details open>
