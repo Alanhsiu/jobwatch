@@ -4,37 +4,37 @@
  "repo": "Alanhsiu/jobwatch",
  "branch": "main",
  "pages_url": "https://alanhsiu.github.io/jobwatch/",
- "last_run": 1798709798,
- "last_change": 1798631998,
- "last_result": "ok-no-change",
+ "last_run": 1798739880,
+ "last_change": 1798739880,
+ "last_result": "ok",
  "feed": {
-  "records": 17968,
-  "active": 3457,
-  "fetched_at": 1798709798,
+  "records": 17966,
+  "active": 3451,
+  "fetched_at": 1798739880,
   "attempts": 1
  },
  "counts": {
-  "active": 312,
-  "closed": 472,
+  "active": 310,
+  "closed": 474,
   "untracked": 38,
-  "groups": 263,
+  "groups": 262,
   "companies": 47,
   "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 0,
+  "closed_this_run": 2,
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 137,
+  "category": 138,
   "phd": 145,
   "title": 12,
-  "region": 38,
+  "region": 37,
   "sponsorship": 0,
-  "age": 14
+  "age": 13
  },
  "keywords": {
   "adobe": {
-   "active": 7,
+   "active": 5,
    "all_time": 18,
    "names": [
     "Adobe"

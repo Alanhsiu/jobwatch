@@ -2866,65 +2866,6 @@
   "last_seen": 1792867864
  },
  {
-  "id": "simplify:3248cc32-d514-472b-9277-9ee00783420d",
-  "first_seen": 1790296592,
-  "company": "Adobe",
-  "title": "Machine Learning Engineer New Grad",
-  "location": "Seattle, WA, SF, Austin, TX",
-  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085",
-  "category": "ML",
-  "posted": "2026-09-24",
-  "date_posted": 1790208000,
-  "active": true,
-  "locations": [
-   "Seattle, WA",
-   "SF",
-   "Austin, TX",
-   "San Jose, CA",
-   "Waltham, MA",
-   "NYC",
-   "Lehi, UT"
-  ],
-  "region": "US",
-  "degrees": [
-   "Master's",
-   "PhD"
-  ],
-  "sponsorship": "Other",
-  "group": "adobe|machine learning engineer new grad",
-  "in_feed": true,
-  "reason": null
- },
- {
-  "id": "simplify:9ac8fdf1-ae90-4f20-8e32-7a3f2c0d52e9",
-  "first_seen": 1790296592,
-  "company": "Adobe",
-  "title": "Software Engineer New Grad",
-  "location": "Seattle, WA, SF, Austin, TX",
-  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Software-Engineer_R172083",
-  "category": "SWE",
-  "posted": "2026-09-24",
-  "date_posted": 1790208000,
-  "active": true,
-  "locations": [
-   "Seattle, WA",
-   "SF",
-   "Austin, TX",
-   "San Jose, CA",
-   "NYC",
-   "Lehi, UT"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "adobe|software engineer new grad",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:571da82a-c8c1-4683-bcd8-35ce56fdb8c4",
   "first_seen": 1790149819,
   "company": "Anduril",
@@ -11645,6 +11586,69 @@
   "reason": "closed",
   "closed_at": 1790422466,
   "last_seen": 1790422466
+ },
+ {
+  "id": "simplify:3248cc32-d514-472b-9277-9ee00783420d",
+  "first_seen": 1790296592,
+  "company": "Adobe",
+  "title": "Machine Learning Engineer New Grad",
+  "location": "Seattle, WA, SF, Austin, TX",
+  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085",
+  "category": "ML",
+  "posted": "2026-09-24",
+  "date_posted": 1790208000,
+  "active": false,
+  "locations": [
+   "Seattle, WA",
+   "SF",
+   "Austin, TX",
+   "San Jose, CA",
+   "Waltham, MA",
+   "NYC",
+   "Lehi, UT"
+  ],
+  "region": "US",
+  "degrees": [
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Other",
+  "group": "adobe|machine learning engineer new grad",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1798739880,
+  "last_seen": 1798739880
+ },
+ {
+  "id": "simplify:9ac8fdf1-ae90-4f20-8e32-7a3f2c0d52e9",
+  "first_seen": 1790296592,
+  "company": "Adobe",
+  "title": "Software Engineer New Grad",
+  "location": "Seattle, WA, SF, Austin, TX",
+  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Software-Engineer_R172083",
+  "category": "SWE",
+  "posted": "2026-09-24",
+  "date_posted": 1790208000,
+  "active": false,
+  "locations": [
+   "Seattle, WA",
+   "SF",
+   "Austin, TX",
+   "San Jose, CA",
+   "NYC",
+   "Lehi, UT"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "adobe|software engineer new grad",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1798739880,
+  "last_seen": 1798739880
  },
  {
   "id": "simplify:1f43ae17-edcd-41d2-ae22-578b9224a6e9",
