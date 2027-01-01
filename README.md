@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[alanhsiu.github.io/jobwatch](https://alanhsiu.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_309 open new-grad roles at 47 companies · list last changed 2027-01-01 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 101 · Amazon 34 · ByteDance 33 · Apple 14 · Palantir 12 · Microsoft 9 · NVIDIA 9 · Salesforce 6 · …
+_305 open new-grad roles at 47 companies · list last changed 2027-01-01 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 101 · Amazon 34 · ByteDance 33 · Apple 13 · Palantir 12 · NVIDIA 9 · Microsoft 8 · Shield AI 6 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -365,7 +365,7 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
-<summary>Apple (14)</summary>
+<summary>Apple (13)</summary>
 
 - [Systems Software Engineer](https://jobs.apple.com/en-us/details/200700499) — San Diego, CA · posted 2026-12-19 · SWE · BS
 - [AI/ML Resident - Machine Learning Research](https://jobs.apple.com/en-us/details/200700410) — SF · posted 2026-12-17 · ML · MS
@@ -379,7 +379,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 - [OS Software Engineer - Evaluation](https://jobs.apple.com/en-us/details/200688625) — Cupertino, CA · posted 2026-10-13 · SWE · BS/MS
 - [Cellular Layer-1 Control Software Development Engineer - Wireless Technologies & Ecosystems](https://jobs.apple.com/en-us/details/200681316) — Sunnyvale, CA · posted 2026-09-01 · HW · BS/MS
 - [CAD Automation and Mixed-Signal Simulation Engineer](https://jobs.apple.com/en-us/details/200680375) — Sunnyvale, CA · posted 2026-08-27 · SWE · BS
-- [Software Engineer Silicon Engineering Documentation Tools](https://jobs.apple.com/en-us/details/200661584) — Lafayette, KS · posted 2026-05-06 · SWE
 
 </details>
 <details open>
@@ -391,13 +390,6 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 - [Forward Deployed Software Engineer New Grad - Commercial](https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40/apply) · [2](https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728/apply) — Chicago, IL; NYC · posted 2026-06-29 · SWE · BS
 - [Software Engineer New Grad](https://jobs.lever.co/palantir/c34b424e-caf2-455a-b104-ae1096ccca29/apply) — Denver, CO · posted 2026-06-29 · SWE · BS
 - [Privacy & Civil Liberties Engineer New Grad](https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90/apply) — NYC · posted 2026-06-26 · SWE · BS
-
-</details>
-<details open>
-<summary>Microsoft (9)</summary>
-
-- [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557073452) · [2](https://apply.careers.microsoft.com/careers/job/1970393557159027) · [3](https://apply.careers.microsoft.com/careers/job/1970393557098591) · [4](https://apply.careers.microsoft.com/careers/job/1970393557113820) · [5](https://apply.careers.microsoft.com/careers/job/1970393557113844) · [6](https://apply.careers.microsoft.com/careers/job/1970393557113257) · [7](https://apply.careers.microsoft.com/careers/job/1970393557075456) · [8](https://apply.careers.microsoft.com/careers/job/1970393557025694) — Redmond, WA; Annapolis Junction, MD, Redmond, WA, Reston, VA; Annapolis Junction, MD; United States; Redmond, WA, Reston, VA · posted 2026-12-29 · SWE · BS/MS
-- [Software Engineering - CoreAI](https://apply.careers.microsoft.com/careers/job/1970393557114914) — United States · posted 2026-12-07 · SWE · BS/MS
 
 </details>
 <details open>
@@ -415,12 +407,9 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
-<summary>Salesforce (6)</summary>
+<summary>Microsoft (8)</summary>
 
-- [AI Builder New Grad - Emerging Talent](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378) · [2](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1) — SF, Chicago, IL, NYC · posted 2026-12-09 · SWE
-- [Software Engineer New Grad](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047) — Palo Alto, CA, Seattle, WA, Indianapolis, IN · posted 2026-11-11 · SWE
-- [Software Engineering AMTS New Grad](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1) — Palo Alto, CA, Seattle, WA, Indianapolis, IN · posted 2026-11-11 · SWE
-- [AI Labs Rotational Fellow](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643-1) · [2](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643) — Seattle, WA, SF, NYC · posted 2026-11-10 · SWE · BS/MS
+- [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557073452) · [2](https://apply.careers.microsoft.com/careers/job/1970393557159027) · [3](https://apply.careers.microsoft.com/careers/job/1970393557098591) · [4](https://apply.careers.microsoft.com/careers/job/1970393557113820) · [5](https://apply.careers.microsoft.com/careers/job/1970393557113844) · [6](https://apply.careers.microsoft.com/careers/job/1970393557113257) · [7](https://apply.careers.microsoft.com/careers/job/1970393557075456) · [8](https://apply.careers.microsoft.com/careers/job/1970393557025694) — Redmond, WA; Annapolis Junction, MD, Redmond, WA, Reston, VA; Annapolis Junction, MD; United States; Redmond, WA, Reston, VA · posted 2026-12-29 · SWE · BS/MS
 
 </details>
 <details open>
@@ -487,6 +476,14 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 - [Software Engineer – Early Career](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) · [2](https://careers.roblox.com/jobs/8072244?gh_jid=8072244) — San Mateo, CA · posted 2026-12-15 · SWE · BS
 - [Frontend Software Engineer – Early Career](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) — San Mateo, CA · posted 2026-12-15 · SWE
 - [Machine Learning Engineer – Early Career](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) — San Mateo, CA · posted 2026-12-15 · ML · BS/MS
+
+</details>
+<details open>
+<summary>Salesforce (4)</summary>
+
+- [Software Engineer New Grad](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047) — Palo Alto, CA, Seattle, WA, Indianapolis, IN · posted 2026-11-11 · SWE
+- [Software Engineering AMTS New Grad](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1) — Palo Alto, CA, Seattle, WA, Indianapolis, IN · posted 2026-11-11 · SWE
+- [AI Labs Rotational Fellow](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643-1) · [2](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643) — Seattle, WA, SF, NYC · posted 2026-11-10 · SWE · BS/MS
 
 </details>
 <details open>

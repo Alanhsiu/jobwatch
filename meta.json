@@ -4,33 +4,33 @@
  "repo": "Alanhsiu/jobwatch",
  "branch": "main",
  "pages_url": "https://alanhsiu.github.io/jobwatch/",
- "last_run": 1798787807,
- "last_change": 1798787807,
+ "last_run": 1798822113,
+ "last_change": 1798822113,
  "last_result": "ok",
  "feed": {
-  "records": 17907,
-  "active": 3441,
-  "fetched_at": 1798787807,
+  "records": 17832,
+  "active": 3405,
+  "fetched_at": 1798822113,
   "attempts": 1
  },
  "counts": {
-  "active": 309,
-  "closed": 475,
+  "active": 305,
+  "closed": 479,
   "untracked": 38,
-  "groups": 261,
+  "groups": 258,
   "companies": 47,
   "new_this_run": 0,
   "silent_known_this_run": 0,
-  "closed_this_run": 1,
+  "closed_this_run": 4,
   "untracked_this_run": 0
  },
  "rejects": {
-  "category": 140,
+  "category": 116,
   "phd": 145,
   "title": 12,
   "region": 37,
   "sponsorship": 0,
-  "age": 13
+  "age": 12
  },
  "keywords": {
   "adobe": {
@@ -86,7 +86,7 @@
    "denied": 0
   },
   "apple": {
-   "active": 15,
+   "active": 14,
    "all_time": 50,
    "names": [
     "Apple",
@@ -536,7 +536,7 @@
    "denied": 0
   },
   "microsoft": {
-   "active": 9,
+   "active": 8,
    "all_time": 59,
    "names": [
     "Microsoft"
@@ -730,7 +730,7 @@
    "denied": 0
   },
   "salesforce": {
-   "active": 6,
+   "active": 4,
    "all_time": 15,
    "names": [
     "Salesforce"
