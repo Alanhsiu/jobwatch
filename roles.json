@@ -3524,32 +3524,6 @@
   "reason": null
  },
  {
-  "id": "simplify:9ecb4578-6a8a-4f73-ac53-0651cbbd7167",
-  "company": "Amazon",
-  "title": "Software Development Engineer - Amazon Leo",
-  "location": "Redmond, WA, Northridge, LA",
-  "url": "https://amazon.jobs/en/jobs/10513110/software-development-engineer-amazon-leo-early-career-2026",
-  "category": "SWE",
-  "posted": "2026-08-25",
-  "date_posted": 1787617806,
-  "active": true,
-  "first_seen": 1787672226.540544,
-  "last_seen": 1789521191.4314806,
-  "locations": [
-   "Redmond, WA",
-   "Northridge, LA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "amazon|software development engineer amazon leo",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:eb3814c7-6fd3-4e58-852c-6cc00005cf9a",
   "company": "Susquehanna International Group",
   "title": "Trading System Engineer New Grad",
@@ -13081,6 +13055,33 @@
   "reason": "closed",
   "closed_at": 1796706692,
   "last_seen": 1796706692
+ },
+ {
+  "id": "simplify:9ecb4578-6a8a-4f73-ac53-0651cbbd7167",
+  "company": "Amazon",
+  "title": "Software Development Engineer - Amazon Leo",
+  "location": "Redmond, WA, Northridge, LA",
+  "url": "https://amazon.jobs/en/jobs/10513110/software-development-engineer-amazon-leo-early-career-2026",
+  "category": "SWE",
+  "posted": "2026-08-25",
+  "date_posted": 1787617806,
+  "active": false,
+  "first_seen": 1787672226.540544,
+  "last_seen": 1798787807,
+  "locations": [
+   "Redmond, WA",
+   "Northridge, LA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "amazon|software development engineer amazon leo",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1798787807
  },
  {
   "id": "simplify:31f44b7e-6d0d-463a-802d-ce894a00130f",
