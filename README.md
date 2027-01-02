@@ -8,7 +8,7 @@ sync between devices through this repo. No servers, no database, no cost — a p
 bot token. This repo's tracker: **[alanhsiu.github.io/jobwatch](https://alanhsiu.github.io/jobwatch/)** (a fork gets its own at `https://<owner>.github.io/<repo>/`).
 
 <!-- JOBS:HEAD:START -->
-_305 open new-grad roles at 47 companies · list last changed 2027-01-01 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 101 · Amazon 34 · ByteDance 33 · Apple 13 · Palantir 12 · NVIDIA 9 · Microsoft 8 · Shield AI 6 · …
+_304 open new-grad roles at 47 companies · list last changed 2027-01-02 · scans every ~2 h_ · **[Open the tracker](https://alanhsiu.github.io/jobwatch/)** · [Full list ↓](#current-roles) · TikTok 101 · Amazon 34 · ByteDance 33 · Apple 13 · Palantir 12 · NVIDIA 9 · Microsoft 7 · Shield AI 6 · …
 <!-- JOBS:HEAD:END -->
 
 ## How it works
@@ -407,9 +407,9 @@ and `.nojekyll` into `docs/`, set Pages to `/docs`, and give every device a toke
 
 </details>
 <details open>
-<summary>Microsoft (8)</summary>
+<summary>Microsoft (7)</summary>
 
-- [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557073452) · [2](https://apply.careers.microsoft.com/careers/job/1970393557159027) · [3](https://apply.careers.microsoft.com/careers/job/1970393557098591) · [4](https://apply.careers.microsoft.com/careers/job/1970393557113820) · [5](https://apply.careers.microsoft.com/careers/job/1970393557113844) · [6](https://apply.careers.microsoft.com/careers/job/1970393557113257) · [7](https://apply.careers.microsoft.com/careers/job/1970393557075456) · [8](https://apply.careers.microsoft.com/careers/job/1970393557025694) — Redmond, WA; Annapolis Junction, MD, Redmond, WA, Reston, VA; Annapolis Junction, MD; United States; Redmond, WA, Reston, VA · posted 2026-12-29 · SWE · BS/MS
+- [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393557073452) · [2](https://apply.careers.microsoft.com/careers/job/1970393557098591) · [3](https://apply.careers.microsoft.com/careers/job/1970393557113820) · [4](https://apply.careers.microsoft.com/careers/job/1970393557113844) · [5](https://apply.careers.microsoft.com/careers/job/1970393557113257) · [6](https://apply.careers.microsoft.com/careers/job/1970393557075456) · [7](https://apply.careers.microsoft.com/careers/job/1970393557025694) — Redmond, WA; Annapolis Junction, MD, Redmond, WA, Reston, VA; Annapolis Junction, MD; United States; Redmond, WA, Reston, VA · posted 2026-12-29 · SWE · BS/MS
 
 </details>
 <details open>

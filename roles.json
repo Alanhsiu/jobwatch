@@ -24,30 +24,6 @@
   "reason": null
  },
  {
-  "id": "simplify:9b1f9a0f-f3c7-4e7d-aca7-4787526f4fb1",
-  "first_seen": 1798513403,
-  "company": "Microsoft",
-  "title": "Software Engineer",
-  "location": "Redmond, WA",
-  "url": "https://apply.careers.microsoft.com/careers/job/1970393557159027",
-  "category": "SWE",
-  "posted": "2026-12-28",
-  "date_posted": 1798487754,
-  "active": true,
-  "locations": [
-   "Redmond, WA"
-  ],
-  "region": "US",
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "group": "microsoft|software engineer",
-  "in_feed": true,
-  "reason": null
- },
- {
   "id": "simplify:6239fc69-2809-4147-b669-18f77755d8b9",
   "first_seen": 1798513403,
   "company": "Perplexity AI",
@@ -7494,6 +7470,32 @@
   "group": "nvidia|software engineer new grad hardware tools and methodology",
   "in_feed": true,
   "reason": null
+ },
+ {
+  "id": "simplify:9b1f9a0f-f3c7-4e7d-aca7-4787526f4fb1",
+  "first_seen": 1798513403,
+  "company": "Microsoft",
+  "title": "Software Engineer",
+  "location": "Redmond, WA",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557159027",
+  "category": "SWE",
+  "posted": "2026-12-28",
+  "date_posted": 1798487754,
+  "active": false,
+  "locations": [
+   "Redmond, WA"
+  ],
+  "region": "US",
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "group": "microsoft|software engineer",
+  "in_feed": false,
+  "reason": "closed",
+  "closed_at": 1798903842,
+  "last_seen": 1798903842
  },
  {
   "id": "simplify:d7f77a23-ce75-47a4-8cf4-c9f143a06fc4",
